@@ -1,0 +1,39 @@
+# Frequently Asked Questions
+
+> **Documentation baseline:** October 15, 2026.
+
+## Can I play now
+
+Use the current Discord announcements for testing access and the matching build. The configured public hostname still needs deployment verification. This wiki does not announce an open server or a public launch date.
+
+## Which systems are supported
+
+Windows and Linux packages are supported by the build tools. Use the package supplied for your round. Godot 4.7.2 is a contributor requirement, not a separate player installation requirement. [Compatibility launchers](Troubleshooting) help diagnose graphics problems.
+
+## Where do new characters begin
+
+The configured home is Landfall. New characters receive the revised Watchpost opening and then choose among four watch-work quest lines. Older saved tutorials can retain their original progression.
+
+## Is this Eternal Lands
+
+Rabbit Lands is an independent project with no official affiliation or endorsement. Its history includes an earlier client fork; today's client uses Godot and the project's authored world. Retained names and licences are explained in [Project identity](Project-Identity).
+
+## What can I contribute
+
+The client is public and accepts work through the maintainers' contribution process. Start with [development setup](Client-Development-Setup). Access to internal development is arranged separately. Public source availability does not grant unrestricted reuse of every artwork or audio asset; see [Credits and licensing](Credits-and-Licensing).
+
+## Will updates happen automatically
+
+Signed background downloads and restart installation are supported when a release is published and configured. Start through the supplied launcher and follow [Updates and recovery](Updates-and-Recovery).
+
+## Are the gallery encounters normal spawns
+
+The gameplay examples were prepared on local test servers. The creature sheets show individually framed models, not relative size or natural groups. [Gameplay examples](Gameplay-Gallery) and [Bestiary](Bestiary) retain that context.
+
+## Is there a price or release date
+
+No public launch date is confirmed in this snapshot. The earlier project overview stated no current monetization plan, with possible future cosmetic consideration; that is a development position rather than a permanent pricing commitment. Follow current announcements for changes.
+
+---
+
+[Wiki home](Home) · [Project identity](Project-Identity)

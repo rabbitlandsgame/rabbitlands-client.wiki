@@ -1,0 +1,61 @@
+# Gameplay Screenshots and Examples
+
+> **Documentation baseline:** October 15, 2026.
+
+These captures show the pre-rebrand development client on October 15, 2026. They remain useful illustrations of Rabbit Lands gameplay. They were recorded on disposable local servers with prepared encounters and boosted characters, not a public event or a new-player balance test.
+
+## Arrival and the spellbook
+
+![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-20261015.png)
+
+*Pre-rebrand development capture. Landfall arrival plaza. Recorded October 15, 2026 with the development client and a boosted character on a disposable local server.*
+
+![Magic: read the spell before casting](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/spellbook-20261015.png)
+
+*Pre-rebrand development capture. The actual spellbook showing Fire Burst. October 15, 2026 local test capture; the animated preview is an illustration, not a resolved cast.*
+
+![In motion: the spellbook's effect preview](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/spellbook-20261015.gif)
+
+*Pre-rebrand development capture. The spellbook effect preview loops while browsing Fire Burst. October 15, 2026 pre-rebrand development client.*
+
+The spellbook preview illustrates the selected effect. It does not spend resources or prove a combat hit. See [Magic](Magic) for casting and recipient selection.
+
+## Combat from above
+
+![Combat from above: sword and shield versus Dire Wolf](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-overhead-sword-20261015-v2.gif)
+
+*Pre-rebrand development capture. Sword and shield versus Dire Wolf, normal-speed overhead capture. Prepared local encounter and boosted test character, October 15, 2026.*
+
+![Combat from above: Fire Burst versus Mossback Boars](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-overhead-fire-20261015-v3.gif)
+
+*Pre-rebrand development capture. Power 1 Fire Burst versus Mossback Boars, using the corrected steady overhead camera. Prepared local encounter and boosted character, October 15, 2026.*
+
+The Fire Burst camera holds a steady overhead position. Both examples show the ordinary client receiving actual combat outcomes. See [Combat](Combat).
+
+## Close and side views
+
+![Combat up close: over the shoulder against a Ghoul](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-shoulder-ghoul-20261015-v2.gif)
+
+*Pre-rebrand development capture. Sword and shield against a Ghoul. Shoulder camera arranged for recording; outer HUD cropped. Prepared local encounter, October 15, 2026.*
+
+![Combat from the side: Fire Bolt versus Thunder Ram](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-side-bolt-20261015-v4.gif)
+
+*Pre-rebrand development capture. Power 1 Fire Bolt versus Thunder Ram. Aster starts facing the creature; a steady side camera keeps both bodies visible. Recording camera and HUD crop; prepared local encounter, October 15, 2026.*
+
+These camera positions were arranged for recording and the outer HUD was cropped. The Thunder Ram clip starts with Aster facing the creature and keeps both bodies visible. These are presentation views, not announcements of first-person or alternate player camera modes.
+
+## Magic and invasions
+
+![In motion: Fire Burst in combat](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-burst-20261015.gif)
+
+*Pre-rebrand development capture. Power 1 Fire Burst resolving through the normal server, with actual ether and reagent costs. Boosted character and seeded local wave, October 15, 2026.*
+
+![In motion: a Landfall invasion](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/invasion-20261015.gif)
+
+*Pre-rebrand development capture. Magic Burst and melee against a seeded Landfall invasion. Real local combat outcomes, boosted test character, October 15, 2026.*
+
+Fire Burst and Magic Burst are different spells. The wider invasion demonstrates a separate prepared wave. Continue with [Invasions and events](Invasions-and-Events) and the [bestiary](Bestiary).
+
+---
+
+[Wiki home](Home) · [Project identity](Project-Identity)
