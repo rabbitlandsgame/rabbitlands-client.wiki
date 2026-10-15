@@ -31,9 +31,30 @@ For a personal standalone build, use the platform-specific [source-build instruc
 
 Artifact publication, signing-key custody, server release policy, and production rollout are controlled maintainer procedures. Building locally does not publish a release or make the default hostname live. Player instructions are in [Updates and recovery](Updates-and-Recovery).
 
+## Build and upload both release downloads
+
+Maintainers use `godot-client/tools/build_release.py` on Windows with Godot 4.7.2, both x86_64 export templates, Inno Setup 6, WSL Ubuntu-24.04, and the existing private update signing key outside the repositories. The Python environment needs NumPy, Pillow, and zstandard.
+
+```powershell
+python godot-client/tools/build_release.py build --ref master `
+  --update-signing-key "C:\path\to\private\signing-private.pem"
+```
+
+This freezes one committed revision, exports and smoke-tests both platforms, and prepares a Windows installer, Linux archive, signed updates, checksums, release notes, and combined server policy under `../dist/releases/client-<full-client-commit>/`. Large downloads are divided into GitHub-supported files. Local master is the stable default; commit and promote the desired changes deliberately before selecting a release ref.
+
+Push the chosen client commit through the project SSH identity. Then, with GitHub CLI authenticated as **rabbitlandsgame**, upload the generated bundle:
+
+```powershell
+python godot-client/tools/build_release.py upload --bundle "C:\rabbitlands\dist\releases\client-<full-client-commit>\release.json"
+```
+
+The upload starts as a draft. Review it, then repeat with **`--publish`** to publish the complete release. The script refuses an unrelated API account, conflicting tag, changed local assets, or replacement of an already public release. It uploads only the listed player assets and leaves server rollout separate. The [packaging reference](https://github.com/rabbitlandsgame/rabbitlands-client/blob/f8c9e7989b25a0a58b6274b45a414a1bbf0e9dbd/docs/client-updates.md#build-both-desktop-downloads) describes prerequisites and recovery in detail. No GitHub Actions workflow is added.
+
+The player-facing [installation guide](Access-and-Installation) links to [client Releases](https://github.com/rabbitlandsgame/rabbitlands-client/releases) and explains Windows installer slices and split Linux downloads.
+
 ## Source references
 
-- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/client-updates.md)
+- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/f8c9e7989b25a0a58b6274b45a414a1bbf0e9dbd/docs/client-updates.md)
 - [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/README.md)
 - [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/PROJECT-IDENTITY.md)
 

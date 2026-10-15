@@ -8,9 +8,36 @@ You can also [build and run the public client from source](Build-from-Source). T
 
 ## Obtain a build
 
-Check the project's Discord announcements for access. If testing is restricted, request the appropriate tester role and use that round's builds and connection instructions. Download only the package linked by the project. Windows and Linux packaging are supported; this wiki does not identify a currently published player download.
+Official Windows and Linux player builds are distributed through [Rabbit Lands client Releases](https://github.com/rabbitlandsgame/rabbitlands-client/releases). Open the release announced for your testing round and expand **Assets**. Its release notes identify the supported downloads and the client commit. The automatically generated **Source code** archives are for developers; players should use the platform downloads below. If no player release is available yet, use the [source-build guide](Build-from-Source) or wait for the testing announcement.
 
-Windows packages may be provided as an installer or an archive. Complete the installer, or extract the whole archive before launching. Keep the launcher and its accompanying files together. On Linux, extract the complete package and use its supplied launcher. Player packages do not require a separate Python installation or Godot editor.
+Check the project's Discord announcements for server access. If testing is restricted, request the appropriate tester role and use that round's release and connection instructions. Player packages do not require a separate Python installation or Godot editor.
+
+### Windows x86_64
+
+1. Download the release's **`RabbitLands-Windows-…-setup.exe`**.
+2. If that release also has **`RabbitLands-Windows-…-setup-*.bin`** files, download **all** of those into the same folder as the setup executable. Keep their filenames unchanged.
+3. Run the setup executable. It installs for your Windows user without administrator rights.
+4. Start **RabbitLands** from the Start menu shortcut so the restart updater runs.
+
+Some older builds may supply a portable ZIP instead. Extract the complete folder and launch **RabbitLands.bat**; keep its accompanying files together.
+
+### Linux x86_64
+
+Download the release's **`RabbitLands-Linux-….tar.gz`**. If the game is too large for one GitHub asset, download **every** numbered **`.tar.gz.001`, `.002`, …** part from that release into one folder instead. Use the exact extraction command in the release notes: it either extracts the single archive or joins the numbered parts while extracting.
+
+Extract into a user-owned folder such as `~/Games`, open the resulting **RabbitLands-Linux-…** folder, and run:
+
+```sh
+./RabbitLands.sh
+```
+
+The archive preserves executable permissions. Keep the full extracted game folder together, including its updater and `eloria-assets` directory.
+
+### Verify downloads
+
+The release includes **SHA256SUMS**. Compare each downloaded file's SHA-256 with its entry before running setup or extracting. On Windows, use `Get-FileHash <filename> -Algorithm SHA256` in PowerShell; on Linux, use `sha256sum <filename>`.
+
+The platform JSON manifests and **`.update.zip.###`** files are downloaded by the game's automatic updater. Use the installer or Linux archive above for your initial installation.
 
 ## Launch and connect
 
@@ -28,7 +55,7 @@ Continue with [Updates and recovery](Updates-and-Recovery) and [Reporting proble
 
 ## Source references
 
-- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/client-updates.md)
+- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/f8c9e7989b25a0a58b6274b45a414a1bbf0e9dbd/docs/client-updates.md)
 - [docs/client-compatibility.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/client-compatibility.md)
 - [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/PROJECT-IDENTITY.md)
 
