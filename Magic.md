@@ -10,9 +10,9 @@ Additional families are learned by reading their spell tomes. Knowing a family d
 
 Open **Spells / Ctrl+S**, search or filter, and select a spell. Read its description, recipient type, selected power, ether, and material requirements. The animated preview illustrates the effect; it is not a cast and does not prove that a target was hit.
 
-![Magic: read the spell before casting](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/spellbook-20261015.png)
+![Magic: read the spell before casting](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/spellbook-rabbitlands-20261015.png)
 
-*Pre-rebrand development capture. The actual spellbook showing Fire Burst. October 15, 2026 local test capture; the animated preview is an illustration, not a resolved cast.*
+*Rabbit Lands development capture. The actual spellbook showing Fire Burst. October 15, 2026 local test capture; the animated preview is an illustration, not a resolved cast.*
 
 ## Cast with a deliberate scope
 

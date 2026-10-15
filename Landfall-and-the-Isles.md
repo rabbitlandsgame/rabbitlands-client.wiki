@@ -4,9 +4,9 @@
 
 Landfall is the configured home for new characters in the served world. It provides practical first steps: local jobs, gathering, beginner production, merchants, storage, the Exchange, and routes into the wider isle group.
 
-![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-20261015.png)
+![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-rabbitlands-20261015.png)
 
-*Pre-rebrand development capture. Landfall arrival plaza. Recorded October 15, 2026 with the development client and a boosted character on a disposable local server.*
+*Rabbit Lands development capture. Landfall arrival plaza. Recorded October 15, 2026 with the development client and a boosted character on a disposable local server.*
 
 ## Prepare in town
 

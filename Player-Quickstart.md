@@ -8,9 +8,9 @@ New characters using the current served home begin on **Landfall**. Your first u
 
 Move with WASD or click a reachable destination. WASD follows the camera's view; rotating the camera changes the direction those keys request. Press Space to recenter, Tab for the full map, and Ctrl+G for the quest journal. Press T to type in chat and Escape to release text focus before moving again.
 
-![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-20261015.png)
+![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-rabbitlands-20261015.png)
 
-*Pre-rebrand development capture. Landfall arrival plaza. Recorded October 15, 2026 with the development client and a boosted character on a disposable local server.*
+*Rabbit Lands development capture. Landfall arrival plaza. Recorded October 15, 2026 with the development client and a boosted character on a disposable local server.*
 
 ## Help for the Watchpost
 

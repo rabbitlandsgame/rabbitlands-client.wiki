@@ -1,5 +1,7 @@
 # Rabbit Lands Player and Client Wiki
 
+<img src="https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/rabbitlands-logo.png" alt="Rabbit Lands logo with the gold and silver rabbit-ear RL crest" width="320">
+
 > **Documentation baseline:** October 15, 2026.
 
 Rabbit Lands (RL) is an independently developed fantasy MMORPG about exploration, combat, crafting, magic, and life in a persistent multiplayer world. This is the public guide for players, testers, and people contributing to the Godot client.
@@ -15,9 +17,9 @@ Rabbit Lands (RL) is an independently developed fantasy MMORPG about exploration
 
 Prefer to build your own client? Follow [Build and run from source](Build-from-Source) for Windows or Linux.
 
-![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-20261015.png)
+![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-rabbitlands-20261015.png)
 
-*Pre-rebrand development capture. Landfall arrival plaza. Recorded October 15, 2026 with the development client and a boosted character on a disposable local server.*
+*Rabbit Lands development capture. Landfall arrival plaza. Recorded October 15, 2026 with the development client and a boosted character on a disposable local server.*
 
 ## Learn the game
 

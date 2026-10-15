@@ -8,9 +8,9 @@ Invasions bring creature encounters into the world. Special events combine timed
 
 Read the announcement, location, active counters, and surrounding creatures before committing. Prepare healing and appropriate equipment, identify an escape route, and coordinate with other players. An invasion can include queued reinforcements, so the visible group is not always the entire encounter.
 
-![In motion: a Landfall invasion](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/invasion-20261015.gif)
+![In motion: a Landfall invasion](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/invasion-rabbitlands-20261015.gif)
 
-*Pre-rebrand development capture. Magic Burst and melee against a seeded Landfall invasion. Real local combat outcomes, boosted test character, October 15, 2026.*
+*Rabbit Lands development capture. Magic Burst and melee against a seeded Landfall invasion. Real local combat outcomes, boosted test character, October 15, 2026.*
 
 This local demonstration uses a seeded wave and boosted character. Red names distinguish its invaders. The normal server resolves movement, attacks, spell effects, kills, and rewards; the arranged town encounter does not establish natural spawns or beginner difficulty.
 

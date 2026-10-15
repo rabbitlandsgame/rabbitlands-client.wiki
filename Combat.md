@@ -10,9 +10,9 @@ Inspect your equipped weapon, shield or other protection, health, food, and heal
 
 Read health changes and combat feedback while you fight. A stronger-looking effect or larger creature in a gallery does not by itself establish the encounter's difficulty. Keep an escape route and avoid pulling additional creatures while you are learning.
 
-![Combat from above: sword and shield versus Dire Wolf](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-overhead-sword-20261015-v2.gif)
+![Combat from above: sword and shield versus Dire Wolf](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-overhead-sword-rabbitlands-20261015.gif)
 
-*Pre-rebrand development capture. Sword and shield versus Dire Wolf, normal-speed overhead capture. Prepared local encounter and boosted test character, October 15, 2026.*
+*Rabbit Lands development capture. Sword and shield versus Dire Wolf, normal-speed overhead capture. Prepared local encounter and boosted test character, October 15, 2026.*
 
 ## Fight at range
 
@@ -20,9 +20,9 @@ Ranging needs an appropriate weapon, ammunition, and distance. Expect a creature
 
 Magic adds [power and recipient selection](Magic). Confirm the spell's cost and scope before committing. A Burst needs a chosen area; a targeted bolt needs an eligible recipient.
 
-![Combat from above: Fire Burst versus Mossback Boars](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-overhead-fire-20261015-v3.gif)
+![Combat from above: Fire Burst versus Mossback Boars](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-overhead-fire-rabbitlands-20261015.gif)
 
-*Pre-rebrand development capture. Power 1 Fire Burst versus Mossback Boars, using the corrected steady overhead camera. Prepared local encounter and boosted character, October 15, 2026.*
+*Rabbit Lands development capture. Power 1 Fire Burst versus Mossback Boars, using the corrected steady overhead camera. Prepared local encounter and boosted character, October 15, 2026.*
 
 ## Retreat and recover
 

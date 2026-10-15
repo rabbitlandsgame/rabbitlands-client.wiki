@@ -30,9 +30,9 @@ Each creature is individually centred while rotating with an existing idle clip.
 
 Only the latest approved sheets are included. The Dragon Turtle is present in the scales, shells, and stingers set; superseded procedural entries and Winged Serpent footage are excluded.
 
-![In game: a mixed wildlife lineup](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/wildlife-20261015.png)
+![In game: a mixed wildlife lineup](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/wildlife-rabbitlands-20261015.png)
 
-*Pre-rebrand development capture. Dire Wolf, Moss Boar, Thunder Ram, Red Fox, and Otter placed together for a local capture. This is not a natural spawn group. October 15, 2026.*
+*Rabbit Lands development capture. Dire Wolf, Moss Boar, Thunder Ram, Red Fox, and Otter placed together for a local capture. This is not a natural spawn group. October 15, 2026.*
 
 ## Alphabetical creature directory
 
