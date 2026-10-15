@@ -4,7 +4,7 @@
 
 Armoured invertebrates and scaly creatures show claws, tails, shells and low silhouettes.
 
-![Creatures of Nymara 3/15: Scales, shells and stingers](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-scales-20261015-v3.gif)
+![Creatures of Nymara 3/39: Scales, shells and stingers](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-scales-20261015-v3.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 

@@ -4,7 +4,7 @@
 
 Familiar animal forms take on antlers, wings, horns and other legendary features.
 
-![Creatures of Nymara 15/15: Horned and winged legends](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-mythical-hybrids-20261015-v5.gif)
+![Creatures of Nymara 15/39: Horned and winged legends](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-mythical-hybrids-20261015-v5.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 
@@ -23,7 +23,7 @@ Read the labelled panels from left to right, top to bottom. The camera turns thr
 
 These are visual references, not natural spawn groups, combat ratings, or a drop table. Use the current game for encounter state and the [combat guide](Combat) for practical preparation. The [gameplay gallery](Gameplay-Gallery) shows selected creatures in actual local encounters.
 
-[All creature themes](Bestiary) · [Previous theme](Bestiary-14-Forest-spirits-and-treants)
+[All creature themes](Bestiary) · [Previous theme](Bestiary-14-Forest-spirits-and-treants) · [Next theme](Bestiary-16-Woodland-wolves-and-hounds)
 
 ---
 

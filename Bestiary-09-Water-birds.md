@@ -4,7 +4,7 @@
 
 Webbed feet, long necks and waterside silhouettes, from ducks and geese to pelicans, penguins and herons.
 
-![Creatures of Nymara 9/15: Water birds](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-water-birds-20261015-v5.gif)
+![Creatures of Nymara 9/39: Water birds](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-water-birds-20261015-v5.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 

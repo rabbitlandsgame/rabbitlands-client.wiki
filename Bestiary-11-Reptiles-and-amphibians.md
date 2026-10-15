@@ -4,7 +4,7 @@
 
 Coils, crests, shells, frills and external gills show the variety of reptiles and amphibians.
 
-![Creatures of Nymara 11/15: Reptiles and amphibians](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-reptiles-amphibians-20261015-v5.gif)
+![Creatures of Nymara 11/39: Reptiles and amphibians](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-reptiles-amphibians-20261015-v5.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 

@@ -4,7 +4,7 @@
 
 Small woodland mammals with long ears, bushy tails, slender bodies and distinctive markings.
 
-![Creatures of Nymara 6/15: Small woodland mammals](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-small-mammals-20261015-v5.gif)
+![Creatures of Nymara 6/39: Small woodland mammals](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-small-mammals-20261015-v5.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 

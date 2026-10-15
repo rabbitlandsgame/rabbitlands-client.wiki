@@ -4,7 +4,7 @@
 
 Spotted coats, flowing manes, snow camouflage and shadowy woodland predators share this big-cat set.
 
-![Creatures of Nymara 7/15: Big cats and prowlers](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-big-cats-20261015-v5.gif)
+![Creatures of Nymara 7/39: Big cats and prowlers](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-big-cats-20261015-v5.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 

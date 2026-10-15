@@ -4,7 +4,7 @@
 
 Bones, bindings, claws and creeping hands bring together six creatures of the restless dead.
 
-![Creatures of Nymara 4/15: The restless dead](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-undead-20261015-v3.gif)
+![Creatures of Nymara 4/39: The restless dead](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-undead-20261015-v3.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 

@@ -4,7 +4,7 @@
 
 Beaks, crests, colourful feathers and watchful canopy creatures bring this feathered set together.
 
-![Creatures of Nymara 8/15: Birds of the canopy](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-canopy-birds-20261015-v5.gif)
+![Creatures of Nymara 8/39: Birds of the canopy](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-canopy-birds-20261015-v5.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 

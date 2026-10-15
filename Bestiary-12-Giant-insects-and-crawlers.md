@@ -4,7 +4,7 @@
 
 Six giant arthropods with antennae, wings, mandibles, claws and many-jointed legs.
 
-![Creatures of Nymara 12/15: Giant insects and crawlers](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-giant-crawlers-20261015-v5.gif)
+![Creatures of Nymara 12/39: Giant insects and crawlers](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-giant-crawlers-20261015-v5.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 

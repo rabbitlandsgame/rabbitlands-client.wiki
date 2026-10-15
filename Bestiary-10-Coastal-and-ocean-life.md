@@ -4,7 +4,7 @@
 
 Streamlined swimmers, powerful flippers, tusks and armoured fins from the coasts and open water.
 
-![Creatures of Nymara 10/15: Coastal and ocean life](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-ocean-life-20261015-v5.gif)
+![Creatures of Nymara 10/39: Coastal and ocean life](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-ocean-life-20261015-v5.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 

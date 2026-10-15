@@ -4,7 +4,7 @@
 
 Animated stone and crystal guardians, shaped by frost, rivers, runes and the deep.
 
-![Creatures of Nymara 13/15: Golems of stone and crystal](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-stone-golems-20261015-v5.gif)
+![Creatures of Nymara 13/39: Golems of stone and crystal](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-stone-golems-20261015-v5.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 

@@ -4,7 +4,7 @@
 
 Tentacles, shells, fins and river wildlife share this water-themed set.
 
-![Creatures of Nymara 2/15: Rivers and reefs](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-water-20261015-v2.gif)
+![Creatures of Nymara 2/39: Rivers and reefs](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/creatures-water-20261015-v2.gif)
 
 *October 15, 2026 updated textured runtime models and idle clips. Individually centred framing; panels do not establish relative size. Pre-rebrand model preview.*
 
