@@ -1,6 +1,6 @@
 # Client Testing and Packaging
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 16, 2026.
 
 Use focused checks for the code or assets you change, then inspect the real client where presentation matters. Historical suites remain available for optional manual work; the migration does not configure automatic GitHub Actions or merge gates.
 
@@ -40,7 +40,7 @@ python godot-client/tools/build_release.py build --ref master `
   --update-signing-key "C:\path\to\private\signing-private.pem"
 ```
 
-This freezes one committed revision, exports and smoke-tests both platforms, and prepares a Windows installer, Linux archive, signed updates, checksums, release notes, and combined server policy under `../dist/releases/client-<full-client-commit>/`. Large downloads are divided into GitHub-supported files. Local master is the stable default; commit and promote the desired changes deliberately before selecting a release ref.
+This freezes one committed revision, exports and smoke-tests both platforms, and prepares a small Windows online installer, Linux archive, signed updates, checksums, release notes, and combined server policy under `../dist/releases/client-<full-client-commit>/`. Windows setup downloads and verifies the signed runtime files during installation. Players need an internet connection and do not manually collect installer slices. Raw source assets alone lack the imported resources and texture caches needed by the exported client. Large downloads use bounded GitHub-supported parts. Local master is the stable default; commit and promote the desired changes deliberately before selecting a release ref.
 
 Push the chosen client commit through the project SSH identity. Then, with GitHub CLI authenticated as **rabbitlandsgame**, upload the generated bundle:
 
@@ -48,13 +48,13 @@ Push the chosen client commit through the project SSH identity. Then, with GitHu
 python godot-client/tools/build_release.py upload --bundle "C:\rabbitlands\dist\releases\client-<full-client-commit>\release.json"
 ```
 
-The upload reuses **one current client release entry**, starting as a draft. Once all replacement files are verified, it removes the previous compiled downloads. Review the draft, then repeat with **`--publish`** to publish it. Each build still records its source commit and uses a matching tag for signed update URLs; compiled version history is not retained on GitHub. The script refuses an unrelated API account, a conflicting tag, or changed local assets. It uploads only the listed player assets and leaves server rollout separate. The [packaging reference](https://github.com/rabbitlandsgame/rabbitlands-client/blob/390e07df61d7337ccd63f269c86bb071c9b50faa/docs/client-updates.md#build-both-desktop-downloads) describes prerequisites and recovery in detail. No GitHub Actions workflow is added.
+The upload reuses **one current client release entry**, starting as a draft. Once all replacement files are verified, it removes the previous compiled downloads. Review the draft, then repeat with **`--publish`** to publish it. Each build still records its source commit and uses a matching tag for signed update URLs; compiled version history is not retained on GitHub. The script refuses an unrelated API account, a conflicting tag, or changed local assets. It uploads only the listed player assets and leaves server rollout separate. The [packaging reference](https://github.com/rabbitlandsgame/rabbitlands-client/blob/272cefd9253ad13a9f720f2fcc63e4299356137a/docs/client-updates.md#build-both-desktop-downloads) describes prerequisites and recovery in detail. No GitHub Actions workflow is added.
 
-The player-facing [installation guide](Access-and-Installation) links to [client Releases](https://github.com/rabbitlandsgame/rabbitlands-client/releases) and explains Windows installer slices and split Linux downloads.
+The player-facing [installation guide](Access-and-Installation) links to [client Releases](https://github.com/rabbitlandsgame/rabbitlands-client/releases) and explains the Windows online setup and split Linux downloads. A draft setup's public downloads become available after the release is published; validate its signed payload locally before publication.
 
 ## Source references
 
-- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/390e07df61d7337ccd63f269c86bb071c9b50faa/docs/client-updates.md)
+- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/272cefd9253ad13a9f720f2fcc63e4299356137a/docs/client-updates.md)
 - [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/README.md)
 - [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/PROJECT-IDENTITY.md)
 

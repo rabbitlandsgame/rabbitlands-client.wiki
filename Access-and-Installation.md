@@ -1,6 +1,6 @@
 # Access and Installation
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 16, 2026.
 
 Use the build supplied for your testing round. A downloadable client and a reachable server must be announced together; owning the Rabbit Lands domain does not mean public play is open.
 
@@ -14,12 +14,12 @@ Check the project's Discord announcements for server access. If testing is restr
 
 ### Windows x86_64
 
-1. Download the release's **`RabbitLands-Windows-…-setup.exe`**.
-2. If that release also has **`RabbitLands-Windows-…-setup-*.bin`** files, download **all** of those into the same folder as the setup executable. Keep their filenames unchanged.
-3. Run the setup executable. It installs for your Windows user without administrator rights.
+1. Download the current release's **`RabbitLands-Windows-…-setup.exe`**.
+2. Run it with an internet connection. Setup downloads and verifies the matching game files automatically; you do not need to download the update parts yourself.
+3. Complete setup. It installs for your Windows user without administrator rights.
 4. Start **RabbitLands** from the Start menu shortcut so the restart updater runs.
 
-Some older builds may supply a portable ZIP instead. Extract the complete folder and launch **RabbitLands.bat**; keep its accompanying files together.
+Always obtain setup from the current release. An older setup executable may no longer find its downloads after the compiled build is replaced. Setup uses prepared game files from GitHub Releases, so players do not need Godot or the repository's source archive.
 
 ### Linux x86_64
 
@@ -41,9 +41,9 @@ The platform JSON manifests and **`.update.zip.###`** files are downloaded by th
 
 ## Launch and connect
 
-Start **RabbitLands.bat**, **RabbitLands.sh**, or the installer shortcut. Enter the round's hostname, port, and encryption setting. The configured canonical hostname is `game.rabbitlandsgame.com`; its public availability still requires deployment verification. Local development remains available separately.
+Start **RabbitLands.bat**, **RabbitLands.sh**, or the installer shortcut. Use the server address announced for your testing round. The client defaults to verified TLS at `game.rabbitlandsgame.com:2001`; public availability still requires deployment verification. Local development remains available separately.
 
-The client supports direct TCP and verified TLS. When staff provide a TLS endpoint, select **Encrypted connection (TLS)** and use its announced port. Leave certificate verification enabled. A website address is not a substitute for the game's connection settings.
+The client verifies the server's certificate and hostname. A website address is not a substitute for the game's connection settings. Unencrypted loopback development requires the explicit option documented in the [source-build guide](Build-from-Source).
 
 Create your character through the native client screen, then follow [Your first session](Player-Quickstart). If the server requires a different build, follow the update prompt rather than trying to bypass compatibility checks.
 
@@ -55,7 +55,7 @@ Continue with [Updates and recovery](Updates-and-Recovery) and [Reporting proble
 
 ## Source references
 
-- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/390e07df61d7337ccd63f269c86bb071c9b50faa/docs/client-updates.md)
+- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/272cefd9253ad13a9f720f2fcc63e4299356137a/docs/client-updates.md)
 - [docs/client-compatibility.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/client-compatibility.md)
 - [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/PROJECT-IDENTITY.md)
 
