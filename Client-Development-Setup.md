@@ -21,11 +21,13 @@ Use **Godot 4.7.2 stable**, with matching export templates for packaging. Keep `
 godot --path godot-client
 ```
 
-The login screen accepts the server's connection settings. Local development can use:
+The login screen accepts the server's connection settings. The client always uses verified TLS for normal connections and never falls back to plain TCP. For a local development server without TLS, use the developer option, which defaults to `127.0.0.1:2000` and is never saved as a preference:
 
 ```sh
-godot --path godot-client -- --server=127.0.0.1 --port=2000
+godot --path godot-client -- --dev-plain-tcp
 ```
+
+`--server=HOST` and `--port=PORT` can be added to point it at another plain local server.
 
 A compatible server must be running. Access to the private server source and internal setup is handled by the maintainers; this public guide does not provide credentials or a bundled public backend.
 
