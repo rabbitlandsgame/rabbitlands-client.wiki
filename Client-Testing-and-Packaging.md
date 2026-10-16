@@ -15,6 +15,17 @@ python -m pytest tests
 
 The first command checks protocol framing and fixtures. The Python suite covers shared asset contracts and needs its test dependencies. Select narrower files when working on a particular subsystem. UI, model deformation, map navigation, and rendered effects also need the relevant live scene or integration capture.
 
+Before running headless tests on a fresh checkout or worktree, import the project once:
+
+```sh
+godot --headless --path godot-client --import
+```
+
+The `godot-client/.godot/` cache and, apart from a few kept exceptions, the `.import` files are ignored by Git. Without an import, `class_name` scripts fail to parse and assets report "No loader found". `--import` can exit 0 before it has finished; re-run it until the number of files under `godot-client/.godot/imported` stops growing.
+
+- A SceneTree test whose `_run` raises a `SCRIPT ERROR` can still print PASS, or never reach `quit()` and hang. Pass `--log-file`, search the log for `SCRIPT ERROR`, and run tests under a timeout.
+- Tests that change settings write `user://eloria_hud.cfg`. On Windows, point `APPDATA` at a scratch folder for test runs so your own settings are untouched, and give each concurrent run its own folder.
+
 Inspect `src/dev/model_validation.tscn` and `src/dev/world_validation.tscn` with Godot for representative model and world loading. Combat and spell showcase scenes are presentation reviews, not substitutes for an encounter against an authoritative server.
 
 ## Known source import issue

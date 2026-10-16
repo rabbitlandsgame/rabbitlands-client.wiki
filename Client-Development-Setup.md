@@ -31,6 +31,23 @@ godot --path godot-client -- --dev-plain-tcp
 
 A compatible server must be running. Access to the private server source and internal setup is handled by the maintainers; this public guide does not provide credentials or a bundled public backend.
 
+## Line endings
+
+On Windows, turn off newline conversion for the client checkout, either while cloning or in an existing clone:
+
+```sh
+git clone -c core.autocrlf=false https://github.com/rabbitlandsgame/rabbitlands-client.git
+git config core.autocrlf false
+```
+
+Git for Windows enables `core.autocrlf` system-wide by default, which checks out CRLF for text files not marked `-text`; files already checked out that way keep CRLF until they are checked out again. With `false`, the bytes on disk are the committed bytes. Most text files are LF, some are CRLF or mixed, and hash-bound inputs such as map sources are marked `-text` in `.gitattributes`. Check a file before rewriting it:
+
+```sh
+git ls-files --eol godot-client/README.md
+```
+
+`i/` is the committed newline and `w/` the one on disk, for example `i/lf w/lf`. Write with the newline the file already has; Python's default text mode on Windows writes CRLF.
+
 ## Work on a change
 
 `master` is the stable default; ongoing work uses `develop`. In the prepared workspace, develop tracks local master and pushes to origin/develop. Inspect your branch configuration before pulling. Use explicit review and merges for releases rather than assuming a push to develop publishes a player build.
