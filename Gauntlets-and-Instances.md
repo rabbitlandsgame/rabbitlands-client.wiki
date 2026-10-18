@@ -49,6 +49,14 @@ Running ahead on a trail does not activate every encounter at once. Creatures ma
 
 The entry announcement identifies the modifier and time limit. Trail roads normally allow 45 minutes; gated routes vary. The [directory](Gauntlet-Routes) gives the authored ranges.
 
+## The opening wave in game
+
+![Fighting the opening Shadow Warg wave on the Harrowcrag Road](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/gauntlet-encounter-rabbitlands-20261018.png)
+
+![A Fire Burst and ordinary combat during the Harrowcrag opening wave](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/gauntlets-rabbitlands-20261018.gif)
+
+*October 18 native-client capture: the opening Hollow Meadow wave on The Harrowcrag Road, at A fair fight. A prepared, boosted character was placed beside the opening wave on a disposable local server. The ordinary gauntlet spawned and scaled the creatures; Power 1 Fire Burst and combat spend real resources and resolve real damage. This short example shows the opening encounter, not a completed run or a cache claim.* [Play or download the full-size silent clip](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/gauntlets-rabbitlands-20261018.mp4).
+
 ## Claim rewards and leave
 
 Each participant claims a separate cache share once. **Interact with the cache yourself** after finishing; another player's claim does not collect yours. Cache claims also record gauntlet completion achievements.

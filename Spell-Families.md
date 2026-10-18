@@ -43,6 +43,10 @@ The three families known from the start are **Heal, Fire Bolt, and Restore Ether
 
 ## Choose a variant and power
 
+![The current spellbook shows Fire Burst, power, ether and materials](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-spellbook-rabbitlands-20261018.png)
+
+*October 18 native-client capture with a prepared, boosted character on a disposable local server. The preview is an illustration; [the current magic clip](Magic#practise-useful-outcomes) shows actual casting and costs.*
+
 A family may offer several recipient types. Those are separate variants, not separate books. For example, learning Heal does not make Heal Target use the same level and material requirements as Self Heal. Browse the selected recipient, then set power and check the actual cost.
 
 Damage, healing, protection, control, concealment, travel, and utility have different legal targets. Burst needs a chosen centre; Blink needs a legal landing; Recall uses configured arrivals; inventory utilities need an actual item selection. A preview illustrates the effect without performing it.

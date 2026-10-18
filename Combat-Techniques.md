@@ -4,6 +4,10 @@
 
 Techniques give melee fighters and archers active choices alongside ordinary attacks. Rabbit Lands is classless: you can learn any technique whose skill and equipment requirements you meet. A technique manual unlocks a move; it does not supply the required skill, weapon, shield, or ammunition.
 
+![The current Techniques tab with learned moves and the live Action pool](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/techniques-window-rabbitlands-20261018.png)
+
+*October 18 native-client capture on a disposable local server. Prepared, boosted character with learned manuals; the Action pool and available moves come from the server.*
+
 ## Open and prepare techniques
 
 Press **Ctrl+X** to open the Techniques tab of Spells and Techniques. Ctrl+S reopens that window on its last tab. Hold **Z** for the technique ring, or place techniques beside spells in the quick slots and use **Alt+number**. You can change these bindings in Settings → Controls. **Tab remains the map key.**
@@ -12,6 +16,10 @@ Heavy Blow, Measured Strike, and Fighting Retreat need no manual. Fighting Retre
 
 A targeted creature technique uses your selected eligible creature, otherwise the creature you are fighting, otherwise waits for a creature click. Intercept is a party protection move: choose a party member or let it look for a nearby member. This differs from [targeted magic](Magic), which waits for a deliberate target click.
 
+![The current Z technique ring over the game world](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/techniques-ring-rabbitlands-20261018.png)
+
+*The native technique ring, captured October 18 with the same prepared character. Its label shows Z; Tab remains the map key.*
+
 ## Rounds and action points
 
 A strike replaces your next melee swing; a shot replaces your next arrow. They share the ordinary combat round rather than creating a second stream of attacks. Instants act immediately. Brace and Riposte are stances: use one again to lower it; raising either lowers the other.
@@ -19,6 +27,10 @@ A strike replaces your next melee swing; a shot replaces your next arrow. They s
 The Action meter shows the pool techniques spend. Its maximum is **Rationality × 20**, and active characters recover Rationality points once a minute. A strike or shot that misses uses its round and cooldown but spends no action points. Instants pay when they act; a Charge cancelled before arrival costs nothing. Riposte also spends points on its counterattacks.
 
 Cooldowns below are in combat rounds, normally two seconds each. Read the live countdown when deciding what is ready.
+
+![Brace, Shield Bash and Heavy Blow in a live local fight](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/techniques-rabbitlands-20261018.gif)
+
+*Ten seconds at normal gameplay speed: Brace, Shield Bash, and Heavy Blow against a prepared Dire Wolf. Ordinary server hit, stun, cooldown, damage, and Action-point rules apply. Boosted character and increased creature health for demonstration, October 18.* [Play or download the full-size silent clip](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/techniques-rabbitlands-20261018.mp4).
 
 ## Technique catalogue
 

@@ -41,6 +41,10 @@ Regional exits are authored for their route. Death on a gated route returns you 
 
 ## Prepare without encounter spoilers
 
+![The opening Harrowcrag Road encounter in the current client](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/gauntlet-encounter-rabbitlands-20261018.png)
+
+*October 18 prepared local example with a boosted character, placed beside the opening wave. See the [short gameplay clip and its context](Gauntlets-and-Instances#the-opening-wave-in-game). This shows an early encounter rather than the route's later solutions.*
+
 Start with An easy ride or A fair fight, read the entry announcement, and agree who will lead, protect, heal, and collect supplies. Finish one encounter before spreading into the next. Save room for your personal cache and claim it before taking the exit.
 
 For route access or encounter problems, include the keeper, whether the route was gated or trail, the selected challenge, modifier, and current objective in your [report](Reporting-Problems).

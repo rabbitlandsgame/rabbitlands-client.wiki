@@ -1,6 +1,21 @@
 # Gameplay Screenshots and Examples
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 18, 2026.
+
+## October 18 gameplay guides
+
+These current examples use the native Rabbit Lands client and real, disposable local servers. Characters are boosted and encounters are prepared. Scripted inputs use normal gameplay handlers; videos preserve their captured elapsed time and contain no audio. They illustrate features rather than beginner difficulty or public-server availability.
+
+| Topic | Current screenshot | Short clip | Guide |
+| --- | --- | --- | --- |
+| Techniques | [Techniques tab](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/techniques-window-rabbitlands-20261018.png) and [Z ring](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/techniques-ring-rabbitlands-20261018.png) | [Brace, Shield Bash and Heavy Blow](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/techniques-rabbitlands-20261018.mp4) | [Fighting techniques](Combat-Techniques) |
+| Magic | [Current spellbook](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-spellbook-rabbitlands-20261018.png) | [Fire Bolt repeats and Fire Burst](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-rabbitlands-20261018.mp4) | [Magic](Magic) |
+| Gauntlets | [Harrowcrag opening wave](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/gauntlet-encounter-rabbitlands-20261018.png) | [Opening combat and Fire Burst](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/gauntlets-rabbitlands-20261018.mp4) | [Gauntlets and instances](Gauntlets-and-Instances) |
+| Mounts | [Moor Pony and controls](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/mounts-riding-rabbitlands-20261018.png) | [Calling and riding the pony](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/mounts-rabbitlands-20261018.mp4) | [Mounts and travel](Mounts-and-Travel) |
+
+The guides include animated previews as well as full-size screenshots and MP4 links. The gauntlet example uses a prepared placement near the first wave and does not show completion or cache rewards. The techniques and magic examples increase the demonstration creature's health to keep it present through the short recording.
+
+## October 15 archive
 
 The full-HUD examples were freshly recorded with Rabbit Lands branding on October 15, 2026, using the [development client snapshot](https://github.com/rabbitlandsgame/rabbitlands-client/tree/3c9e82504c55c1c4a67f470959a63d386797b703). The two cropped shoulder/side-camera clips remain dated pre-rebrand examples and are labeled individually. All encounters were recorded on disposable local servers with prepared encounters and boosted characters, not a public event or a new-player balance test.
 

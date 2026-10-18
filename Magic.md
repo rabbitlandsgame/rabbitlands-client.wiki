@@ -10,9 +10,9 @@ Every character starts knowing **Heal, Fire Bolt, and Restore Ether**. Learn the
 
 Open **Spells and Techniques / Ctrl+S**, select Magic, and choose a family and recipient. Read the description, required skill and nexus, selected power, ether, and materials. Its animated preview illustrates the effect; it does not spend resources or resolve a cast.
 
-![The spellbook showing Fire Burst](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/spellbook-rabbitlands-20261015.png)
+![The current Magic tab showing Fire Burst and its selected-power quote](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-spellbook-rabbitlands-20261018.png)
 
-*October 15 development capture on a disposable local server with a boosted test character. The layout predates the Techniques tab and current targeting update.*
+*October 18 native-client capture on a disposable local server with a prepared, boosted character. The Magic and Techniques tabs share the current window. The Fire Burst preview illustrates the effect without casting it.*
 
 ## Choose recipient and power
 
@@ -55,9 +55,9 @@ Start with a useful Self Heal while health is missing, then practise Fire Bolt a
 
 Read positive and negative status icons above actors, together with effect messages and resource changes. A visible animation or buff icon alone does not establish damage, healing, or complete protection.
 
-![Fire Bolt versus Thunder Ram](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-side-bolt-20261015-v4.gif)
+![Repeat casting Fire Bolt, followed by an aimed Fire Burst](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-rabbitlands-20261018.gif)
 
-*October 15 prepared local encounter with a boosted character and a steady recording camera. It demonstrates the effect, not beginner difficulty or the current targeting gesture.*
+*Ten seconds at normal gameplay speed: Power 1 Fire Bolt repeats against a deliberately chosen Dire Wolf, then an aimed Power 2 Fire Burst replaces it. Captured October 18 on a disposable local server; boosted character, prepared encounter, and increased creature health. The server resolves real targets, ether and reagent costs, damage, and repeat cancellation. This is a demonstration rather than beginner encounter balance.* [Play or download the full-size silent clip](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-rabbitlands-20261018.mp4).
 
 Nash's [Learn and experiment dispatches](Tutorial-Quest-Lines) teach costs, scopes, statuses, focuses, concealment, and travel in the ordinary world. [The Borrowed Sky](The-Borrowed-Sky) remains a focused practice adventure with its own borrowed setup.
 

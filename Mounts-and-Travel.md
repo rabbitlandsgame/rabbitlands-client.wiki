@@ -4,6 +4,10 @@
 
 The **Moor Pony** is a travel mount. The Landfall playtest profile grants it to authenticated characters and enables riding on published outdoor maps. Access follows your testing round's settings; creating a character on another server does not automatically enable mounts there.
 
+![The current Moor Pony, rider, and mount controls on Landfall](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/mounts-riding-rabbitlands-20261018.png)
+
+*October 18 native-client capture on Landfall, using a prepared, boosted character and the normal enabled outdoor mount settings on a disposable local server.*
+
 ## Call and ride
 
 | Action | Default control |
@@ -17,6 +21,10 @@ The **Moor Pony** is a travel mount. The Landfall playtest profile grants it to 
 Calling takes **1.5 seconds** and can start and finish while you are moving. Combat, immobilization, death, and changing maps interrupt a call. You can rebind the controls in Settings → Controls or use the mount buttons beside your character banner.
 
 Gallop spends endurance. When endurance runs out, the pony drops back to its ordinary pace. Endurance refills while you are not galloping; watch its meter before planning a long burst. Space has a different role on foot, where it recenters the camera.
+
+![Calling the Moor Pony and travelling at ordinary and gallop gaits](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/mounts-rabbitlands-20261018.gif)
+
+*About ten seconds at normal gameplay speed: call the pony, ride across the plaza, and switch to gallop. Scripted inputs use the ordinary server movement and mount handlers; the visible controls show R and Space. Prepared local character, October 18.* [Play or download the full-size silent clip](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/mounts-rabbitlands-20261018.mp4).
 
 ## Where riding works
 
