@@ -1,6 +1,6 @@
 # Updates and Recovery
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 18, 2026.
 
 Rabbit Lands supports signed background downloads and installation when you restart. This requires staff to publish and configure a matching release; the feature itself does not imply a new download or live service is available.
 
@@ -9,6 +9,10 @@ Rabbit Lands supports signed background downloads and installation when you rest
 Use **RabbitLands.bat**, **RabbitLands.sh**, or the installer shortcut so the package's restart updater can run. The game displays download progress, verifies the signed manifest, and verifies the downloaded parts before installation.
 
 The server identifies a particular compatible client build. A newer compatible descendant can remain installed, while an older or divergent build may need the chosen release. This uses build history rather than a filename date. An old package without a complete declaration may require a fresh initial installation.
+
+## Store managed installations
+
+A Steam-managed build uses Steam to own its installed client files and updates. Follow the store or testing round's instructions rather than mixing a standalone updater into that installation. Native Mac packaging is also supported by the tools; use only the package actually supplied in the current release.
 
 ## Finish an update
 
@@ -22,8 +26,8 @@ Settings remain in the retained user-data directory. A product rename does not i
 
 ## Source references
 
-- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/client-updates.md)
-- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/PROJECT-IDENTITY.md)
+- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/client-updates.md)
+- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/PROJECT-IDENTITY.md)
 
 ---
 

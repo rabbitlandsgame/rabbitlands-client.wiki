@@ -1,44 +1,66 @@
 # Magic and Spellcasting
 
-> **Documentation baseline:** October 15, 2026.
+> **Development gameplay:** October 18, 2026. Use a matching client and server build.
 
-Use the spellbook to understand a spell before casting it. The current catalogue groups **89 variants into 32 families**. Power changes a spell's strength or duration; recipient scope changes who it affects and what it costs.
+Magic combines a learned family, a recipient variant, a power choice, and the resources needed for that cast. The spellbook contains **32 families and 89 variants**; use the [family directory](Spell-Families) to find healing, protection, attacks, control, travel, and utility.
 
 ## Learn and inspect
 
-Additional families are learned by reading their spell tomes. Knowing a family does not bypass Magic-level or nexus requirements. Tome Keepers sell authored books; read the current spellbook requirements rather than relying on a demonstration character's unlocked abilities.
+Every character starts knowing **Heal, Fire Bolt, and Restore Ether**. Learn the other families by reading their tomes from Tome Keepers, including **Tessa on Landfall**. Research takes time. Knowing a family still leaves the Magic-level and nexus requirements of the selected variant in force.
 
-Open **Spells / Ctrl+S**, search or filter, and select a spell. Read its description, recipient type, selected power, ether, and material requirements. The animated preview illustrates the effect; it is not a cast and does not prove that a target was hit.
+Open **Spells and Techniques / Ctrl+S**, select Magic, and choose a family and recipient. Read the description, required skill and nexus, selected power, ether, and materials. Its animated preview illustrates the effect; it does not spend resources or resolve a cast.
 
-![Magic: read the spell before casting](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/spellbook-rabbitlands-20261015.png)
+![The spellbook showing Fire Burst](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/spellbook-rabbitlands-20261015.png)
 
-*Rabbit Lands development capture. The actual spellbook showing Fire Burst. October 15, 2026 local test capture; the animated preview is an illustration, not a resolved cast.*
+*October 15 development capture on a disposable local server with a boosted test character. The layout predates the Techniques tab and current targeting update.*
 
-## Cast with a deliberate scope
+## Choose recipient and power
 
-| Scope | Selection |
+| Scope | What you choose |
 | --- | --- |
-| Self | Your character |
-| Target | One eligible actor |
-| Allies | Eligible party or guild recipients around the caster |
-| Burst | A selected centre and surrounding area |
-| Location | A legal destination, such as a Blink landing |
-| Inventory or destination | An item selection or a configured travel arrival |
+| Self | Your own character |
+| Target | One eligible actor, selected by your deliberate click |
+| Allies | Eligible party or guild recipients around you |
+| Burst | A centre and its surrounding area |
+| Location | A legal point, such as a Blink landing |
+| Inventory or destination | An actual item and quantity, or a configured travel arrival |
 
-Hold Left Shift for the ring, browse a class and effect, right-click for recipient types, and scroll for power. Choose the effect, release Shift, then aim if required. Escape cancels. The Ring button and spellbook are alternatives. Alt+number activates a prepared shortcut; its corner badges retain the chosen power and recipient type.
+Power changes the effect's strength or duration and can change its costs. A different recipient can also change materials and requirements. Check the actual selected-power quote; the Power 1 catalogue quantities do not fully describe a larger investment.
 
-The server validates the target and actual costs. A charged matching focus can substitute for a paid anchor where supported. Use the displayed quote when experimenting with higher powers; the base book quantity is not a substitute for the selected-power quote.
+A paid anchor is part of some casts. Where supported, a matching charged focus can substitute for it. Check the selected spell and the focus's remaining charges rather than treating a focus as a universal replacement for materials.
 
-## Practice useful outcomes
+## Cast with the ring or quick slots
 
-Try a useful heal while health is missing, then learn an appropriate single-target attack before a large area effect. Restore Ether is a channel with reagent and time costs, and combat or health loss interrupts it. It is not an instant combat refill.
+Hold **Left Shift** for the spell ring. Browse a class and family, right-click for recipient types, and scroll for power. Choose the effect and release Shift, then aim if required. Releasing Shift without a selection dismisses the ring. The Ring button and spellbook offer alternatives, and Settings → Controls lets you rebind the held key.
 
-![Combat from the side: Fire Bolt versus Thunder Ram](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-side-bolt-20261015-v4.gif)
+Save a spell, recipient, and power in a quick slot and use **Alt+number** to prepare it. Its corner badges retain the recipient and power. Techniques can occupy those slots too; their costs are action points rather than ether.
 
-*Pre-rebrand development capture. Power 1 Fire Bolt versus Thunder Ram. Aster starts facing the creature; a steady side camera keeps both bodies visible. Recording camera and HUD crop; prepared local encounter, October 15, 2026.*
+**Targeted spells always wait for your own target click.** A selected or faced creature is not automatically used. Burst and location spells wait for ground selection, while utility spells open their relevant selection workflow. **Escape cancels targeting.** Invalid targets and refused casts do not pay spell costs.
 
-[The Borrowed Sky](The-Borrowed-Sky) teaches actual healing, costs, targeting, protection, movement, and utility spells. [Magic examples](Gameplay-Gallery) distinguishes its spellbook preview from a Fire Burst resolving against creatures.
+Movement is suppressed while a ring is open. Left Shift also participates in running controls; change the binding in Controls if the shared gesture does not suit your setup.
+
+## Repeat an attack spell
+
+Repeat casting is **off by default**. Enable it under **Settings → Gameplay**, or use `#autocast on` and `#autocast off`.
+
+With it enabled, deliberately cast a hostile **Target** spell on a creature. The server repeats that spell at the same power against the same target each combat round. Every repeat checks eligibility and pays the ordinary successful-cast costs. This does not repeat Self, Allies, Burst, healing, or travel spells.
+
+The status line identifies a repeating spell. **Escape**, walking, attacking, starting ranging, or casting something else stops it. A dead, unavailable, or out-of-range target, a refused cast, death, a map transfer, or logout also ends it. Turning the setting off stops an active repeat. Watch ether and materials while it runs.
+
+## Practise useful outcomes
+
+Start with a useful Self Heal while health is missing, then practise Fire Bolt against an appropriate creature using a deliberate target click. Confirm the recipient and actual result before moving on to Burst or party support.
+
+**Restore Ether is a channel.** It costs materials and time, occupies its channel, and ends on combat or health loss. It is not an instant combat refill or a free experience loop. [Focus Wraps](Recovery-and-Supplies) offer another form of recovery outside combat.
+
+Read positive and negative status icons above actors, together with effect messages and resource changes. A visible animation or buff icon alone does not establish damage, healing, or complete protection.
+
+![Fire Bolt versus Thunder Ram](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-side-bolt-20261015-v4.gif)
+
+*October 15 prepared local encounter with a boosted character and a steady recording camera. It demonstrates the effect, not beginner difficulty or the current targeting gesture.*
+
+Nash's [Learn and experiment dispatches](Tutorial-Quest-Lines) teach costs, scopes, statuses, focuses, concealment, and travel in the ordinary world. [The Borrowed Sky](The-Borrowed-Sky) remains a focused practice adventure with its own borrowed setup.
 
 ---
 
-[Wiki home](Home) · [Project identity](Project-Identity)
+[Wiki home](Home) · [Spell families](Spell-Families) · [Combat techniques](Combat-Techniques)

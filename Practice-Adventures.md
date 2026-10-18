@@ -1,8 +1,8 @@
 # Focused Practice Adventures
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 18, 2026.
 
-The watch quest lines provide the current ongoing route. Focused adventures also teach related systems through a longer self-contained situation. Older saved runs remain useful; the journal and current guide determine your active work.
+Nash's [watch quest lines](Tutorial-Quest-Lines) provide the ongoing route, mostly using your ordinary character and shared world. The focused adventures below are separate practice routes with borrowed profiles and their own recovery. A practice economy or prepared companion does not describe the requirements of a public dispatch.
 
 | Adventure | Focus | Resume command |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ The watch quest lines provide the current ongoing route. Focused adventures also
 | The First Commission | Shops, direct trade, Exchange, and proceeds | `#tutorial trading` |
 | The Sealed Road | Parties, support, and gauntlets | `#tutorial parties` |
 
-Use a current contact or Help entry to find available work. The command `#tutorial adventures` remains a way to request the adventure interface, but the newer watch-work conversation is the normal entry to the revised curriculum. Finish, pause, or leave according to the guide rather than trying to overwrite an active run.
+Use Help to find current work and follow the guide for practice access. The command `#tutorial adventures` remains a way to request the adventure interface, but the newer watch-work conversation is the normal entry to the revised curriculum. Finish, pause, or leave according to the guide rather than trying to overwrite an active run.
 
 ## Complete the requested action
 
@@ -29,7 +29,7 @@ Older Worship and PvP storyboard proposals should not be read as the current cur
 
 ## Source references
 
-- [docs/follow-up-tutorials/implementation.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/follow-up-tutorials/implementation.md)
+- [docs/follow-up-tutorials/implementation.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/follow-up-tutorials/implementation.md)
 
 ---
 

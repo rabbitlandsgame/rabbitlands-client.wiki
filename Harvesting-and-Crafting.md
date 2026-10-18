@@ -1,6 +1,6 @@
 # Harvesting Crafting and Research
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 18, 2026.
 
 Gathering, production, research, merchants, and loot form a connected supply chain. Begin with a useful item and work backwards from its recipe instead of collecting everything that fits in the pack.
 
@@ -24,7 +24,9 @@ Books are read over time. A production plan may require finishing research befor
 
 Use the native queue controls for repeated work. Check actual outputs, costs, and failure messages. Client manufacturing queues may need rebuilding after reconnecting; completed goods and server research progress are retained according to the saved character state.
 
-The [Make and repair quest line](Tutorial-Quest-Lines) introduces intermediate materials, batches, tailoring, lenses, and ammunition. [The Broken Workshop](Practice-Adventures) offers a focused production adventure. Rare results are not required to complete the revised training curriculum.
+The [Make and repair quest line](Tutorial-Quest-Lines) introduces intermediate materials, batches, tailoring, lenses, and ammunition. [The Broken Workshop](Practice-Adventures) offers a focused production adventure. Rare results are not required to complete the revised training curriculum. Public dispatches use real research clocks, ingredients, outputs, and costs.
+
+For useful early recipes, see [Bandages and Focus Wraps](Recovery-and-Supplies). Their alchemy recipes use a Mortar and Pestle, Cloth Roll, and Sage or Lavender. The tailoring Bandage recipe remains available. Inspect [individual equipment](Individual-Equipment-and-Unique-Items) before replacing or repairing it.
 
 ---
 

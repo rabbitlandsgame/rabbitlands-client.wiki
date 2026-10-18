@@ -1,6 +1,6 @@
 # Inventory Equipment and Storage
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 18, 2026.
 
 Inventory is the place to inspect what you carry, equip items, choose transfer quantities, and keep a useful load. Open it with Ctrl+I. Drag its title bar to move it and the lower-right grip to scale it.
 
@@ -8,11 +8,13 @@ Inventory is the place to inspect what you carry, equip items, choose transfer q
 
 Set the active quantity before moving a stack. Settings → Inventory contains six editable quantity shortcuts. Check which container you are interacting with: withdrawing from storage, dropping into the world, and equipping are different actions.
 
+Quick item slots accept number keys and Ctrl+number shortcuts; prepare the actual remedy or supply you intend to use.
+
 The inventory's **Get All** requests the ground bag on your tile, subject to capacity and load checks. Clicking a bag can walk you onto it before opening; leaving its tile closes the bag window. A bag's appearance does not guarantee room in your pack.
 
 ## Protect useful equipment
 
-Inspect comparison information before replacing a weapon or garment. Keep tools, healing, ammunition, and spell materials in mind when planning a trip. Equipment with individual condition is not interchangeable with every copy of the same item name; inspect the actual item before trading or repairing it.
+Inspect comparison information before replacing a weapon or garment. Keep tools, healing, ammunition, and spell materials in mind when planning a trip. Equipment with individual condition is not interchangeable with every copy of the same item name. Read its Object number, durability, quality, and saved effects before trading or repairing it; see [Individual equipment and unique items](Individual-Equipment-and-Unique-Items). Tracked pieces can occupy separate positions even when their names match.
 
 Bulk **Store All** and **Drop All** actions have protection switches. Right-click the relevant bulk-action control to protect edge rows or columns, and inspect the switches in Inventory settings before using a bulk action with valued supplies.
 
@@ -26,7 +28,7 @@ The first [watch quest](Player-Quickstart) introduces supplies and tools; later 
 
 ## Source references
 
-- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/README.md)
+- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/godot-client/README.md)
 
 ---
 

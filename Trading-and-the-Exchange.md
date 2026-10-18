@@ -1,12 +1,12 @@
 # Trading and the Nymara Exchange
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 18, 2026.
 
 NPC shops, direct player trade, and the Nymara Exchange serve different purposes. Always inspect the item, quantity, unit price, and total before accepting a transaction.
 
 ## Shops and direct trade
 
-Merchants provide their current stock and prices. For a direct player trade, review both sides through the normal confirmation stages. If equipment has individual condition, confirm that the selected instance is the one you intend to exchange. A matching name alone is not a complete check.
+Talk to a merchant to open the shop. Ordinary merchants buy creature loot and harvestables as well as offering their stocked goods. Check unit prices, required bundles, and exact totals: a two-for-one sale requires a complete pair, and Max leaves an odd item in your pack. See [Recovery and supplies](Recovery-and-Supplies) for preparing and replenishing. For a direct player trade, review both sides through the normal confirmation stages. If equipment has individual condition, confirm that the selected instance is the one you intend to exchange. A matching name alone is not a complete check.
 
 ## Find a listing
 
@@ -20,7 +20,7 @@ My listings supports the same search controls and starts with newest listings fi
 
 Sales history shows your completed sales, including item, quantity, buyer, amount earned, and UTC time. Partial purchases appear separately. In history, the name filter searches buyers. Older sales without an existing economy record may not be reconstructable.
 
-The Explore and provide [quest line](Tutorial-Quest-Lines) and [The First Commission](Practice-Adventures) teach these actions using a practice economy. Its scripted buyer and prices are training fixtures, not public-market offers.
+The Explore and provide [quest line](Tutorial-Quest-Lines) uses the real Exchange and ordinary public transactions. [The First Commission](Practice-Adventures) is separate practice: its scripted buyer and teaching prices do not establish public-market offers. Inspect [individual equipment](Individual-Equipment-and-Unique-Items) when selecting a particular copy for sale.
 
 ---
 

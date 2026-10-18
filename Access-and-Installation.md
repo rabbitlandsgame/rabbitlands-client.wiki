@@ -1,6 +1,6 @@
 # Access and Installation
 
-> **Documentation baseline:** October 16, 2026.
+> **Documentation baseline:** October 18, 2026.
 
 Use the build supplied for your testing round. A downloadable client and a reachable server must be announced together; owning the Rabbit Lands domain does not mean public play is open.
 
@@ -33,6 +33,10 @@ Extract into a user-owned folder such as `~/Games`, open the resulting **RabbitL
 
 The archive preserves executable permissions. Keep the full extracted game folder together, including its updater and `eloria-assets` directory.
 
+### Mac and Steam availability
+
+The build tools now support native Mac packaging and Steam-managed desktop delivery. Use a Mac package only when the current release actually offers it, and follow its release instructions. Steam support in the tools does not announce a store launch or testing entitlement. The package or store launcher supplied for your round determines its update flow.
+
 ### Verify downloads
 
 The release includes **SHA256SUMS**. Compare each downloaded file's SHA-256 with its entry before running setup or extracting. On Windows, use `Get-FileHash <filename> -Algorithm SHA256` in PowerShell; on Linux, use `sha256sum <filename>`.
@@ -56,8 +60,8 @@ Continue with [Updates and recovery](Updates-and-Recovery) and [Reporting proble
 ## Source references
 
 - [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/272cefd9253ad13a9f720f2fcc63e4299356137a/docs/client-updates.md)
-- [docs/client-compatibility.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/client-compatibility.md)
-- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/PROJECT-IDENTITY.md)
+- [docs/client-compatibility.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/client-compatibility.md)
+- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/PROJECT-IDENTITY.md)
 
 ---
 

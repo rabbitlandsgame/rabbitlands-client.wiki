@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 18, 2026.
 
 ## Can I play now
 
@@ -8,7 +8,7 @@ Use the current Discord announcements for testing access and the matching build.
 
 ## Which systems are supported
 
-Windows and Linux packages are supported by the build tools. Use the package supplied for your round. Godot 4.7.2 is a contributor requirement, not a separate player installation requirement. [Compatibility launchers](Troubleshooting) help diagnose graphics problems.
+Use the platform package actually offered for your testing round. Windows and Linux distribution is established in the build tools; Mac packaging and Steam-managed update support are newer additions. That support alone does not announce a Mac download or Steam launch. Godot 4.7.2 is a contributor requirement, not a separate player installation requirement. [Compatibility launchers](Troubleshooting) help diagnose graphics problems.
 
 ## Where do new characters begin
 
@@ -17,6 +17,8 @@ The configured home is Landfall. New characters receive the revised Watchpost op
 ## Is this Eternal Lands
 
 Rabbit Lands is an independent project with no official affiliation or endorsement. Its history includes an earlier client fork; today's client uses Godot and the project's authored world. Retained names and licences are explained in [Project identity](Project-Identity).
+
+For a practical gameplay comparison, read [Coming from Eternal Lands](Coming-from-Eternal-Lands).
 
 ## What can I contribute
 

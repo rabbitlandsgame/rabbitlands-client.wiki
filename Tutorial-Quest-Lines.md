@@ -1,8 +1,8 @@
 # Watchpost Tutorial Quest Lines
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 18, 2026.
 
-After [Help for the Watchpost](Player-Quickstart), ask Ilyon, Nesh, or Hemmen about the watch's work. The revised curriculum has four independent ordered lines. Each contact offers the next unfinished quest in a line and explains the job and reward before you agree.
+After [Help for the Watchpost](Player-Quickstart), ask **Nash, Wayfinder**, about the watch's work. He offers four independent ordered lines and explains the job and reward before you agree. Thirty-one dispatches, including the finale, use your real character and ordinary world. Five lessons remain optional isolated practice.
 
 | Line | What you practise | First job |
 | --- | --- | --- |
@@ -11,21 +11,23 @@ After [Help for the Watchpost](Player-Quickstart), ask Ilyon, Nesh, or Hemmen ab
 | Make and repair | Production chains, clothing, lenses, ammunition, equipment, and repair | Light for the Late Patrol |
 | Learn and experiment | Magic, builds, knowledge, worship, and other controlled experiments | A Little Borrowed Fire |
 
-You may progress across the lines without a three-quest allowance. A completed line awards its dispatch seal. The shared finale, **The Watch Between Lights**, requires all four seals and offers different ways to carry out the final field job.
+You may progress across several lines together. A completed line awards its dispatch seal. The shared finale, **The Watch Between Lights**, requires all four seals. Optional practice lessons do not gate the seals or finale.
 
-## Enter, pause, and resume
+## Accept switch and resume
 
-Use **Help → Ask about watch work**. If a contact is nearby it opens the conversation; otherwise it marks a nearby contact's post. Accepting a job adds it to the journal and activates its objective card.
+Use **Help → Ask about watch work** to find the contact, then choose a topic at Nash. Accepted public quests stay in the journal; the guide tracks the most recently selected one. Choose another active topic at Nash to switch the tracked guide. Hiding the guide leaves progress active, and `#tutorial resume` restores it.
 
-At safety, `#tutorial lines` saves the current lesson and returns to the nearby public contact's conversation. Each quest keeps its own checkpoint. `#tutorial retry` restores the remaining practice exercise and records assistance. `#tutorial replay Txx` replays a completed quest without paying its fixed reward again. Use the journal's current title and objective to identify the right lesson.
+Reconnecting preserves accepted work and saved completion. Issued mixing supplies cover five sets of the required recipe once; tools are issued once. Overflow supplies go to ordinary storage. Reopening a quest or reconnecting does not refill them. Buy replacement stock from Venn with ordinary gold. Repair and appraisal lessons track their exact issued pieces and offer paid replacements if those pieces are lost.
 
-## Understand borrowed practice
+## Ordinary work and optional practice
 
-The opening takes place on the served isles; later lessons use controlled practice areas and borrowed profiles. Ordinary practice possessions and experience do not become public inventory or public trading stock. Authored lesson rewards are credited to your permanent character. A full pack can send completion items to storage; read the completion message.
+Public dispatches observe real gathering, crafting, combat, research, storage, trade, and travel. Keep ordinary action XP and crafted goods except for requested deliveries. Research runs on its ordinary clock, and costs are real. Ressa provides public storage, Venn sells supplies, and a marked reading shelter supports the early work near Nash.
 
-Issued small tools are permanent issues. Retrying restores practice materials, not broken tools. Obtain replacements through the ordinary practice merchant where offered. Rare harvests and rare crafting results are not mandatory completion conditions.
+The party dispatch requires a willing real teammate. The mail dispatch needs a real recipient, who may be offline. Invasion work uses real status information and an ordinary patrol; you do not need to start or wait for a scheduled invasion.
 
-Some older adventures remain resumable. Existing completion credit is handled by the saved character rather than requiring you to repeat everything. [Practice adventures](Practice-Adventures), [The Last Lantern](The-Last-Lantern), [The Second Bell](The-Second-Bell), and [The Borrowed Sky](The-Borrowed-Sky) explain those focused routes.
+Five optional lessons retain borrowed practice: **What Kind of Adventurer**, **An Offering Freely Given**, **Know the Boundary**, **Hold the Crossing**, and **The Changing Road**. Their borrowed possessions and ordinary practice experience stay separate from public progress. Completed dispatches can also be replayed through their practice routes, without paying fixed rewards again. Follow the practice guide when pausing or retrying those exercises.
+
+Completed credit remains saved. An older ordinary practice quest can resume on its new public route with new objectives, while previously paid rewards remain credited. Borrowed practice goods are not imported into ordinary inventory.
 
 ## Curriculum reference
 
@@ -52,11 +54,11 @@ The order below follows the current curriculum. Titles identify the saved lesson
 | A Clear Shot | Ranging, ammunition, distance, weapon changes |
 | A Companion on the Road | Summoning, ownership, costs, combat restrictions |
 | Bring Everyone Home | Party, communication, support, shared encounters |
-| Know the Boundary | PvP eligibility, zone rules, consent, safe exit |
+| Know the Boundary | Optional practice: PvP eligibility, zone rules, consent, safe exit |
 | The Right Protection | Elemental gear, cape perks, dual wielding, two-handed gear |
 | The Second Alarm | Invasions, multiple attackers, focus, boss phases |
-| Hold the Crossing | Territory support, entry, contested objectives, temporary bonuses |
-| The Changing Road | Party leadership, scaling, reconnects, mutators, early exit |
+| Hold the Crossing | Optional practice: Territory support, entry, contested objectives, temporary bonuses |
+| The Changing Road | Optional practice: Party leadership, scaling, reconnects, mutators, early exit |
 
 ### Make and repair
 
@@ -76,8 +78,8 @@ The order below follows the current curriculum. Titles identify the saved lesson
 | Quest | What it teaches |
 | --- | --- |
 | A Little Borrowed Fire | Magic, targeting, power, ether |
-| What Kind of Adventurer | Overall, attributes, nexus, perks, research |
-| An Offering Freely Given | Worship, offerings, conflicts, ranks, blessings |
+| What Kind of Adventurer | Optional practice: Overall, attributes, nexus, perks, research |
+| An Offering Freely Given | Optional practice: Worship, offerings, conflicts, ranks, blessings |
 | The Right Circle | Self, Target, Allies and Burst scopes, cast cancellation |
 | The Wrong Kind of Wound | Status effects, wards, antidotes, Dispel, buff duration |
 | The Focus That Fades | Anchors, focuses, charges, echoes, ether cost |

@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/rabbitlands-logo.png" alt="Rabbit Lands logo with the gold and silver rabbit-ear RL crest" width="320">
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 18, 2026.
 
 Rabbit Lands (RL) is an independently developed fantasy MMORPG about exploration, combat, crafting, magic, and life in a persistent multiplayer world. This is the public guide for players, testers, and people contributing to the Godot client.
 
@@ -13,9 +13,11 @@ Rabbit Lands (RL) is an independently developed fantasy MMORPG about exploration
 1. Read [Access and installation](Access-and-Installation).
 2. Follow [Your first session](Player-Quickstart) on Landfall.
 3. Keep [Controls](Controls) and [Interface and settings](Interface-and-Settings) nearby.
-4. Ask the watch about its work and choose a [tutorial quest line](Tutorial-Quest-Lines).
+4. After the Watchpost opening, ask **Nash, Wayfinder**, about the four [quest lines](Tutorial-Quest-Lines).
 
-Prefer to build your own client? Follow [Build and run from source](Build-from-Source) for Windows or Linux.
+Coming from Eternal Lands? Start with the [practical comparison](Coming-from-Eternal-Lands). Read [Gameplay updates](Gameplay-Updates) for the October 15–18 changes and use the build announced for your testing round.
+
+Prefer to build your own client? Follow [Build and run from source](Build-from-Source).
 
 ![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-rabbitlands-20261015.png)
 
@@ -23,7 +25,12 @@ Prefer to build your own client? Follow [Build and run from source](Build-from-S
 
 ## Learn the game
 
-Start with [combat](Combat), [magic](Magic), [inventory and storage](Inventory-and-Storage), and [harvesting and crafting](Harvesting-and-Crafting). Continue into [progression](Character-Progression), [trading](Trading-and-the-Exchange), [parties and guilds](Parties-and-Guilds), [summoning](Summoning), and [invasions and events](Invasions-and-Events).
+| What you want to do | Guides |
+| --- | --- |
+| Fight and cast | [Combat](Combat), [techniques](Combat-Techniques), [magic](Magic), [spell families](Spell-Families), [recovery](Recovery-and-Supplies) |
+| Prepare and earn | [Individual equipment](Individual-Equipment-and-Unique-Items), [inventory and storage](Inventory-and-Storage), [crafting](Harvesting-and-Crafting), [trading](Trading-and-the-Exchange) |
+| Take on adventures | [Quest lines](Tutorial-Quest-Lines), [gauntlets](Gauntlets-and-Instances), [route directory](Gauntlet-Routes), [invasions](Invasions-and-Events) |
+| Travel and grow | [Mounts](Mounts-and-Travel), [progression](Character-Progression), [parties and guilds](Parties-and-Guilds), [summoning](Summoning) |
 
 Explore [Landfall and the isles](Landfall-and-the-Isles), [Nymara's mainland regions](Regions), the [eight playable races](Playable-Races), and the [bestiary](Bestiary). The [gameplay gallery](Gameplay-Gallery) brings together the current demonstration screenshots and GIFs.
 
@@ -35,8 +42,8 @@ The product is Rabbit Lands. Eloria remains a lore name and appears in some reta
 
 ## Source references
 
-- [README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/README.md)
-- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/PROJECT-IDENTITY.md)
+- [README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/README.md)
+- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/PROJECT-IDENTITY.md)
 
 ---
 

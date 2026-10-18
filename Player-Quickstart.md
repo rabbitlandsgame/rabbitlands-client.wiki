@@ -1,6 +1,6 @@
 # Your First Session
 
-> **Documentation baseline:** October 15, 2026.
+> **Documentation baseline:** October 18, 2026.
 
 New characters using the current served home begin on **Landfall**. Your first useful goal is to help the watch, learn the ordinary windows, and leave with a small supply of food and healing.
 
@@ -22,13 +22,15 @@ If your journal instead shows an older six-stage opening, keep following that sa
 
 ## Choose your next job
 
-After helping Ilyon, continue his conversation and ask about the watch's work. **Ilyon, Nesh, and Hemmen** introduce four independent [quest lines](Tutorial-Quest-Lines). The NPC explains the task and reward before you accept. Acceptance adds it to your journal and activates its objective card.
+After helping Ilyon, find **Nash, Wayfinder**, and ask about the watch's work. He offers four independent [quest lines](Tutorial-Quest-Lines) and explains the task and reward before acceptance. Your journal keeps the accepted quests; choosing a quest topic at Nash selects the guide you track.
+
+Most dispatches use your real character in the shared world: you keep ordinary action experience and crafted goods, and spend real supplies. Five lessons remain optional isolated practice. Read the offered task before accepting, especially when it needs another player.
 
 Try a short loop before travelling far: gather a required resource, make something useful, inspect your equipment, and store surplus materials. [Inventory and storage](Inventory-and-Storage), [crafting](Harvesting-and-Crafting), and [Landfall services](Landfall-and-the-Isles) explain those steps.
 
 ## Keep progress and ask for help
 
-Read the current objective instead of treating every marker as a completion trigger. A lesson may need a successful craft, a resolved spell, or an actual transfer. Reconnecting preserves saved progress. The Help window can direct you to nearby watch work. See [tutorial recovery](Tutorial-Quest-Lines) if a practice exercise needs to be paused or retried.
+Read the current objective instead of treating every marker as a completion trigger. A lesson may need a successful craft, a resolved spell, or an actual transfer. Reconnecting preserves saved progress. The Help window can direct you to nearby watch work. Hiding the guide leaves quests active; `#tutorial resume` restores it. See [quest recovery](Tutorial-Quest-Lines) for supplies, switching work, and the separate practice routes. Prepare [recovery supplies](Recovery-and-Supplies), learn a [technique](Combat-Techniques), and try [riding](Mounts-and-Travel) if your testing round enables it.
 
 ---
 
