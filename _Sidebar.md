@@ -46,6 +46,7 @@
 - [Regions of Nymara](Regions)
 - [Playable Races](Playable-Races)
 - [Creature Bestiary and Galleries](Bestiary)
+- [Creature Stats and Difficulty](Creature-Stats)
 - [Gameplay Gallery](Gameplay-Gallery)
 
 **Support**

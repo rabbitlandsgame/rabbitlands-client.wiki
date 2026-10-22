@@ -32,7 +32,7 @@ Prefer to build your own client? Follow [Build and run from source](Build-from-S
 | Take on adventures | [Quest lines](Tutorial-Quest-Lines), [gauntlets](Gauntlets-and-Instances), [route directory](Gauntlet-Routes), [invasions](Invasions-and-Events) |
 | Travel and grow | [Mounts](Mounts-and-Travel), [progression](Character-Progression), [parties and guilds](Parties-and-Guilds), [summoning](Summoning) |
 
-Explore [Landfall and the isles](Landfall-and-the-Isles), [Nymara's mainland regions](Regions), the [eight playable races](Playable-Races), and the [bestiary](Bestiary). The [gameplay gallery](Gameplay-Gallery) brings together the current demonstration screenshots and GIFs.
+Explore [Landfall and the isles](Landfall-and-the-Isles), [Nymara's mainland regions](Regions), the [eight playable races](Playable-Races), and the [bestiary](Bestiary). Compare all current creatures in the [Creature Stats and Difficulty Guide](Creature-Stats). The [gameplay gallery](Gameplay-Gallery) brings together the current demonstration screenshots and GIFs.
 
 ## Contribute to the client
 

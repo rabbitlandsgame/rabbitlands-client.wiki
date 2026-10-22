@@ -1,6 +1,15 @@
 # Creature Bestiary
 
-> **Documentation baseline:** October 15, 2026.
+## Creature stats
+
+The [Creature Stats and Difficulty Guide](Creature-Stats) covers all **246 current
+definitions**, including named bosses, with portraits, Attack, Defense, health,
+damage and armor. It includes the October 21 development balance and an
+interactive offline guide with habitats, drops and full attributes.
+
+## Creature model galleries
+
+> **Gallery snapshot:** October 15, 2026.
 
 Explore **232 distinct updated creature models across 39 themed sheets**, with six creatures in each sheet. The latest 24 sheets add 142 previously unshown creatures. Two ordinary creatures recur as clearly marked references so every theme has six panels; those repeats are counted once in the directory.
 
