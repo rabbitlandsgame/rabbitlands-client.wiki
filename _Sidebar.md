@@ -7,6 +7,7 @@
 - [Access and Installation](Access-and-Installation)
 - [Controls](Controls)
 - [Interface and Settings](Interface-and-Settings)
+- [Customizable HUD](Customizable-HUD)
 - [Gameplay Updates](Gameplay-Updates)
 
 **Combat and magic**

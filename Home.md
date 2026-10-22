@@ -19,6 +19,8 @@ Coming from Eternal Lands? Start with the [practical comparison](Coming-from-Ete
 
 Prefer to build your own client? Follow [Build and run from source](Build-from-Source).
 
+**October 22 HUD update (`develop`):** compare the five designs and watch Classic being manually rebuilt in the [customizable HUD guide](Customizable-HUD). Classic becomes the new-install default, with five custom design slots and an improved editor.
+
 ![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-rabbitlands-20261015.png)
 
 *Rabbit Lands development capture. Landfall arrival plaza. Recorded October 15, 2026 with the development client and a boosted character on a disposable local server.*

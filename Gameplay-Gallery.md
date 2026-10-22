@@ -1,5 +1,11 @@
 # Gameplay Screenshots and Examples
 
+## October 22 — Customizable HUD
+
+Compare [all five HUD designs](Customizable-HUD#five-starting-designs) and watch [Classic being rebuilt through the editor](Customizable-HUD#watch-classic-being-rebuilt-into-adventure). Captures use actual client controls in the offline Landfall sandbox, with sample party/chat/resource data. The manual-edit GIF plays at 2× speed and does not switch to the Adventure preset. This update is on `develop`; use the build announced for your testing round.
+
+![Five HUD designs](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/hud-presets-rabbitlands-20261022.png)
+
 > **Documentation baseline:** October 18, 2026.
 
 ## October 18 gameplay guides

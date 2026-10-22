@@ -1,8 +1,10 @@
 # Interface and Settings
 
-> **Documentation baseline:** October 18, 2026.
+> **HUD update:** October 22, 2026 (`develop`). Other settings retain the October 18 documentation baseline.
 
-Open settings with **Ctrl+O**, the Options icon, or the Options button. Preferences apply immediately. The tabs scroll independently so controls remain reachable on smaller displays.
+Open settings with **Ctrl+O**, the Options icon, or the Options button. Ordinary preferences apply immediately. The HUD editor previews a session until **Done & save**; **Cancel** discards it. The tabs scroll independently so controls remain reachable on smaller displays.
+
+The [customizable HUD guide](Customizable-HUD) shows **Classic**, **Compact**, **Modular**, **Adventure**, and **Minimal**, plus a manual editing walkthrough. Classic is the new-install default. Save up to five custom designs, and edit components individually with resizing, docking, colors, curved meters and visibility controls.
 
 | Tab | What you can adjust |
 | --- | --- |
