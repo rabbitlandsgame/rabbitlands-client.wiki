@@ -1,51 +1,54 @@
 # Controls
 
-> **Documentation baseline:** October 18, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
-The controls below describe the migrated client. **Settings → Controls** is the place to inspect or change bindings. Movement stops while a text field or several modal windows have focus; close the window or release typing focus when a key appears unresponsive.
+Inspect or change bindings in **Settings → Controls**. Typing and modal menus can suppress movement or camera keys; release text focus with Escape before diagnosing a binding.
 
 | Action | Default control |
 | --- | --- |
-| Move relative to the camera | W A S D; combine keys for diagonals |
-| Request running | Hold Shift while moving |
-| Turn the character | Q / E |
-| Recenter on foot / toggle gallop while mounted | Space |
-| Call, cancel, or dismount the pony | R |
-| Full map / minimap | Tab / Alt+M |
-| Chat / release typing focus | T / Escape |
-| Full chat history | Backtick / tilde |
-| Attack selected target | Alt+A |
-| Sit or stand | Alt+S |
+| Move; request running | W A S D; hold Shift |
+| Turn character | Q / E |
+| Rotate camera; raise or lower view | Left / Right; Up / Down |
+| Mouse camera rotation; zoom | Hold mouse-wheel button and drag; scroll |
+| Recenter on foot; fast pace mounted | Space |
+| Mount call, cancel or dismount | R |
+| Full map; minimap | Tab; Alt+M |
+| Chat; release typing focus | T; Escape |
+| Session chat history | Backtick / tilde |
+| Attack selected target; sit or stand | Alt+A; Alt+S |
+| Range lock; stationary attack click | Alt+R; hold Alt while clicking |
 | Inventory | Ctrl+I |
 | Spells and Techniques, last tab | Ctrl+S |
-| Techniques tab / technique ring | Ctrl+X / hold Z |
-| Manufacturing | Ctrl+M |
-| Quest journal | Ctrl+G |
-| Statistics / ranging | Ctrl+A / Ctrl+T |
-| Help / settings | Ctrl+H / Ctrl+O |
+| Techniques tab; technique ring | Ctrl+X; hold Z |
+| Spell ring; prepared spell or technique | Hold Left Shift; Alt+number |
+| Quick item positions 1–8 | 1–8 or Ctrl+1–8 |
+| Manufacturing; quest journal | Ctrl+M; Ctrl+G |
+| Statistics; ranging | Ctrl+A; Ctrl+T |
+| Exchange; storage preview | Ctrl+Shift+E; Ctrl+Shift+S |
+| Leaderboards | Ctrl+Shift+L |
+| Help; settings | Ctrl+H; Ctrl+O |
 
 ## Movement and camera
 
-WASD samples the current camera orientation, combines the keys, then requests one of the server's eight tile directions. Turning the camera while holding a movement key steers the requested direction. The server still decides whether each movement is legal. Clicking a distant creature can approach it and start combat when you reach attack range; use care when selecting a hostile target.
+Movement requests eight tile directions and remains subject to server collision. Keyboard movement follows the current camera orientation. Clicking distant ground requests a route; clicking a creature can approach and engage it.
 
-## Magic controls
+Camera arrows rotate and tilt around your player. Adjust keyboard camera speed in Settings → Camera, from 15–180 degrees per second (default 90). Camera keys pause while typing or navigating menus.
 
-Hold Left Shift to open the spell ring. Hover a class and effect, use the displayed numbers, right-click to cycle recipient types, and scroll to change power. Choose the effect and release Shift before aiming. Releasing Shift without choosing dismisses the ring. The **Ring** button offers a mouse-operated alternative. Escape cancels targeting. Movement is suppressed while the ring is open; rebind controls if the shared Shift gestures do not suit your setup.
+With a bow or crossbow equipped, **range lock** keeps ground clicks from walking you away while target clicks can still attack. The R status indicator shows the saved lock. Holding Alt temporarily selects the attack sword; missing a target does not turn that click into movement.
 
-Alt+number activates a prepared spell or technique shortcut. Spell badges show the saved recipient type and power. Targeted spells always wait for your own target click; Escape cancels. Techniques have their own action-point and cooldown rules. See [Magic](Magic) and [Combat techniques](Combat-Techniques).
+## Spell and technique rings
 
-Hold Z for the technique ring. Tab opens the map. Settings → Controls includes both rings, conflict notices, and a reset to the default keys. Quick item slots also accept Ctrl+number. While mounted, R calls/cancels/dismounts and Space toggles gallop; see [Mounts and travel](Mounts-and-Travel).
+Hold Left Shift for the spell ring. Select an effect, release Shift, then choose a target when required. Right-click cycles recipient types and the wheel changes power. Releasing without selecting dismisses the ring. Escape cancels targeting. The shared Shift/run gesture can be rebound.
 
-## Windows
+Hold Z for techniques. Alt+number uses a prepared spell or technique. Targeted spells wait for your click; techniques use their own targeting, action-point and cooldown rules. See [Magic](Magic) and [Combat techniques](Combat-Techniques).
 
-Drag title bars to move windows. Inventory and ground bags scale from their lower-right grip; chat and party panels resize and retain their layout. [Interface and settings](Interface-and-Settings) covers display preferences.
+## Windows and shortcuts
 
-## Source references
+Drag title bars to move windows. Use the [HUD editor](Customizable-HUD) for interface components and [inventory editing](Inventory-and-Storage#choose-an-inventory-design) for backpack sections. **Untrack** hides a quest guide without losing progress; Track in Ctrl+G restores it.
 
-- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/godot-client/README.md)
-- [godot-client/src/app/main.gd](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/godot-client/src/app/main.gd)
-- [docs/magic-tutorial/implementation.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/magic-tutorial/implementation.md)
+The Exchange and Storage preview shortcuts open browsing, not permission to transact remotely. Use the current [service rules](Trading-and-the-Exchange#browse-prices-anywhere).
+
 
 ---
 
-[Wiki home](Home) · [Project identity](Project-Identity)
+[Wiki home](Home) · [Gameplay updates](Gameplay-Updates) · [Reporting problems](Reporting-Problems)

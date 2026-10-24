@@ -1,52 +1,44 @@
 # Rabbit Lands Player and Client Wiki
 
-<img src="https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/rabbitlands-logo.png" alt="Rabbit Lands logo with the gold and silver rabbit-ear RL crest" width="320">
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
-> **Documentation baseline:** October 18, 2026.
+<img src="https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/rabbitlands-logo.png" alt="Rabbit Lands logo" width="320">
 
-Rabbit Lands (RL) is an independently developed fantasy MMORPG about exploration, combat, crafting, magic, and life in a persistent multiplayer world. This is the public guide for players, testers, and people contributing to the Godot client.
-
-**Development status:** player packages and gameplay are being tested. The configured public hostname is not a confirmed live service. Use an announced testing round's build and connection details. There is no confirmed public launch date in this snapshot.
+Rabbit Lands (RL) is an independently developed fantasy MMORPG about exploration, combat, crafting, magic and life in Nymara. Begin on Landfall, learn through ordinary jobs and optional practice, and prepare for adventures with other players.
 
 ## Start playing
 
-1. Read [Access and installation](Access-and-Installation).
-2. Follow [Your first session](Player-Quickstart) on Landfall.
+1. [Get the current build and connection instructions](Access-and-Installation).
+2. Follow [Your first session](Player-Quickstart).
 3. Keep [Controls](Controls) and [Interface and settings](Interface-and-Settings) nearby.
-4. After the Watchpost opening, ask **Nash, Wayfinder**, about the four [quest lines](Tutorial-Quest-Lines).
+4. After the Watchpost opening, ask **Nash, Wayfinder**, about the [quest lines](Tutorial-Quest-Lines).
 
-Coming from Eternal Lands? Start with the [practical comparison](Coming-from-Eternal-Lands). Read [Gameplay updates](Gameplay-Updates) for the October 15–18 changes and use the build announced for your testing round.
+Coming from Eternal Lands? Read the [practical comparison](Coming-from-Eternal-Lands). For help, use Discord **gameplay-help**; public bugs belong in **bug-reports**, and restricted testing reports in **playtest-bugs**.
 
-Prefer to build your own client? Follow [Build and run from source](Build-from-Source).
+## Current status
 
-**October 22 HUD update (`develop`):** compare the five designs and watch Classic being manually rebuilt in the [customizable HUD guide](Customizable-HUD). Classic becomes the new-install default, with five custom design slots and an improved editor.
+The gameplay guides were reviewed against client `b7810dc0` and the matching October 24 server develop snapshot. [Gameplay updates](Gameplay-Updates) identifies the additions, including gauntlet readiness and shared loot, nine mounts, Provoke and the new inventory designs.
 
-![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-rabbitlands-20261015.png)
+Use the build and server announced for your round. [Public desktop downloads](https://github.com/rabbitlandsgame/rabbitlands-client/releases/latest) can lag develop; a download does not announce open server access. There is no confirmed launch date here.
 
-*Rabbit Lands development capture. Landfall arrival plaza. Recorded October 15, 2026 with the development client and a boosted character on a disposable local server.*
+## Find a guide
 
-## Learn the game
-
-| What you want to do | Guides |
+| Your next task | Start here |
 | --- | --- |
-| Fight and cast | [Combat](Combat), [techniques](Combat-Techniques), [magic](Magic), [spell families](Spell-Families), [recovery](Recovery-and-Supplies) |
-| Prepare and earn | [Individual equipment](Individual-Equipment-and-Unique-Items), [inventory and storage](Inventory-and-Storage), [crafting](Harvesting-and-Crafting), [trading](Trading-and-the-Exchange) |
-| Take on adventures | [Quest lines](Tutorial-Quest-Lines), [gauntlets](Gauntlets-and-Instances), [route directory](Gauntlet-Routes), [invasions](Invasions-and-Events) |
-| Travel and grow | [Mounts](Mounts-and-Travel), [progression](Character-Progression), [parties and guilds](Parties-and-Guilds), [summoning](Summoning) |
+| Fight or cast | [Combat](Combat), [techniques](Combat-Techniques), [magic](Magic), [spell families](Spell-Families), [recovery](Recovery-and-Supplies) |
+| Prepare supplies and equipment | [Inventory and storage](Inventory-and-Storage), [individual equipment](Individual-Equipment-and-Unique-Items), [crafting](Harvesting-and-Crafting), [trading](Trading-and-the-Exchange) |
+| Plan a group adventure | [Gauntlets](Gauntlets-and-Instances), [routes](Gauntlet-Routes), [parties and bots](Parties-and-Guilds), [party loot](Party-Loot-and-Exchange) |
+| Explore the world | [Mounts](Mounts-and-Travel), [Landfall and the isles](Landfall-and-the-Isles), [mainland lore](Regions), [races](Playable-Races), [bestiary](Bestiary), [creature stats](Creature-Stats) |
+| Learn and progress | [Quest lines](Tutorial-Quest-Lines), [practice adventures](Practice-Adventures), [progression and rankings](Character-Progression), [summoning](Summoning) |
+| Solve a problem | [Troubleshooting](Troubleshooting), [updates and recovery](Updates-and-Recovery), [reporting](Reporting-Problems), [FAQ](FAQ) |
 
-Explore [Landfall and the isles](Landfall-and-the-Isles), [Nymara's mainland regions](Regions), the [eight playable races](Playable-Races), and the [bestiary](Bestiary). Compare all current creatures in the [Creature Stats and Difficulty Guide](Creature-Stats). The [gameplay gallery](Gameplay-Gallery) brings together the current demonstration screenshots and GIFs.
+## Contribute and explore the project
 
-## Contribute to the client
+[Build and run from source](Build-from-Source), then follow the contributor links for architecture, assets, networking and focused checks. [Current and historical examples](Gameplay-Gallery) retain their actual recording dates.
 
-Begin with [Client development setup](Client-Development-Setup), then [Client architecture](Client-Architecture), [Assets and world integration](Client-Assets-and-Worlds), [Networking](Client-Networking), and [Testing and packaging](Client-Testing-and-Packaging).
+The product is **Rabbit Lands**, with **rabbitlandsgame.com** as its canonical domain. Eloria and Nymara remain valid lore and compatibility names. See [Project identity](Project-Identity), [Credits and licensing](Credits-and-Licensing) and [Development history](Development-History).
 
-The product is Rabbit Lands. Eloria remains a lore name and appears in some retained file paths; Nymara names remain in authored world content. See [Project identity](Project-Identity), [FAQ](FAQ), and [Credits and licensing](Credits-and-Licensing).
-
-## Source references
-
-- [README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/README.md)
-- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/PROJECT-IDENTITY.md)
 
 ---
 
-[Wiki home](Home) · [Project identity](Project-Identity)
+[Wiki home](Home) · [Gameplay updates](Gameplay-Updates) · [Reporting problems](Reporting-Problems)

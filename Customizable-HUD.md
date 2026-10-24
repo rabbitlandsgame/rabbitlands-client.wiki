@@ -81,4 +81,8 @@ You can move the minimap during gameplay by dragging its visible round rim or sq
 
 ## Source and verification
 
-[Client implementation](https://github.com/rabbitlandsgame/rabbitlands-client/commit/04cb0678b88de7d993ff84891cbb44e60ced3620) · [Editor usability review](https://github.com/rabbitlandsgame/rabbitlands-client/blob/04cb0678b88de7d993ff84891cbb44e60ced3620/docs/design/hud-modernization-2026-10-21/editor-audit-2026-10-22.md). The default, custom-slot, editor, chat/compass, gameplay minimap drag, alignment and manual rebuild checks passed.
+[Client implementation](https://github.com/rabbitlandsgame/rabbitlands-client/commit/04cb0678b88de7d993ff84891cbb44e60ced3620) · [Editor usability review](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/design/hud-modernization-2026-10-21/editor-audit-2026-10-22.md). The default, custom-slot, editor, chat/compass, gameplay minimap drag, alignment and manual rebuild checks passed.
+
+## Inventory has its own designs
+
+The October 24 [inventory designer](Inventory-and-Storage#choose-an-inventory-design) saves independently of the main HUD. Its Unified compact default and five custom slots do not replace Classic or the five main HUD custom slots.

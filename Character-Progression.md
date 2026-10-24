@@ -1,6 +1,6 @@
 # Character Progression
 
-> **Documentation baseline:** October 15, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Progression combines skill experience, Overall progress, attributes, nexus, research, equipment, and perks. These affect different parts of a build; a higher value in one place does not remove every requirement elsewhere.
 
@@ -21,6 +21,14 @@ Ordinary experience earned by the borrowed practice profile is separate from per
 Check a spell's Magic and nexus gates, a recipe's research, and the protection supplied by your actual equipment. A screenshot of a boosted character is an illustration of a system rather than a recommended new-character build.
 
 Continue with [Achievements and titles](Achievements-and-Titles), [Magic](Magic), and [Harvesting and crafting](Harvesting-and-Crafting).
+
+## Carry growth capes and rankings
+
+At Carry 4, capacity is 160 EMU through Overall 20, 280 at 50, 480 at 100 and 680 at 200. Growth slows after 100. Each invested Carry point still adds 20 EMU; finishing a tutorial does not remove carrying capacity.
+
+**Mara Vell** sells ten perk capes on Landfall. Each carries its stated perk tier; inspect the actual item and effective perk state rather than assuming it replaces your earned choices. Their inventory icons are distinct.
+
+The trophy icon or **Ctrl+Shift+L** opens **22 ranking boards**. Search or expand categories, then choose **All time** or **Last 30 days**. Rankings and podium portraits describe recorded progress; they are separate from [achievements and wearable titles](Achievements-and-Titles).
 
 ---
 

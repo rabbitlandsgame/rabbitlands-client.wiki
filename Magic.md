@@ -1,6 +1,6 @@
 # Magic and Spellcasting
 
-> **Development gameplay:** October 18, 2026. Use a matching client and server build.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Magic combines a learned family, a recipient variant, a power choice, and the resources needed for that cast. The spellbook contains **32 families and 89 variants**; use the [family directory](Spell-Families) to find healing, protection, attacks, control, travel, and utility.
 
@@ -60,6 +60,10 @@ Read positive and negative status icons above actors, together with effect messa
 *Ten seconds at normal gameplay speed: Power 1 Fire Bolt repeats against a deliberately chosen Dire Wolf, then an aimed Power 2 Fire Burst replaces it. Captured October 18 on a disposable local server; boosted character, prepared encounter, and increased creature health. The server resolves real targets, ether and reagent costs, damage, and repeat cancellation. This is a demonstration rather than beginner encounter balance.* [Play or download the full-size silent clip](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-rabbitlands-20261018.mp4).
 
 Nash's [Learn and experiment dispatches](Tutorial-Quest-Lines) teach costs, scopes, statuses, focuses, concealment, and travel in the ordinary world. [The Borrowed Sky](The-Borrowed-Sky) remains a focused practice adventure with its own borrowed setup.
+
+## Mounted casting
+
+Ranged attacks and spells can remain mounted on enabled maps; actual melee dismounts. Choose targets and pay ordinary costs as usual. See [mount rules](Mounts-and-Travel#maps-and-combat) and [creature focus](Combat#targets-and-focus).
 
 ---
 

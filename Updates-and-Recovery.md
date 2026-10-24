@@ -1,6 +1,6 @@
 # Updates and Recovery
 
-> **Documentation baseline:** October 18, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Rabbit Lands supports signed background downloads and installation when you restart. This requires staff to publish and configure a matching release; the feature itself does not imply a new download or live service is available.
 
@@ -24,10 +24,16 @@ Record whether failure occurred during download, verification, restart, or launc
 
 Settings remain in the retained user-data directory. A product rename does not itself mean accounts or character progress were reset. Wipe policies, if any, are announced for a testing round. Never send your password or account token with an update report.
 
+## Package updates and removal
+
+Current standalone installations verify independent packages and download changed ones. Startup can offer a newer published client; the prompt does not apply a download by itself. Use the normal launcher or the supplied standalone updater to complete installation and restart. Older package layouts can migrate by running the current release's matching updater beside the installation.
+
+Use **RabbitLands-uninstall.exe** or **RabbitLands-uninstall.x86_64**, or Windows Installed apps for an Inno installation, to remove the game and download cache. The uninstaller asks for confirmation and retains player settings outside the installation. Steam-managed files remain under Steam's update/removal flow.
+
 ## Source references
 
-- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/client-updates.md)
-- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/PROJECT-IDENTITY.md)
+- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/client-updates.md)
+- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/PROJECT-IDENTITY.md)
 
 ---
 

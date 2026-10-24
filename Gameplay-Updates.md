@@ -1,5 +1,20 @@
 # Gameplay Updates
 
+## October 19 to 24 2026
+
+These are implemented develop features. Use the announced matching build; this entry does not open a public server or replace a testing round's instructions.
+
+- **Gauntlets:** shared Ready/Start, native species selection, 90-minute normal limits, class-based bots and mounted routes. [Rules](Gauntlets-and-Instances).
+- **Rewards and trade:** a shared loot ledger, locked personal rewards, storage delivery, NPC buyback, beam exit and party-owned Exchange listings with price/withdrawal votes. [Party loot](Party-Loot-and-Exchange).
+- **Riding:** nine mounts, saved coats, supported-map continuity and mounted ranged attacks/spells. [Mounts](Mounts-and-Travel).
+- **Combat:** 25 techniques including Provoke, one ordinary outgoing target/attack clock, fixed focus, range lock and stationary targeting. [Combat](Combat).
+- **Interface:** Classic HUD, separate inventory designs with Unified compact as default, new camera controls, remote Exchange/storage viewing and ranking boards. [Interface](Interface-and-Settings).
+- **World and creatures:** refreshed Landfall cartography, 22 underground sections and current giant-creature stats/size. Eleven statblocks changed since the October 21 guide; drops no longer advertise the 65 equipment items whose acquisition is disabled. [Creature reference](Creature-Stats).
+- **Assets:** quiver fittings/paintings, ten distinct perk cape icons and 47 installed creature animation draft baselines. Artistic review remains separate from runtime installation.
+- **Desktop distribution:** Windows setup and Linux's one-file download helper, independent signed packages and updater/uninstaller support. [Installation](Access-and-Installation).
+
+The [October 22 HUD walkthrough](Customizable-HUD) remains available. Existing screenshots and devlogs retain their dates.
+
 ## October 15 to 18 2026
 
 These changes are merged into the development branches. Use the build and server settings announced for your testing round; this page does not announce a stable release or a new server opening.

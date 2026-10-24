@@ -4,8 +4,10 @@
 
 The [Creature Stats and Difficulty Guide](Creature-Stats) covers all **246 current
 definitions**, including named bosses, with portraits, Attack, Defense, health,
-damage and armor. It includes the October 21 development balance and an
+damage and armor. It includes the October 24 development balance and an
 interactive offline guide with habitats, drops and full attributes.
+
+For current native scale, see the [giant-creature comparisons](Creature-Stats#giant-creature-size-comparisons). The stats page and its offline companion share the same current definitions.
 
 ## Creature model galleries
 

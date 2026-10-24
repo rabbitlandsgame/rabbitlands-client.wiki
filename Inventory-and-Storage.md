@@ -1,35 +1,44 @@
 # Inventory Equipment and Storage
 
-> **Documentation baseline:** October 18, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
-Inventory is the place to inspect what you carry, equip items, choose transfer quantities, and keep a useful load. Open it with Ctrl+I. Drag its title bar to move it and the lower-right grip to scale it.
+Open Inventory with **Ctrl+I**. Inspect and equip gear, use supplies, select transfer quantities and manage the items your character carries. Inventory design changes presentation; the pack still has **36 server positions and eight equipment positions**.
 
-## Quantities and transfers
+## Choose an inventory design
 
-Set the active quantity before moving a stack. Settings → Inventory contains six editable quantity shortcuts. Check which container you are interacting with: withdrawing from storage, dropping into the world, and equipping are different actions.
+Choose **Settings → HUD**, **Settings → Inventory**, or **••• → Inventory design**. The five defaults are **Unified compact**, **Tabbed satchel**, **Edge dock**, **Adaptive inspect** and **Shallow bottom tray**. Unified compact is the starting design for new installations. Inventory designs are saved separately from the main [HUD layout](Customizable-HUD).
 
-Quick item slots accept number keys and Ctrl+number shortcuts; prepare the actual remedy or supply you intend to use.
+![Native Unified compact inventory design](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/inventory-unified-rabbitlands-20261024.png)
 
-The inventory's **Get All** requests the ground bag on your tile, subject to capacity and load checks. Clicking a bag can walk you onto it before opening; leaving its tile closes the bag window. A bag's appearance does not guarantee room in your pack.
+*October 24 native interface preview with sample items and resources.*
 
-## Protect useful equipment
+Choose **Edit inventory…** to move or resize backpack, equipment, preview and inspection sections. Adjust columns, slot size, position, colors, opacity and borders. Undo, Redo, Reset this section and Restore default help recover a design. Save keeps changes; Cancel or Escape discards them. Each default remembers its edits, and up to **five named custom inventory designs** can be saved.
 
-Inspect comparison information before replacing a weapon or garment. Keep tools, healing, ammunition, and spell materials in mind when planning a trip. Equipment with individual condition is not interchangeable with every copy of the same item name. Read its Object number, durability, quality, and saved effects before trading or repairing it; see [Individual equipment and unique items](Individual-Equipment-and-Unique-Items). Tracked pieces can occupy separate positions even when their names match.
+Search dims nonmatching slots without moving them. The short preview sits below the pack; **Look** or its arrow opens full details. A popover can be pinned while inspecting other items.
 
-Bulk **Store All** and **Drop All** actions have protection switches. Right-click the relevant bulk-action control to protect edge rows or columns, and inspect the switches in Inventory settings before using a bulk action with valued supplies.
+## Quantities and supplies
 
-## Storage and favourite lists
+Set **Qty** or **All** before picking up, depositing, withdrawing or dropping. Additional quantity shortcuts and bulk protections are in **•••** and Inventory settings. The first eight backpack positions feed the item quick bar, with **1–8** or **Ctrl+1–8** shortcuts.
 
-Storage can use a compact view or dock beside inventory. Set docking and window scales under Inventory preferences. Make a small, understandable transfer first when learning the layout.
+**Get All** requests the ground bag on your tile, subject to capacity and load. Leaving a bag's tile closes its window. Right-click bulk Store All/Drop All controls or use **Protection…** to protect useful slots before a bulk action.
 
-Named Item Lists record favourite item sets. They help repeat familiar preparation, but the server still decides what you own and can transfer. Saved lists are not additional storage slots or guaranteed stock.
+Inspect the specific piece's Object number, durability, quality and effects before equipping, repairing or trading. See [individual equipment](Individual-Equipment-and-Unique-Items).
 
-The first [watch quest](Player-Quickstart) introduces supplies and tools; later [quest lines](Tutorial-Quest-Lines) teach load, equipment comparison, and storage through actual actions.
+## Storage and preview
 
-## Source references
+Open normal storage through its keeper or chest. Right-click the title to choose **Docked bank**, which moves storage and inventory together. Inventory's quantity shortcuts also control transfers. Double-click a stored item to withdraw it.
 
-- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/godot-client/README.md)
+You can walk with storage open by clicking the world, Tab map or minimap. It closes automatically at **eight tiles** from its source. Named Item Lists help repeat a loadout; they are not extra capacity or guaranteed stock.
+
+The chest icon or **Ctrl+Shift+S** opens **Storage preview** anywhere. Browse categories, filters and item details, but transfer and favorite-list collection are disabled. Visit the keeper for ordinary transfers.
+
+## Trade stored items
+
+When **both players are within four tiles of storage**, direct trade offers can use **Storage** as their source. A selected partner offer can also be received into storage. Both players must remain nearby until completion; cancelled offers return to their original source.
+
+Gauntlet shares are delivered to storage through the [party loot ledger](Party-Loot-and-Exchange). For shops, remote price browsing and listings, use [Trading and the Exchange](Trading-and-the-Exchange).
+
 
 ---
 
-[Wiki home](Home) · [Project identity](Project-Identity)
+[Wiki home](Home) · [Gameplay updates](Gameplay-Updates) · [Reporting problems](Reporting-Problems)

@@ -1,78 +1,68 @@
 # Gauntlets and Instances
 
-> **Development gameplay:** October 18, 2026. Use a matching client and server build.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
-A gauntlet is a private combat run for you or your party. Choose a route and challenge at its keeper, work through encounters, and claim your own reward cache before leaving. Ordinary gauntlets use your real character, equipment, supplies, and progression. Borrowed [practice adventures](Practice-Adventures) have their own rules.
+A gauntlet is a private combat run using your real character, equipment, supplies and progression. [Borrowed practice adventures](Practice-Adventures) have separate rules. Choose a [route](Gauntlet-Routes), prepare the party, clear its encounters and review the [party loot ledger](Party-Loot-and-Exchange).
 
-## Start a run
+## Prepare and start
 
-1. Prepare healing, food, ammunition, spell materials, and room for loot. Inspect equipment condition.
-2. Meet at the keeper. **Rellan, Landfall's Gauntlet Keeper**, offers the nine trail roads; regional keepers offer their own gated routes. Use the [route directory](Gauntlet-Routes).
-3. If grouped, have the party leader speak. Members must be on the same map within eight tiles of the keeper to travel together. The keeper asks for confirmation if members would be left behind.
-4. Choose the road, then its difficulty. Read the offered level and entry response before departing.
+1. Bring healing, food, ammunition and spell materials; inspect equipment condition.
+2. Have the leader choose a road and challenge at its keeper. **Rellan on Landfall** offers the nine trail roads; regional keepers offer gated routes.
+3. Review the shared ready window. Every human, including the leader, must choose **Ready**. Party members do not need to gather within a keeper-radius or be on the same map for admission.
+4. Once everyone is ready, the leader chooses **Start**. Becoming all-ready never starts the run automatically.
 
-The authored routes allow **one to six players**, subject to the keeper's current settings, available copies, and each participant's route cooldown. An entry cooldown begins when you enter, so leaving early does not immediately reset eligibility.
+Offline members block departure. Roster changes reset readiness; a leadership change cancels the selection. A disconnect clears that member's consent, and reconnecting requires a new Ready choice. Any member can withdraw readiness or cancel the check. Current routes allow **one to six participants**, including bots; the ordinary party limit is eight. Entry cooldowns, available copies and other route requirements still apply.
 
-## Choose difficulty
+The leader may add **Vanguard, Ranger, Arcanist or Warden** bots in the party or ready window. Bots are automatically ready and occupy participant slots, but receive no loot allocation or party-exchange vote. See [Parties and companions](Parties-and-Guilds).
 
-The run starts from the strongest attending member's combat level, based on Attack and Defense. Bringing a stronger player can therefore raise the encounter level. Group size also changes trail-wave numbers.
+## Choose a challenge
 
-| Choice | What to expect |
+The strongest attending human's combat level and the selected challenge determine the encounter budget. Ordinary waves choose suitable **native species** for the map's theme; their stats are not scaled down or up to imitate another level. Boss and miniboss bonuses are separate. Read the offered challenge rather than assuming the same species always appears.
+
+| Choice | Encounter selection budget |
 | --- | --- |
-| An easy ride | Below the group's base level, with reduced rare-cache chances |
-| A fair fight | The group's base level |
-| A hard road | Higher level and more reward rolls |
-| A brutal road | A larger level increase and better rare-cache chances |
-| An impossible challenge | The highest challenge and reward multipliers; the name is a warning |
+| An easy ride | Below the group's base level |
+| A fair fight | Around the base level |
+| A hard road | Higher |
+| A brutal road | Higher again |
+| An impossible challenge | Highest; extra boss and miniboss strength can exceed player limits |
 
-Low-level choices remain separated by minimum level steps. The keeper's displayed level is more useful than assuming a difficulty always means the same fixed enemy roster. Harder runs increase reward opportunities; no choice guarantees a particular rare item.
+Party size changes encounter numbers. Harder challenges can improve reward opportunities, but never guarantee a specific rare item. [Creature stats](Creature-Stats) describes native strengths, including the giant spiders and scorpion.
 
-## Gated routes and trail roads
+## Follow the route and timer
 
 | Gated route | Trail road |
 | --- | --- |
-| Rooms and gates control progress. Clear the required encounter to open the next section. | An open road connects arenas without gates. The next arena activates after the preceding one is cleared. |
-| Forks can close the unchosen path. The final court leads to a reward vault. | Entering the active arena starts its wave pulses. Reinforcements can arrive before every creature from the previous pulse is dead. |
-| Death returns you outside to the run's return destination. | During an active run, death returns you after a delay to the furthest reached checkpoint fire, or the trailhead before the first fire. |
+| Clear required rooms and gates. A fork can close the unchosen path. | Clear successive arenas and reinforcement pulses; running ahead does not activate every wave. |
+| Defeat returns you outside to the route's return destination. | During a living run, defeat returns you after a delay to the furthest checkpoint fire, or the trailhead before the first fire. |
 
-Running ahead on a trail does not activate every encounter at once. Creatures may return home healed when an arena is abandoned. A route's wave leaders can react differently from ordinary creatures to [control techniques](Combat-Techniques).
+Gauntlet defeat retains carried items and returns you at full health. Ordinary routes have a **90-minute** limit. **Swift** removes one quarter, leaving **67 minutes 30 seconds**. The countdown and expiry warnings show the run's actual remaining time. Most entry cooldowns are six hours; the [route directory](Gauntlet-Routes) identifies the four-hour exception.
 
-## Read the run modifier
+Frenzy increases creature health, Hunted releases pressure earlier, Bounty increases final cache rolls, and Swift shortens the timer. Read the entry modifier. Abandoned arenas can let creatures return home healed.
 
-| Modifier | Change |
-| --- | --- |
-| Frenzy | Creatures have more health. |
-| Hunted | Gated rooms can be occupied early; on trails the horn releases reinforcements sooner. |
-| Bounty | The final cache pays twice the usual number of rolls. |
-| Swift | A quarter less time is available. |
-| Swarm | On routes that offer it, waves immediately pursue the party. |
+## Ride and fight
 
-The entry announcement identifies the modifier and time limit. Trail roads normally allow 45 minutes; gated routes vary. The [directory](Gauntlet-Routes) gives the authored ranges.
+Mounts are enabled on current gated and trail gauntlets. Gates, collision and encounter requirements still apply. Actual melee dismounts; ranged attacks and spells use the normal mounted rules. See [Mounts and travel](Mounts-and-Travel).
 
-## The opening wave in game
+## Review loot and leave
 
-![Fighting the opening Shadow Warg wave on the Harrowcrag Road](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/gauntlet-encounter-rabbitlands-20261018.png)
+Creature drops are reserved in the **party loot ledger**. A successful clear adds each human's locked personal cache reward. The leader reviews shared allocations, optional payments and sales, then delivers shares directly to personal storage. You do not need to make pack room and manually collect a separate cache stack.
 
-![A Fire Burst and ordinary combat during the Harrowcrag opening wave](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/gauntlets-rabbitlands-20261018.gif)
+Use **Save & exit to beam** to confirm delivery and return remaining run members to their home beam. Closing the ledger preserves its contents; reopen **Gauntlet loot**, use the reward cache or enter **#gauntletloot**. The [loot guide](Party-Loot-and-Exchange) explains approvals, sales and party listings.
 
-*October 18 native-client capture: the opening Hollow Meadow wave on The Harrowcrag Road, at A fair fight. A prepared, boosted character was placed beside the opening wave on a disposable local server. The ordinary gauntlet spawned and scaled the creatures; Power 1 Fire Burst and combat spend real resources and resolve real damage. This short example shows the opening encounter, not a completed run or a cache claim.* [Play or download the full-size silent clip](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/gauntlets-rabbitlands-20261018.mp4).
+## Recover an interrupted run
 
-## Claim rewards and leave
+Reconnect while the run remains active to restore membership and position. Timeout, abandonment or restart releases earned creature loot for review, without granting completion caches. A missing or closed copy returns you to the recorded safe destination. Logging out does not reserve an instance indefinitely.
 
-Each participant claims a separate cache share once. **Interact with the cache yourself** after finishing; another player's claim does not collect yours. Cache claims also record gauntlet completion achievements.
+For a report, include route, challenge, modifier, timer and whether you died, disconnected or left through an exit.
 
-If you cannot carry the whole share, make room and retry while the run remains available. The same share is reserved; clicking repeatedly does not reroll it. Creature drops and the final cache are separate rewards.
+## Historical encounter example
 
-Use the waystone or authored exit to leave. A run entered through Rellan returns to its Landfall departure point. A regional route uses its authored exit. A checkpoint resurrection on an active trail does not mean every other instance has the same death rules.
+![October 18 Harrowcrag opening encounter](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/gauntlet-encounter-rabbitlands-20261018.png)
 
-## Disconnects and unfinished runs
+*October 18 prepared local capture with a boosted character. It shows an earlier opening encounter, before the current native-species selection and loot-ledger changes.*
 
-Reconnect while the same run is still active to restore membership and position. A restart, expired run, or missing copy can instead return you to the recorded exit. Runs end on completion, timeout, or abandonment; do not use logging out as a way to reserve a run indefinitely.
-
-Tell the group before leaving. Return through the keeper if you need a new run, and read any remaining cooldown. Report a stranded position with the route, difficulty, build, and whether you disconnected or died.
-
-Continue with [Gauntlet routes](Gauntlet-Routes), [Parties and guilds](Parties-and-Guilds), and [Recovery and supplies](Recovery-and-Supplies).
 
 ---
 
-[Wiki home](Home) · [Reporting problems](Reporting-Problems)
+[Wiki home](Home) · [Gameplay updates](Gameplay-Updates) · [Reporting problems](Reporting-Problems)

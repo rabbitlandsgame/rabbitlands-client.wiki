@@ -1,6 +1,6 @@
 # Client Architecture
 
-> **Documentation baseline:** October 15, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 The Godot client presents server-owned state through a native 3D world and UI. Keep input requests, received state, presentation, and saved preferences distinct when changing a feature.
 
@@ -28,10 +28,14 @@ Use focused scenes for world and model inspection. A successful resource load is
 
 See [Networking](Client-Networking), [Assets and worlds](Client-Assets-and-Worlds), and [UI contributions](Client-UI-and-Controls).
 
+## Optional native runtime paths
+
+Current develop includes supported native presentation and resource-admission paths alongside documented fallbacks. Prepared-resource coverage and selected backends must match the actual package and capabilities; a requested optimization is not proof it ran. Use the maintained [optimization guide](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/client-optimization-testing.md) for backend diagnostics and qualification.
+
 ## Source references
 
-- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/README.md)
-- [docs/combat-presentation.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/combat-presentation.md)
+- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/godot-client/README.md)
+- [docs/combat-presentation.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/combat-presentation.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # Build and Run from Source
 
-> **Documentation baseline:** October 15, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 You can build the public Rabbit Lands client on Windows or Linux and connect it to a compatible server. The quickest route is to run the project in Godot. You can also create a standalone game folder and archive for your own use.
 
@@ -178,13 +178,39 @@ To try OpenGL Compatibility directly, add `--rendering-method gl_compatibility -
 
 For packaging failures, retain the build logs under `../dist/.build/logs`. Review personal paths before sharing them. Include `git rev-parse HEAD`, operating system, Godot/Python versions, the failed step, and its exact error in [a problem report](Reporting-Problems).
 
+## Contribute on develop
+
+Use master for the stable source baseline and the revision announced by a testing round for compatibility. For client development, inspect your branch state, then choose develop deliberately. A develop push does not itself publish a playable client.
+
+Run focused checks for the changed area. The current develop tree includes master-triggered and manually dispatched desktop release workflows; historical test suites remain optional rather than mandatory merge gates. Release signing, private server rollout and key custody are maintainer operations.
+
+[Architecture](Client-Architecture) · [UI and controls](Client-UI-and-Controls) · [Assets and worlds](Client-Assets-and-Worlds) · [Networking](Client-Networking) · [Testing and packaging](Client-Testing-and-Packaging)
+
+### Line endings
+
+
+On Windows, turn off newline conversion for the client checkout, either while cloning or in an existing clone:
+
+```sh
+git clone -c core.autocrlf=false https://github.com/rabbitlandsgame/rabbitlands-client.git
+git config core.autocrlf false
+```
+
+Git for Windows enables `core.autocrlf` system-wide by default, which checks out CRLF for text files not marked `-text`; files already checked out that way keep CRLF until they are checked out again. With `false`, the bytes on disk are the committed bytes. Most text files are LF, some are CRLF or mixed, and hash-bound inputs such as map sources are marked `-text` in `.gitattributes`. Check a file before rewriting it:
+
+```sh
+git ls-files --eol godot-client/README.md
+```
+
+`i/` is the committed newline and `w/` the one on disk, for example `i/lf w/lf`. Write with the newline the file already has; Python's default text mode on Windows writes CRLF.
+
 ## Source references
 
-- [README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/README.md)
-- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/README.md)
-- [godot-client/tools/package_client.py](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/tools/package_client.py)
-- [godot-client/tools/client_release.py](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/tools/client_release.py)
-- [godot-client/tools/build_vram_textures.py](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/tools/build_vram_textures.py)
+- [README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/README.md)
+- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/godot-client/README.md)
+- [godot-client/tools/package_client.py](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/godot-client/tools/package_client.py)
+- [godot-client/tools/client_release.py](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/godot-client/tools/client_release.py)
+- [godot-client/tools/build_vram_textures.py](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/godot-client/tools/build_vram_textures.py)
 
 ---
 

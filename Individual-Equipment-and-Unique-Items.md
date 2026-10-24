@@ -1,6 +1,6 @@
 # Individual Equipment and Unique Items
 
-> **Development gameplay:** October 18, 2026. Inspect the actual object before repairing or exchanging it.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Some equipment is tracked as an individual object. Two pieces can share a name and base stats while carrying different condition or saved effects. Ordinary ingredients, currency, food, and potions remain quantity stacks.
 
@@ -50,6 +50,12 @@ The equipment effect named Second Wind is separate from the active [technique](C
 Inspect the item and quantity through the normal transaction controls. For two matching names, compare the individual piece before accepting a direct trade or selecting an Exchange listing. Storage and resale preserve an existing piece's properties; they do not reroll it.
 
 **The Worn Blade** and **Two Blades One Name** dispatches introduce repair and appraisal. Follow the current objective's exact issued object; substituting unrelated equipment can be refused.
+
+## Current acquisition
+
+Current develop disables acquisition of 65 equipment items whose required visuals are unavailable. Their retained names or an older saved piece do not establish present recipe, shop or drop availability. Use current stock and the refreshed [creature guide](Creature-Stats). Existing identities remain distinct.
+
+The eight imported quiver appearances and ten distinct perk cape icons are current assets. Match a Basic Quiver to bows and Basic Bolt Case to crossbows for unlimited ordinary ammunition; special ammunition remains consumable. Mara Vell sells the perk capes on Landfall.
 
 ---
 

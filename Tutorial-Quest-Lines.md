@@ -1,6 +1,6 @@
 # Watchpost Tutorial Quest Lines
 
-> **Documentation baseline:** October 18, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 After [Help for the Watchpost](Player-Quickstart), ask **Nash, Wayfinder**, about the watch's work. He offers four independent ordered lines and explains the job and reward before you agree. Thirty-one dispatches, including the finale, use your real character and ordinary world. Five lessons remain optional isolated practice.
 
@@ -89,6 +89,10 @@ The order below follows the current curriculum. Titles identify the saved lesson
 | People Beyond the Party | Guilds, buddies, channels, private messages, mail |
 
 The shared finale is **The Watch Between Lights**. Older tutorial credit and active adventures are retained through the saved character's migration rules.
+
+## Tracking and issued supplies
+
+Choose **Untrack** on a guide or in Ctrl+G to hide its window while retaining progress. Select the quest and Track to restore its current objective. Supplies that do not fit in the pack are placed in storage and identified by the guide. Follow current objective text and reward offers; removed equipment recipes are not a reason to use an older client catalogue.
 
 ---
 

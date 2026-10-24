@@ -1,6 +1,6 @@
 # Combat Techniques
 
-> **Development gameplay:** October 18, 2026. Use a matching client and server build.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Techniques give melee fighters and archers active choices alongside ordinary attacks. Rabbit Lands is classless: you can learn any technique whose skill and equipment requirements you meet. A technique manual unlocks a move; it does not supply the required skill, weapon, shield, or ammunition.
 
@@ -12,7 +12,7 @@ Techniques give melee fighters and archers active choices alongside ordinary att
 
 Press **Ctrl+X** to open the Techniques tab of Spells and Techniques. Ctrl+S reopens that window on its last tab. Hold **Z** for the technique ring, or place techniques beside spells in the quick slots and use **Alt+number**. You can change these bindings in Settings → Controls. **Tab remains the map key.**
 
-Heavy Blow, Measured Strike, and Fighting Retreat need no manual. Fighting Retreat still requires Defense 5. Learn the other moves by reading their manuals. **Brannic** sells melee manuals and **Quartermaster Perrin Lock** sells ranging manuals. Check the technique's requirement and blocker text before buying a book.
+Heavy Blow, Measured Strike, Fighting Retreat and Provoke need no manual. Provoke is available from Defense 0. Fighting Retreat still requires Defense 5. Learn the other moves by reading their manuals. **Brannic** sells melee manuals and **Quartermaster Perrin Lock** sells ranging manuals. Check the technique's requirement and blocker text before buying a book.
 
 A targeted creature technique uses your selected eligible creature, otherwise the creature you are fighting, otherwise waits for a creature click. Intercept is a party protection move: choose a party member or let it look for a nearby member. This differs from [targeted magic](Magic), which waits for a deliberate target click.
 
@@ -25,6 +25,8 @@ A targeted creature technique uses your selected eligible creature, otherwise th
 A strike replaces your next melee swing; a shot replaces your next arrow. They share the ordinary combat round rather than creating a second stream of attacks. Instants act immediately. Brace and Riposte are stances: use one again to lower it; raising either lowers the other.
 
 The Action meter shows the pool techniques spend. Its maximum is **Rationality × 20**, and active characters recover Rationality points once a minute. A strike or shot that misses uses its round and cooldown but spends no action points. Instants pay when they act; a Charge cancelled before arrival costs nothing. Riposte also spends points on its counterattacks.
+
+Landed hits and dodges share a refund limit of two action points per combat round.
 
 Cooldowns below are in combat rounds, normally two seconds each. Read the live countdown when deciding what is ready.
 
@@ -46,6 +48,7 @@ Cooldowns below are in combat rounds, normally two seconds each. Read the live c
 | Second Wind | Defense 30; any weapon | 25 | 30 rounds | Recover a tenth of your health plus your Toughness over three rounds. Only in a fight. |
 | War Cry | Attack 40; any weapon | 20 | 30 rounds | You and party members within five tiles hit harder for thirty seconds, more with Charm. Does nothing alone. |
 | Executioner's Stroke | Attack 50; any weapon | 20 | 8 rounds | A finisher: against a target under a quarter of its health your next swing does double damage, Might adding more. |
+| Provoke | Defense 0; any equipment; no manual | 10 | 20 rounds | Redirect a fighting creature within three tiles and lock its focus for 20 creature rounds, 15 for a miniboss or 10 for a boss. Fleeing, death, disconnection or leaving the map ends the lock. |
 
 ### Shield
 
@@ -102,6 +105,10 @@ Rooting a creature stops movement, not its attacks. A boss can resist displaceme
 These active attacks currently target creatures. The duel system applies Brace's defensive behavior, but does not resolve technique strikes as ordinary PvP attacks.
 
 Continue with [Combat](Combat), [Magic](Magic), [Individual equipment](Individual-Equipment-and-Unique-Items), and [Gauntlets](Gauntlets-and-Instances).
+
+## Creature focus
+
+There are **25 techniques**, including four manual-free starters. Provoke locks ordinary creature focus; extra damage, Challenge, Intercept or another Provoke cannot steal that locked focus. A dedicated overhead icon shows the lock. The cooldown uses your combat rounds; its duration uses the creature's rounds. See [Combat](Combat#targets-and-focus).
 
 ---
 

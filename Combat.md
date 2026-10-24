@@ -1,6 +1,6 @@
 # Combat
 
-> **Documentation baseline:** October 18, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Combat combines targeting, distance, equipment, resources, and a decision about when to retreat. Movement, hits, damage, costs, and rewards are resolved by the server; an attack animation alone does not establish a successful hit.
 
@@ -26,7 +26,7 @@ Magic adds [power and recipient selection](Magic). Confirm the spell's cost and 
 
 ## Active techniques and status feedback
 
-Use [Combat techniques](Combat-Techniques) for active melee, shield, support, and ranged moves. Three starters need no manual, and further moves require books, the appropriate skill, and equipment. Open Techniques with Ctrl+X or hold Z for its ring. Strikes and shots replace an ordinary attack; they do not bypass its combat round. Action points and cooldowns govern repeated use.
+Use [Combat techniques](Combat-Techniques) for active melee, shield, support, and ranged moves. Four starters need no manual, and further moves require books, the appropriate skill, and equipment. Open Techniques with Ctrl+X or hold Z for its ring. Strikes and shots replace an ordinary attack; they do not bypass its combat round. Action points and cooldowns govern repeated use.
 
 Positive and negative status icons appear above players and creatures. A stun interrupts actions, while a root stops movement without stopping attacks. Read the actual effect and remaining resources. Targeted [magic](Magic) now waits for a deliberate click, with optional repeat casting for hostile Target spells.
 
@@ -40,10 +40,20 @@ After a defeat, follow the server's recovery instructions and your quest's curre
 
 The GIFs use prepared encounters and boosted characters on a disposable local server. They demonstrate normal combat resolution and presentation, not beginner difficulty or natural spawns. [Gameplay examples](Gameplay-Gallery) also includes shoulder and side views arranged for filming; those views do not establish additional player camera modes.
 
+## Targets and focus
+
+Each combatant has one ordinary outgoing target and one ordinary attack clock, even when several opponents are engaged. Explicit spells, techniques and item effects keep their own rules. Switching your target does not cancel a creature's incoming retaliation.
+
+Creatures retain a valid target until it leaves or a valid elevation changes focus. Substantial recent damage can draw focus; misses and small hits do not automatically steal it. **Provoke** fixes focus on its user for 20 creature rounds, 15 on a miniboss or 10 on a boss. Fleeing, death, disconnection or leaving the map ends it.
+
+Player ranging has **no minimum distance**. Maximum range is **6 + floor(Ranging level / 10) tiles**, measured between body footprints. Firing in melee has its own accuracy/damage penalty. Alt+R range lock and Alt-click help prevent unintended walking.
+
+A **Basic Quiver** provides unlimited ordinary bow ammunition; a **Basic Bolt Case** does the same for crossbows. Special ammunition and ordinary Arrow/Bolt stacks still run out. These basic containers add no special damage or accuracy.
+
 ## Source references
 
-- [docs/combat-presentation.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/combat-presentation.md)
-- [docs/invasion-tutorial/implementation.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/invasion-tutorial/implementation.md)
+- [docs/combat-presentation.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/combat-presentation.md)
+- [docs/invasion-tutorial/implementation.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/invasion-tutorial/implementation.md)
 
 ---
 

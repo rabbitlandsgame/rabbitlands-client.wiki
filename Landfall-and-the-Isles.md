@@ -1,29 +1,53 @@
-# Landfall and the Outer Isles
+# Landfall and the Isles
 
-> **Documentation baseline:** October 18, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
-Landfall is the configured home for new characters in the served world. It provides practical first steps: local jobs, gathering, beginner production, merchants, storage, the Exchange, and routes into the wider isle group.
+Landfall is the configured new-character home. Find **Nash, Wayfinder**, for follow-up quests; **Ressa** for storage; **Venn** for supplies; **Tessa** for tomes; **Rellan** for trail gauntlets; and **Mara Vell** for perk capes. Use current NPC dialogue and the map for exact service locations.
 
-![Landfall: the arrival plaza](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/landfall-plaza-rabbitlands-20261015.png)
+## Travel with the current map
 
-*Rabbit Lands development capture. Landfall arrival plaza. Recorded October 15, 2026 with the development client and a boosted character on a disposable local server.*
+The current Landfall cartography has **17 named regions**: Boarsend, Brambleshaw, Greenlight, Hearthcroft, Landfall, Pinebrow, Ravenhead, Reedfall, Stagheath, Twinbrook, Warrenmead, Coilmere, Hornmere, Ringholm, Saltsound, Suncoil and Whitepeak. The Tollholms and Gull Skerries are separate outer-isle destinations. Roads, causeways, ferries and boats connect authored crossings; use the Tab map's continent links and current dialogue.
 
-## Prepare in town
+Choose a [mount](Mounts-and-Travel) for enabled outdoor routes. Supported transitions retain riding; collision still governs water, slopes and narrow passages. Mainland [Regions](Regions) introduces Nymara's setting; old geometry renders are [historical](Historical-Region-Gallery).
 
-Find Nash, Wayfinder, for follow-up quests; Ressa for storage; Venn for supplies; Tessa for spell tomes; and Rellan for [trail gauntlets](Gauntlet-Routes). Look for the Exchange contact and other local shops too. Use NPC dialogue and the in-game map for current services rather than treating a staged screenshot's exact arrangement as a navigation map.
+## Explore underground
 
-The [Watchpost opening](Player-Quickstart) introduces a field kit, Sage, a dressing, and Ilyon's recovery. Read current NPC instructions when replenishing healing supplies: different ingredients can require travelling beyond Landfall. Wheat and Bread provide another simple gathering-to-production loop.
+The shared underground spans a **720 by 720 tile** map organized into **22 named sections**. Entrances and linked passages connect mines, caves, ruins and colder depths. Moving into another section changes the local view; the whole map is not one open room. Prepare for each area's current [creatures](Creature-Stats), especially the giant spiders and scorpion.
 
-## Travel through the isles
+| Underground area | Surface return |
+| --- | --- |
+| Lantern Mine | Landfall |
+| Pinebrow Deep Workings | Pinebrow |
+| Cenote Deeps | Coilmere |
+| Boarsend Old Barrow | Boarsend |
+| The Old Warren | Landfall, Stagheath, Twinbrook, Warrenmead |
+| The Amethyst Geode | Saltsound |
+| Brambleshaw Undercroft | Brambleshaw |
+| Smugglers' Grotto | Greenlight |
+| The Resin Hollow | Twinbrook |
+| Ravenhead Basalt Tubes | Ravenhead, Ringholm |
+| Saltwind Caves | Ringholm, Saltsound |
+| Rimewater Ice Caves | Whitepeak |
+| Serpent Catacombs | Suncoil |
+| Mirror Vaults | Hornmere |
+| The Old Seam | Through linked underground passages |
+| The Deep Workings | Boarsend |
+| Heath Barrow | Stagheath |
+| The Mill Race | Reedfall |
+| The Old Well | Hearthcroft |
+| The Undercity | Suncoil |
+| The Sunken Sanctum | Through linked underground passages |
+| The Frozen Deep | Through linked underground passages |
 
-The exterior isle group contains Landfall and fourteen other maps, with crofts, heath, woods, coastal settlements, and causeways. Shared underground mining areas sit beneath the group. Roads, bridges, stairs, and boats connect authored crossings; the map and actual reachable route take precedence over an old development render.
+Use the labeled entrance, map and return route rather than treating an old screenshot as a navigation map. Cave names identify sections; they do not promise every entrance is available in every testing configuration.
 
-Recent world work includes roadside habitats, crops and flora, distinct skies, sea-crossing stops, and the Ravenhead–Tollholm boat connection. Follow the current map and dialogue for availability. If a crossing or stair appears blocked, record your map, approach, and position for [a report](Reporting-Problems).
+## Seasons and the clock
 
-The enabled outdoor playtest offers [Moor Pony riding](Mounts-and-Travel). Maps have changing weather, local skies and nights; crossing a border eases into the neighboring sky. Indoor and underground spaces have their own presentation. Weather changes visibility, so use the map and nearby landmarks when travelling.
+Each season lasts one real calendar month, changing at midnight UTC on the first. Winter is January/May/September; spring February/June/October; summer March/July/November; autumn April/August/December. The six-hour day/night cycle runs independently.
 
-For the mainland's setting, see [Regions](Regions). For a planned expedition, prepare [storage and equipment](Inventory-and-Storage), [supplies](Harvesting-and-Crafting), and any [party](Parties-and-Guilds) before leaving town.
+Seasons change ground and foliage presentation, snow and characteristic weather while preserving local climates. Use **#day** or click the clock for the current season and next change. Weather and darkness can reduce visibility; use landmarks and the map.
+
 
 ---
 
-[Wiki home](Home) · [Project identity](Project-Identity)
+[Wiki home](Home) · [Gameplay updates](Gameplay-Updates) · [Reporting problems](Reporting-Problems)

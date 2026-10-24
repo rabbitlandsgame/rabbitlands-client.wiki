@@ -1,6 +1,6 @@
 # Client Networking and State
 
-> **Documentation baseline:** October 15, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Rabbit Lands uses the game's framed binary protocol over direct TCP, with optional native verified TLS. Downloading an update over HTTPS is a separate connection from gameplay.
 
@@ -20,11 +20,15 @@ Some coordinate-profile helpers reserve packet identifiers without being connect
 
 Continue with [Testing](Client-Testing-and-Packaging), [Troubleshooting](Troubleshooting), and the public [project identity](Project-Identity) reference.
 
+## Current capability dependent UI
+
+Gauntlet ready checks, loot ledgers, mount selection/coats and remote service previews depend on matching client/server capability contracts. A stale snapshot or repeated reply must not duplicate an allocation, purchase or exit. Normal connections always verify TLS; the plain local developer launch remains explicit and is not saved as a player option.
+
 ## Source references
 
-- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/README.md)
-- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/client-updates.md)
-- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/PROJECT-IDENTITY.md)
+- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/godot-client/README.md)
+- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/client-updates.md)
+- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/PROJECT-IDENTITY.md)
 
 ---
 

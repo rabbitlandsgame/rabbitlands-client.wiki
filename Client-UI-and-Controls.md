@@ -1,6 +1,6 @@
 # Client UI and Controls Development
 
-> **Documentation baseline:** October 15, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Build new UI on the existing request/state model and common window behaviour. A window should show current server permissions and data rather than infer authoritative rules from its own copy.
 
@@ -20,9 +20,13 @@ Exercise empty, populated, restricted, disconnected, and resumed states. Inspect
 
 Player-facing instructions belong in [Interface and settings](Interface-and-Settings). The corresponding implementation reference is [Client architecture](Client-Architecture).
 
+## Current interface contracts
+
+Main HUD and inventory designs save independently. Maintain their Save/Cancel behavior, section geometry and five custom slots each. Preserve input focus for camera keys, chat and modal windows, stationary Alt targeting, range lock and the read-only distinction for remote storage. [Player controls](Controls) is the canonical public shortcut table.
+
 ## Source references
 
-- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/README.md)
+- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/godot-client/README.md)
 
 ---
 

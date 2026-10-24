@@ -1,5 +1,13 @@
 # Gameplay Screenshots and Examples
 
+## October 24 current interface and scale
+
+- [Mount collection and coats](Mounts-and-Travel) — current native collection preview.
+- [Unified compact inventory](Inventory-and-Storage) — current native controls with sample items.
+- [Giant creatures beside a player](Creature-Stats#giant-creature-size-comparisons) — native October 22 scale comparisons and current stats.
+
+Older examples below retain their capture dates and prepared-character context.
+
 ## October 22 — Customizable HUD
 
 Compare [all five HUD designs](Customizable-HUD#five-starting-designs) and watch [Classic being rebuilt through the editor](Customizable-HUD#watch-classic-being-rebuilt-into-adventure). Captures use actual client controls in the offline Landfall sandbox, with sample party/chat/resource data. The manual-edit GIF plays at 2× speed and does not switch to the Adventure preset. This update is on `develop`; use the build announced for your testing round.

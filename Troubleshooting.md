@@ -1,6 +1,6 @@
 # Troubleshooting
 
-> **Documentation baseline:** October 15, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Record the exact problem before changing several settings. A successful login followed by an empty or blue world can involve graphics, a camera, missing content, delayed loading, or missing actor state; login alone does not identify the cause.
 
@@ -14,7 +14,7 @@ Keep the logs from each attempt and note whether login, HUD, minimap, and world 
 
 ## Connection fails
 
-Check the round's hostname, port, TLS selection, and required build. If no public round is announced, the configured domain may not have a running service. Keep certificate validation enabled. Report the exact connection error rather than repeatedly changing unrelated graphics settings.
+Check the round's hostname, port, certificate error and required build. If no public round is announced, the configured domain may not have a running service. Keep certificate validation enabled. Report the exact connection error rather than repeatedly changing unrelated graphics settings.
 
 ## Controls or windows appear stuck
 
@@ -29,10 +29,14 @@ Press Escape to release text entry, close the map or modal window, and check [Co
 
 The retained Eloria user-data directory preserves existing settings. Diagnostic launchers also create named logs beside the launcher; preserve them before another run overwrites them. Review logs for personal paths before sharing, and follow [Reporting problems](Reporting-Problems).
 
+## Slow or crowded scenes
+
+Try Graphics → Performance preset, then adjust 3D resolution, texture resolution, visible crowd bodies and cape simulation one at a time. Record the actual renderer and hardware with the result. These settings do not change server combat or remove nearby actors from the world. For update failures, distinguish download, verification, restart and launch; use [Updates and recovery](Updates-and-Recovery).
+
 ## Source references
 
-- [docs/client-compatibility.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/docs/client-compatibility.md)
-- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/5e59372487a396974668bed4486e1015bb495fcd/godot-client/README.md)
+- [docs/client-compatibility.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/client-compatibility.md)
+- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/godot-client/README.md)
 
 ---
 

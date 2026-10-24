@@ -1,6 +1,6 @@
 # Your First Session
 
-> **Documentation baseline:** October 18, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 New characters using the current served home begin on **Landfall**. Your first useful goal is to help the watch, learn the ordinary windows, and leave with a small supply of food and healing.
 
@@ -31,6 +31,10 @@ Try a short loop before travelling far: gather a required resource, make somethi
 ## Keep progress and ask for help
 
 Read the current objective instead of treating every marker as a completion trigger. A lesson may need a successful craft, a resolved spell, or an actual transfer. Reconnecting preserves saved progress. The Help window can direct you to nearby watch work. Hiding the guide leaves quests active; `#tutorial resume` restores it. See [quest recovery](Tutorial-Quest-Lines) for supplies, switching work, and the separate practice routes. Prepare [recovery supplies](Recovery-and-Supplies), learn a [technique](Combat-Techniques), and try [riding](Mounts-and-Travel) if your testing round enables it.
+
+## Continue with current tools
+
+Inventory opens with Ctrl+I and starts with Unified compact on a new installation. R calls the selected mount where enabled; the horse-head icon opens the collection. Use Alt+R to lock ranged targeting against accidental ground walking. Before a party gauntlet, read [Ready and Start](Gauntlets-and-Instances#prepare-and-start) and the [loot ledger](Party-Loot-and-Exchange).
 
 ---
 

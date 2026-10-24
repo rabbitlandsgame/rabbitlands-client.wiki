@@ -1,6 +1,6 @@
 # Access and Installation
 
-> **Documentation baseline:** October 18, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Use the build supplied for your testing round. A downloadable client and a reachable server must be announced together; owning the Rabbit Lands domain does not mean public play is open.
 
@@ -23,15 +23,16 @@ Always obtain setup from the current release. An older setup executable may no l
 
 ### Linux x86_64
 
-Download the release's **`RabbitLands-Linux-….tar.gz`**. If the game is too large for one GitHub asset, download **every** numbered **`.tar.gz.001`, `.002`, …** part from that release into one folder instead. Use the exact extraction command in the release notes: it either extracts the single archive or joins the numbered parts while extracting.
-
-Extract into a user-owned folder such as `~/Games`, open the resulting **RabbitLands-Linux-…** folder, and run:
+Download the current release's **`RabbitLands-Linux-…-download.sh`** helper. Run the exact command from that release's notes, for example:
 
 ```sh
-./RabbitLands.sh
+sh ./RabbitLands-Linux-20261023-d928dd6cf-download.sh
+~/Games/RabbitLands/RabbitLands-updater.x86_64
 ```
 
-The archive preserves executable permissions. Keep the full extracted game folder together, including its updater and `eloria-assets` directory.
+The helper needs `curl` and `sha256sum`. It verifies the native updater, which downloads and verifies the required game packages. Its first argument can select another parent folder. Existing installations reuse matching packages. Neither Python nor a Godot editor is required.
+
+Use the helper supplied by the current release; its filename changes with the build. Older releases may instead supply an archive: follow that release's own extraction instructions.
 
 ### Mac and Steam availability
 
@@ -41,7 +42,7 @@ The build tools now support native Mac packaging and Steam-managed desktop deliv
 
 The release includes **SHA256SUMS**. Compare each downloaded file's SHA-256 with its entry before running setup or extracting. On Windows, use `Get-FileHash <filename> -Algorithm SHA256` in PowerShell; on Linux, use `sha256sum <filename>`.
 
-The platform JSON manifests and **`.update.zip.###`** files are downloaded by the game's automatic updater. Use the installer or Linux archive above for your initial installation.
+Platform JSON manifests and checksum-named package parts support the automatic updater. Use the Windows setup or Linux download helper above for your initial installation.
 
 ## Launch and connect
 
@@ -59,9 +60,9 @@ Continue with [Updates and recovery](Updates-and-Recovery) and [Reporting proble
 
 ## Source references
 
-- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/272cefd9253ad13a9f720f2fcc63e4299356137a/docs/client-updates.md)
-- [docs/client-compatibility.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/client-compatibility.md)
-- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/PROJECT-IDENTITY.md)
+- [docs/client-updates.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/client-updates.md)
+- [docs/client-compatibility.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/client-compatibility.md)
+- [docs/PROJECT-IDENTITY.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/PROJECT-IDENTITY.md)
 
 ---
 

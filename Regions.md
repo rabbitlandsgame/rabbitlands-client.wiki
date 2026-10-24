@@ -27,6 +27,10 @@ The September geometry illustrations show an earlier stage of the mainland. They
 
 Continue with [Playable races](Playable-Races), [Bestiary](Bestiary), and [Invasions and events](Invasions-and-Events).
 
+## Current travel information
+
+Use [Landfall and the isles](Landfall-and-the-Isles) for present cartography, cave names and transport. The mainland descriptions above introduce lore; access follows the announced server configuration. Historical renders are not current collision or service maps.
+
 ---
 
 [Wiki home](Home) · [Project identity](Project-Identity)

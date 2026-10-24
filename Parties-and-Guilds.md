@@ -1,18 +1,29 @@
 # Parties Guilds and Communication
 
-> **Documentation baseline:** October 18, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
-Use a party for a shared expedition and a guild for a continuing community. The server controls membership, permissions, and encounter state; the client displays what your character may do.
+Use a party for a shared expedition and a guild for a continuing community. Check the **To:** destination before sending chat; Party and Guild address those groups. Read session history without changing the destination of an unfinished message.
 
-## Chat and parties
+## Parties and readiness
 
-Press T to open chat. Category and joined-channel tabs filter the history, while Party and Guild tabs also direct ordinary messages to those destinations. Check the destination before sending a message. Escape releases typing focus.
+The compact roster shows health and ether, leader crown and online status. Move, resize, collapse or close it; its menu switches bars to numbers and resets size. Invitations remain available even if the roster is hidden.
 
-The party roster shows health and ether, the leader crown, and online members. Move or resize it, collapse it, or switch bars to current/max numbers from its menu. A closed roster does not need to reopen for every health update.
+Ordinary parties have an **eight-member** limit. Current gauntlet routes admit **one to six participants**, including bots. The leader selects route and difficulty, every human explicitly chooses Ready, then the leader chooses Start. Admission is not restricted by an eight-tile keeper radius or same-map gathering. Roster changes reset consent, leadership changes cancel selection and offline members block departure. See [gauntlet preparation](Gauntlets-and-Instances#prepare-and-start).
 
-Read the leader's invitation and the encounter's entry requirements before joining. For a [gauntlet](Gauntlets-and-Instances), gather within eight tiles of its keeper and have the leader read the route, difficulty, and attending members. Scaling starts from the strongest attending member; trail-wave counts also follow group size. See the [route directory](Gauntlet-Routes) and make sure each person claims their own cache. [The Sealed Road](Practice-Adventures) teaches leadership, support, and recovery; its separate duo exercise needs another consenting player.
+## Gauntlet bot companions
+
+The leader can use **Add bot** in the party or ready window. A solo player adding a bot becomes leader. Choose **Vanguard** (melee protection), **Ranger** (bow), **Arcanist** (spell attacks) or **Warden** (healing and support). Bots follow the human leader and respect gates, terrain and encounter progress.
+
+Bots are automatically ready, occupy roster/admission slots, cannot lead and disappear when the last human leaves. They have no persistent inventory or reward share and do not vote on party exchange proposals. Select the bot's remove action before the run; the admitted roster cannot be edited during an active run. Bot selections do not survive server restart.
+
+Bots are distinct from [summoned companions](Summoning) and [mounts](Mounts-and-Travel). The Sealed Road's borrowed-profile party exercises require their authored participants rather than these ordinary bots.
+
+## Shared rewards
+
+Gauntlet creature drops enter a ledger for the original human roster. Successful runs add locked personal completion rewards. Review [party loot and exchange](Party-Loot-and-Exchange) for storage delivery, optional payments and party listings. Later membership changes do not transfer ownership.
 
 ## Guilds
+
 
 The guild window provides a directory, membership information, applications, ranks, text, and relevant management actions. Joining is **apply and accept**: choose a guild, apply, and wait for an authorized member to accept you. An application is not immediate membership.
 
@@ -20,10 +31,7 @@ Founding has skill and gold requirements shown by the interface. Management butt
 
 Ownership transfer, leaving, and disbanding have different consequences. Read the confirmation and current membership state before accepting. Do not treat an unavailable button as a client error until you have checked your guild role.
 
-## Source references
-
-- [godot-client/README.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/godot-client/README.md)
 
 ---
 
-[Wiki home](Home) · [Project identity](Project-Identity)
+[Wiki home](Home) · [Gameplay updates](Gameplay-Updates) · [Reporting problems](Reporting-Problems)

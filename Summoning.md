@@ -1,6 +1,6 @@
 # Summoning and Companions
 
-> **Documentation baseline:** October 15, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
 Summoning creates owned companions through the game's ordinary recipes and registered stone actions. Preparing a companion requires the appropriate knowledge, supplies, and resources, just as other production does.
 
@@ -17,6 +17,12 @@ The Fight and protect [quest line](Tutorial-Quest-Lines) includes **A Companion 
 Its practice companions and supplies belong to the practice profile. Follow the lesson's stated costs and successful outcomes; simply opening the Summoning interface does not perform the requested action. Additional experiments become available through the adventure's own guide and completed route.
 
 Continue with [crafting](Harvesting-and-Crafting), [combat](Combat), and [parties](Parties-and-Guilds) when planning a shared expedition.
+
+## Direct companion behavior
+
+Open Summoning and choose **Behaviour** at any skill level, including zero. Six behavior choices determine which eligible targets a companion may attack. New companions assist against your opponent; a saved Passive choice remains passive. Orders do not bypass skill, Animal Nexus, ingredients, ether or food requirements.
+
+Companions follow ordinary walkable routes and lose health over time. A small companion normally lasts about five minutes without fighting or healing. They are separate from class-based [party bots](Parties-and-Guilds#gauntlet-bot-companions).
 
 ---
 

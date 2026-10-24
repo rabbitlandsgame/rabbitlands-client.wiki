@@ -36,6 +36,10 @@ The gameplay examples were prepared on local test servers. The creature sheets s
 
 No public launch date is confirmed in this snapshot. The earlier project overview stated no current monetization plan, with possible future cosmetic consideration; that is a development position rather than a permanent pricing commitment. Follow current announcements for changes.
 
+## Where are the current rules
+
+Use [Gameplay updates](Gameplay-Updates) for dated develop additions and the topic guides for current behavior. [Installation](Access-and-Installation) owns public download instructions; Discord announcements identify server access. Developer commits, public downloads and an open testing round are separate states.
+
 ---
 
 [Wiki home](Home) · [Project identity](Project-Identity)

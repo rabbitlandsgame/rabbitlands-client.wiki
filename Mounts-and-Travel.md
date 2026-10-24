@@ -1,53 +1,44 @@
 # Mounts and Travel
 
-> **Development gameplay:** October 18, 2026. Riding requires a matching client and a server that enables it.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
-The **Moor Pony** is a travel mount. The Landfall playtest profile grants it to authenticated characters and enables riding on published outdoor maps. Access follows your testing round's settings; creating a character on another server does not automatically enable mounts there.
+Open **Mounts** with the horse-head HUD icon. The collection includes **Moor Pony, Golden Plains Horse, Crystalback Tortoise, Giant Meadow Rabbit, Jadefeather Raptor, Giant Rat, Cave Salamander, Lantern Stag and Cheetah**. The current development profile grants the catalogue; other servers and testing rounds can use different ownership policies.
 
-![The current Moor Pony, rider, and mount controls on Landfall](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/mounts-riding-rabbitlands-20261018.png)
+![The native nine-mount collection and coat selector](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/mount-collection-rabbitlands-20261024.png)
 
-*October 18 native-client capture on Landfall, using a prepared, boosted character and the normal enabled outdoor mount settings on a disposable local server.*
+*October 24 native interface capture with a prepared collection; availability follows the server. This is a collection preview rather than footage of a public server.*
 
-## Call and ride
+## Choose a mount and coat
+
+Search by name, select a card, then choose **Ride** to call or switch mounts. Choose an available coat and **Apply coat** to save its appearance for that mount. The original appearance and Ashen, Snow, dappled and striped presets change presentation, not speed or stats. Selection and coat choices are saved.
 
 | Action | Default control |
 | --- | --- |
-| Call the pony | R while on foot |
-| Cancel a call | R during the call |
-| Dismount | R while mounted |
-| Toggle gallop | Space while mounted |
-| Walk or trot | Use your normal movement controls |
+| Call, cancel a call or dismount | R |
+| Toggle fast pace while mounted | Space |
+| Move | Normal movement controls |
 
-Calling takes **1.5 seconds** and can start and finish while you are moving. Combat, immobilization, death, and changing maps interrupt a call. You can rebind the controls in Settings → Controls or use the mount buttons beside your character banner.
+Calling takes **1.5 seconds** and can complete while moving. Read a blocked-call reason before retrying. Death, immobilization, actual melee and entering a restricted map can prevent or interrupt riding. Once melee ends, there is no extra remount delay. Reconnecting returns you on foot; saved ownership and appearance remain.
 
-Gallop spends endurance. When endurance runs out, the pony drops back to its ordinary pace. Endurance refills while you are not galloping; watch its meter before planning a long burst. Space has a different role on foot, where it recenters the camera.
+## Speed and endurance
 
-![Calling the Moor Pony and travelling at ordinary and gallop gaits](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/mounts-rabbitlands-20261018.gif)
+All nine mounts cruise at **1.5 times ordinary running speed** and move fast at **twice running speed**. With the normal five-metre-per-second run, that is **7.5 and 10 metres per second**. The on-foot walk/run switch does not change mounted pace.
 
-*About ten seconds at normal gameplay speed: call the pony, ride across the plaza, and switch to gallop. Scripted inputs use the ordinary server movement and mount handlers; the visible controls show R and Space. Prepared local character, October 18.* [Play or download the full-size silent clip](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/mounts-rabbitlands-20261018.mp4).
+Fast movement spends an **eight-second** endurance pool; ordinary pace or rest restores it over **eight seconds**. Watch remaining fast time beneath your resource bars. Space recenters the camera when on foot.
 
-## Where riding works
+## Maps and combat
 
-The outdoor playtest includes Landfall and the other exterior isles, together with the published outdoor mainland maps. Interiors, underground areas, and private practice maps are excluded. A map transition dismounts you even if the next outdoor map also permits riding; call again after arriving.
+Current riding policy includes outdoors and both gated and trail gauntlets. Riding continues across supported maps; restricted interiors and practice maps can end it. Collision, gates, water and impassable slopes remain authoritative.
 
-Ordinary collision still applies. A pony does not let you cross water, climb an impassable slope, pass a wall, or bypass a gate. Nearby objects and narrow paths do not themselves block the call or force a dismount.
+Actual melee engagement dismounts you. **Ranged attacks and spells can be used while mounted**, including against riders; stationary attacks do not keep the mount running in place. Harvesting, crafting and relevant service or ground-bag interactions can dismount you.
 
-## Combat and interactions
+## Display preferences
 
-You travel mounted and fight on foot. An attack click can approach a creature while mounted, then dismount at actual melee contact. Beginning ranged aim dismounts the shooter. Incoming combat or damage can also dismount you.
+Right-click your character, name or resource bars to open **Banner display**. Character and Mount tabs control names, bars, mount buttons, gait, endurance and key hints. Right-click the mount status line to open its tab directly. Settings → Banners remains available.
 
-After combat has fully ended, the current live riding rules allow an immediate new call; there is no extra wait after a kill. An ongoing ranged volley still counts as combat. Gathering, crafting, sitting, service interactions, and ground-bag actions can dismount you too.
+For travel routes and caves, see [Landfall and the isles](Landfall-and-the-Isles). The [October 18 pony clip](Gameplay-Gallery#october-18-gameplay-guides) remains a dated example of the earlier interface.
 
-Ownership is saved, but reconnecting returns you on foot. Call the pony again when the map and your state allow it.
-
-## Banner and button preferences
-
-Open **Settings → Banners** to show or hide the mount banner, mount button, gallop button, gait/calling status, endurance, and key hints. Right-click your own character for character and mount banner submenus and a shortcut to those settings. Hiding character names and bars does not remove the mount controls' anchor.
-
-If the call is unavailable, read its reason first: your round may not grant ownership, riding may be disabled, the map may be excluded, or combat may still be active. For a persistent incorrect refusal, report the build, map, displayed reason, and what you had just been doing.
-
-Continue with [Landfall and the isles](Landfall-and-the-Isles), [Controls](Controls), [Combat](Combat), and [Recovery and supplies](Recovery-and-Supplies).
 
 ---
 
-[Wiki home](Home) · [Interface and settings](Interface-and-Settings)
+[Wiki home](Home) · [Gameplay updates](Gameplay-Updates) · [Reporting problems](Reporting-Problems)

@@ -1,8 +1,8 @@
 # Reporting Problems
 
-> **Documentation baseline:** October 18, 2026.
+> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
 
-A useful report explains how to reproduce the problem and what changed. Use Discord's public **#bug-reports** channel or the appropriate public client issue tracker. Restricted testing reports belong in **#playtest-bugs**, the forum inside PLAYTEST; include your round and build. Use **#gameplay-questions** for help understanding a mechanic. Discuss suspected vulnerabilities privately with the maintainers rather than posting a reproduction publicly.
+A useful report explains how to reproduce the problem and what changed. Use Discord's public **#bug-reports** channel or the appropriate public client issue tracker. Restricted testing reports belong in **#playtest-bugs**, the forum inside PLAYTEST; include your round and build. Use **#gameplay-help** for help understanding a mechanic. Discuss suspected vulnerabilities privately with the maintainers rather than posting a reproduction publicly.
 
 ## Include the essentials
 
@@ -27,7 +27,7 @@ Before reporting, consult [Troubleshooting](Troubleshooting), [Controls](Control
 
 ## Source references
 
-- [docs/client-compatibility.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/008e44941cecbf7a64516361bcb43cc593e7ae9a/docs/client-compatibility.md)
+- [docs/client-compatibility.md](https://github.com/rabbitlandsgame/rabbitlands-client/blob/b7810dc0937c073a9e3a223dce14f4e3dda91f3f/docs/client-compatibility.md)
 
 ---
 
