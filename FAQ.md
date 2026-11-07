@@ -26,7 +26,7 @@ The client is public and accepts work through the maintainers' contribution proc
 
 ## Will updates happen automatically
 
-Signed background downloads and restart installation are supported when a release is published and configured. Start through the supplied launcher and follow [Updates and recovery](Updates-and-Recovery).
+Signed background downloads and restart installation are supported when a release is published and configured. Installations from before the signing key change do not update themselves and need [one reinstall](Updates-and-Recovery#reinstall-once-after-the-signing-key-change). Start through the supplied launcher and follow [Updates and recovery](Updates-and-Recovery).
 
 ## Are the gallery encounters normal spawns
 

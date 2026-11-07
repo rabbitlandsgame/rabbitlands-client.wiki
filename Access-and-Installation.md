@@ -1,6 +1,6 @@
 # Access and Installation
 
-> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
+> **Reviewed develop:** November 7, 2026. Use the matching client and server announced for your testing round.
 
 Use the build supplied for your testing round. A downloadable client and a reachable server must be announced together; owning the Rabbit Lands domain does not mean public play is open.
 
@@ -8,9 +8,11 @@ You can also [build and run the public client from source](Build-from-Source). T
 
 ## Obtain a build
 
-Official Windows and Linux player builds are distributed through [Rabbit Lands client Releases](https://github.com/rabbitlandsgame/rabbitlands-client/releases). **Only the current compiled build is kept there**; updates replace its download files. Open the current release and expand **Assets**. Its release notes identify the supported downloads and the client commit. Use the server settings announced for your testing round. The automatically generated **Source code** archives are for developers; players should use the platform downloads below. If no player release is available yet, use the [source-build guide](Build-from-Source) or wait for the testing announcement.
+Official Windows and Linux player builds are distributed through [Rabbit Lands client Releases](https://github.com/rabbitlandsgame/rabbitlands-client/releases). **Use only the release marked Latest**, the current release; the list also shows other releases, whose setup may not accept an existing folder. Open the current release and expand **Assets**. Its release notes identify the supported downloads and the client commit. Use the server settings announced for your testing round. The automatically generated **Source code** archives are for developers; players should use the platform downloads below. If no player release is available yet, use the [source-build guide](Build-from-Source) or wait for the testing announcement.
 
 Check the project's Discord announcements for server access. If testing is restricted, request the appropriate tester role and use that round's release and connection instructions. Player packages do not require a separate Python installation or Godot editor.
+
+Installations from before the signing key change do not update themselves, so every player reinstalls once using the steps below. An old installation's updater stops with "The release signature could not be verified." and changes nothing.
 
 ### Windows x86_64
 
@@ -19,20 +21,24 @@ Check the project's Discord announcements for server access. If testing is restr
 3. Complete setup. It installs for your Windows user without administrator rights.
 4. Start **RabbitLands** from the Start menu shortcut so the restart updater runs.
 
-Always obtain setup from the current release. An older setup executable may no longer find its downloads after the compiled build is replaced. Setup uses prepared game files from GitHub Releases, so players do not need Godot or the repository's source archive.
+If you already have the game, close it, then run the current release's setup. It converts the existing folder and keeps settings, downloading only changed files after a check of the installed files that can take a few minutes. If setup is interrupted or a shortcut says to use the original installer, run the current setup again.
+
+Always obtain setup from the current release. An older setup executable may not accept an existing folder, and may no longer find its downloads after the compiled build is replaced. Setup downloads prepared game files, so players do not need Godot or the repository's source archive.
 
 ### Linux x86_64
 
 Download the current release's **`RabbitLands-Linux-…-download.sh`** helper. Run the exact command from that release's notes, for example:
 
 ```sh
-sh ./RabbitLands-Linux-20261023-d928dd6cf-download.sh
+sh ./RabbitLands-Linux-…-download.sh
 ~/Games/RabbitLands/RabbitLands-updater.x86_64
 ```
 
-The helper needs `curl` and `sha256sum`. It verifies the native updater, which downloads and verifies the required game packages. Its first argument can select another parent folder. Existing installations reuse matching packages. Neither Python nor a Godot editor is required.
+The helper needs `curl` and `sha256sum`. It verifies the native updater, which downloads and verifies the required game packages. Its first argument can select another parent folder. Neither Python nor a Godot editor is required.
 
-Use the helper supplied by the current release; its filename changes with the build. Older releases may instead supply an archive: follow that release's own extraction instructions.
+The helper stops with `Use its original installer` on a folder from before the signing key change. Run that game's old uninstaller first, or pass another parent folder to the helper, and expect a full download.
+
+Use the helper supplied by the current release; its filename changes with the build.
 
 ### Mac and Steam availability
 
@@ -42,7 +48,7 @@ The build tools now support native Mac packaging and Steam-managed desktop deliv
 
 The release includes **SHA256SUMS**. Compare each downloaded file's SHA-256 with its entry before running setup or extracting. On Windows, use `Get-FileHash <filename> -Algorithm SHA256` in PowerShell; on Linux, use `sha256sum <filename>`.
 
-Platform JSON manifests and checksum-named package parts support the automatic updater. Use the Windows setup or Linux download helper above for your initial installation.
+Platform JSON manifests and checksum-named package parts support the automatic updater. Use the Windows setup or Linux download helper above for your initial installation or one-time reinstall.
 
 ## Launch and connect
 

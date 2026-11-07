@@ -32,7 +32,7 @@ The new [route directory](Gauntlet-Routes), [individual equipment guide](Individ
 
 [Current screenshots and short gameplay clips](Gameplay-Gallery#october-18-gameplay-guides) now accompany techniques, magic, the opening Harrowcrag encounter, and Moor Pony riding. They were captured from the native client on disposable local servers with prepared characters; each caption identifies its setup.
 
-Mac packaging and Steam-managed update support have also been added to the build tooling. Use only the platform downloads actually offered in the [current release](https://github.com/rabbitlandsgame/rabbitlands-client/releases); tooling support alone does not announce a Mac download or Steam launch.
+Mac packaging and Steam-managed update support have also been added to the build tooling. Use only the platform downloads actually offered in the [current release](https://github.com/rabbitlandsgame/rabbitlands-client/releases/latest); tooling support alone does not announce a Mac download or Steam launch.
 
 ---
 

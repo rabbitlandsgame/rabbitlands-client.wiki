@@ -1,8 +1,15 @@
 # Updates and Recovery
 
-> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
+> **Reviewed develop:** November 7, 2026. Use the matching client and server announced for your testing round.
 
 Rabbit Lands supports signed background downloads and installation when you restart. This requires staff to publish and configure a matching release; the feature itself does not imply a new download or live service is available.
+
+## Reinstall once after the signing key change
+
+Installations from before the signing key change do not update themselves, so every player reinstalls once. An old installation's updater stops with "The release signature could not be verified." and changes nothing. Use the release marked **Latest**; [Access and installation](Access-and-Installation) covers the download.
+
+- **Windows:** close the game, then run the current release's setup. It converts the existing folder and keeps settings, downloading only changed files after a check of the installed files that can take a few minutes. If setup is interrupted or a shortcut says to use the original installer, run the current setup again.
+- **Linux:** the helper stops with `Use its original installer` on a folder from before the signing key change. Run that game's old uninstaller first, or pass another parent folder to the helper, and expect a full download.
 
 ## Start normally
 
@@ -26,7 +33,7 @@ Settings remain in the retained user-data directory. A product rename does not i
 
 ## Package updates and removal
 
-Current standalone installations verify independent packages and download changed ones. Startup can offer a newer published client; the prompt does not apply a download by itself. Use the normal launcher or the supplied standalone updater to complete installation and restart. Older package layouts can migrate by running the current release's matching updater beside the installation.
+Installations from after the signing key change verify independent packages and download changed ones. Startup can offer a newer published client; the prompt does not apply a download by itself. Use the normal launcher or the supplied standalone updater to complete installation and restart. The standalone updater refuses a folder from before the signing key change; [reinstall once](#reinstall-once-after-the-signing-key-change) instead.
 
 Use **RabbitLands-uninstall.exe** or **RabbitLands-uninstall.x86_64**, or Windows Installed apps for an Inno installation, to remove the game and download cache. The uninstaller asks for confirmation and retains player settings outside the installation. Steam-managed files remain under Steam's update/removal flow.
 
