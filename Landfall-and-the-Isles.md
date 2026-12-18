@@ -1,16 +1,33 @@
 # Landfall and the Isles
 
-> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
+> Town services, boats and the Suncoil descent were updated for December 18, 2026. The underground directory dates to October 24.
 
-Landfall is the configured new-character home. Find **Nash, Wayfinder**, for follow-up quests; **Ressa** for storage; **Venn** for supplies; **Tessa** for tomes; **Rellan** for trail gauntlets; and **Mara Vell** for perk capes. Use current NPC dialogue and the map for exact service locations.
+Start at the beacon and speak to **Nash** for [Help for the Watchpost](Player-Quickstart). Click a hanging shop sign to enter the shop. Hover over a service or check the **Tab** map to find the right door.
+
+| What you need | Who to find |
+| --- | --- |
+| Storage or the Exchange | **Ressa** for storage and **Maud Fennick** for the Exchange by the storehouse |
+| Cloth, thread and mixing tools | **Hanne Ashby** at Hanne’s Provisions |
+| Plants and herbs | **Bryony Larch** at Bryony’s Flowers |
+| Medicines and empty vials | **Nella Fenwick** at The Measured Drop |
+| Essences, reagents and focuses | **Ilka Tarn** at The True Note |
+| Tomes and books | **Ennis Calloway** at Calloway’s Books |
+| Equipment and mining tools | **Hild Ashlar** at Hild’s Forge |
+| Tailoring jobs and perk capes | **Wynn Vell** and **Mara Vell** at the weaver’s house |
+| Daily contracts and [The Long Hunt](Gameplay-Updates#the-long-hunt) | **Batu Ensh** at the watch house |
+| [Gauntlet routes](Gauntlet-Routes) | **Rellan** on Landfall |
 
 ## Travel with the current map
 
 The current Landfall cartography has **17 named regions**: Boarsend, Brambleshaw, Greenlight, Hearthcroft, Landfall, Pinebrow, Ravenhead, Reedfall, Stagheath, Twinbrook, Warrenmead, Coilmere, Hornmere, Ringholm, Saltsound, Suncoil and Whitepeak. The Tollholms and Gull Skerries are separate outer-isle destinations. Roads, causeways, ferries and boats connect authored crossings; use the Tab map's continent links and current dialogue.
 
+**Which boat should I take?** Tall standards show the local emblem. Each passenger boat flies a smaller forked flag for its destination. At Lakehead Landing the reeds show you’re on Reedfall. Click the raven to go to Ravenhead or the antlers for Stagheath. Hover over a flag to check the name before boarding. All twelve passenger routes run both ways.
+
 Choose a [mount](Mounts-and-Travel) for enabled outdoor routes. Supported transitions retain riding; collision still governs water, slopes and narrow passages. Mainland [Regions](Regions) introduces Nymara's setting; old geometry renders are [historical](Historical-Region-Gallery).
 
 ## Explore underground
+
+For [The Serpent Deep](Gameplay-Updates#the-serpent-deep), speak to **Warden Sethra** outside the temple beside the Serpent Catacombs on Suncoil. The warden opens a separate dungeon with a fresh layout each run.
 
 The shared underground spans a **720 by 720 tile** map organized into **22 named sections**. Entrances and linked passages connect mines, caves, ruins and colder depths. Moving into another section changes the local view; the whole map is not one open room. Prepare for each area's current [creatures](Creature-Stats), especially the giant spiders and scorpion.
 

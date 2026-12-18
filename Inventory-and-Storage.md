@@ -1,8 +1,22 @@
 # Inventory Equipment and Storage
 
-> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
+> Backpack, pouch and enchanting instructions cover the December 18, 2026 development build. The layout guide and screenshot date to October 24.
 
-Open Inventory with **Ctrl+I**. Inspect and equip gear, use supplies, select transfer quantities and manage the items your character carries. Inventory design changes presentation; the pack still has **36 server positions and eight equipment positions**.
+Press **Ctrl+I** for Inventory. The backpack holds **24 slots**. Your pouch and equipped gear have their own space. Changing the layout changes where items appear.
+
+## Pouch and gold
+
+**Inventory → Pouch** holds up to eight different types of spell reagents, anchors and Attunement Charges without adding weight. Gold Coins have a separate slot. Foci go in the backpack. If you return with an older character and can’t find something after the change, check **personal storage** for overflow.
+
+To carry a ninth type, deposit all of one of the other types first. Check your pouch protections before using **Store All**. Pouch contents still follow normal trading and death rules.
+
+**Looking for an old essence?** Matter is now Earth, Air and Spirit have merged into Wind, and Energy has merged into Fire. Your existing supplies combine under the new names.
+
+## Enchant equipment
+
+Choose **Inventory → ••• → Enchant equipment…**. To work on a piece you’re wearing, unequip it first. For a stored piece, open personal storage at a nearby keeper or chest. Choose the exact copy and check the effects you want to keep.
+
+Blue items support up to two effects and yellow items up to four. Equipment, materials and gold come from the location you choose. Review the price and odds before confirming. The [enchanting guide](https://github.com/rabbitlandsgame/rabbitlands-client/blob/86ecc8cd945b99d1994fcc305d0110e27c4224e1/docs/enchanting.md) explains enriched essences, rerolls and promotion.
 
 ## Choose an inventory design
 

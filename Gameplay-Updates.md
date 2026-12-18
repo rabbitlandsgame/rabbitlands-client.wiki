@@ -1,5 +1,76 @@
 # Gameplay Updates
 
+## October 25 to December 18, 2026
+
+Twelve people came home by the beacon. Thirteen signed the book. Ask **Ostrid Hollin** at Landfall’s temple about **The Smallest Signature**. You can solve the mystery without fighting or training a skill first.
+
+These changes are in development. Use the client and server announced for your testing round. [Access and installation](Access-and-Installation) covers downloads and the one-time reinstall for older clients.
+
+### Where to start
+
+| If you want to… | Start here |
+| --- | --- |
+| Learn a trade | Finish [Help for the Watchpost](Player-Quickstart) with Nash and Ilyon. Nine residents offer jobs covering twelve skills. Try **Statistics → Training → Tailoring → Find Wynn Vell**. |
+| Follow a lead | Press **Ctrl+G** and open **Rumors**. Try **Skill choices** for the signature mystery or **No hunting** to skip stories with a hunting objective. Choose **Mark giver** to follow a turquoise star. Your tracked quest stays active and any timer waits until you accept in person. |
+| Make music | Find **Pim** in **Hild’s Forge** northwest of the plaza. In **The Fourth Knock**, play three nails with the 1, 2 and 3 keys, then compose four notes. Hear your duet again with **Field notes → Play tune**. |
+| Pick up a short job | At Landfall’s watch house, **Batu Ensh** posts two daily offers in each of six disciplines. You can collect one reward per discipline per UTC day. If the last step says **Report here**, you can collect your pay in the field. |
+| Find a challenge | Start [The Long Hunt](#the-long-hunt) at Overall 10 or take a party to [The Serpent Deep](#the-serpent-deep) on Suncoil. |
+
+### The watch and the isles
+
+**Eight dispatches unlock the finale.** Complete the two required jobs in each [Watchpost line](Tutorial-Quest-Lines) to earn four seals. You can work on several lines at once and finish them solo. Side jobs pay separately. Try **A Cap for Cold Ears** with Wynn Vell. Make one cap for yourself and one for Hemmen. Next time you pass the beacon, look for him wearing it.
+
+**Button’s Run** is an optional puzzle book. Open **Quests → Completed → Help for the Watchpost** and choose **Button’s Run (puzzle)**. If you started on Lantern Reach, look under **The Last Lantern**. After the first page, your [trail choices](Tutorial-Quest-Lines#buttons-run) can change the defense in **The Watch Between Lights** if you ask Ilyon for Button’s help.
+
+Three longer stories begin around Landfall.
+
+- **The Missing Measure** begins after the Watchpost. Speak to **Ilyon** and choose **Help Odo at the landing**. Rescue a stranded worker, guard a moving caravan and learn the rhythm of a tidal crossing.
+- **A Daughter in the Dark** starts at the south ramp. Finish or untrack your current quest, then leave town by the ramp to meet **Elen**.
+- **The Empty Shelves of Landfall** takes you to **Ilka Tarn** at **The True Note**. Help restore the shop’s supplies of Life, Fire and Water Essence.
+
+Your journal keeps discoveries in **Field notes**. After a story ends, check **Completed → Revisit** for people who remember what you did. Choose **Mark visit** to find the person and the question to ask.
+
+### The Long Hunt
+
+At **Overall level 10**, talk to **Batu Ensh** at the watch house. The first of 75 named quarries is **the Bailiff**, a goose keeping the millers out of their own mill. On Reedfall, read the sign at **Lakehead Landing** before approaching the Mill Race. Check the goose’s name. Another goose won’t count.
+
+Batu’s board has five columns of fifteen hunts. Report the first and last hunt in each column to Batu. The thirteen in between pay in the field. You can take them in any order as you meet their level requirements.
+
+Check the board for **Back this week**. If you’ve already finished that hunt, bringing down the named quarry again earns **two service marks** once that week.
+
+### The Serpent Deep
+
+Find **Warden Sethra** at the temple beside the Serpent Catacombs on **Suncoil**. Go solo or bring a group of up to **six players**. Each player needs **level 20** in at least one of **Attack, Ranging, Magic or Summoning**.
+
+You have **60 minutes** to explore five newly generated floors and defeat the boss on the sixth. The two-hour cooldown starts when you enter.
+
+Your party reveals the map as you explore. Enter rooms together. Getting close to one creature can bring the whole room after you. If you fall, you wake at that floor’s landing with your belongings. After the boss falls, each player can claim **one of three rewards** at the boss’s dais.
+
+### Combat and equipment
+
+- **Preview a move.** In **Spells & Techniques** (**Ctrl+S**), select a spell or technique and choose **Preview**. Pause or replay the animation without using resources. In a fight, eligible spells now scale with Magic level instead of randomly fizzling. Check **Casts now** for what your ether and supplies can cover together.
+- **Set priorities.** In [Spells & Techniques → Tactics](Magic#combat-tactics), put emergency healing above your usual attack. The first usable rule wins. Save your plan and press **Start** to run it. **Esc** pauses it. Actions use real supplies. Party leaders can also set tactics for gauntlet companions.
+- **Pack reagents.** The backpack now has **24 slots**. [Inventory → Pouch](Inventory-and-Storage#pouch-and-gold) carries eight kinds of spell supplies without weight and has its own gold slot. Returning players can find overflow in personal storage.
+- **Enchant a specific piece.** Open **Inventory → ••• → Enchant equipment…**. Select unequipped gear or a copy in your open personal storage. Review the cost before confirming. Blue gear holds up to two effects and yellow gear up to four. [Enchanting guide](https://github.com/rabbitlandsgame/rabbitlands-client/blob/86ecc8cd945b99d1994fcc305d0110e27c4224e1/docs/enchanting.md)
+- **Watch the wave counter.** Gauntlets show enemies still present and reinforcements yet to arrive. Timed reinforcements can arrive early as you defeat enemies. Party leaders can order companions to follow, hold position or assist.
+
+### Characters, towns and travel
+
+- **Try a new look.** New characters currently start as Human. On an existing Human character, open [Statistics → Appearance](Playable-Races) to blend features, dye clothing and check the fit of armor, capes and weapons in motion. Hold **Compare** to see your original look.
+- **Find a shop.** Click a hanging sign to enter. [Landfall’s shop directory](Landfall-and-the-Isles) lists the new counters, including Calloway’s Books for spell tomes. Right-click a quantity shortcut to save your usual order size across shops.
+- **Choose a ferry.** At a landing, tall standards show the local island. The small forked flags on passenger boats show their destinations. At Lakehead Landing, choose the **raven** for Ravenhead or **antlers** for Stagheath. [Island emblems](https://github.com/rabbitlandsgame/rabbitlands-client/blob/86ecc8cd945b99d1994fcc305d0110e27c4224e1/docs/playable-map-art.md)
+- **Follow the cart tracks.** Wheel marks now run along the island roads. The shores and woodland trails have been repainted, and tree canopies pull back to reveal the path beneath them.
+- **Plan your next batch.** The Encyclopedia links harvestable resources to recipes and back. **Mixing → Available** filters by the ingredients in your chosen inventory or storage. Choose one of five layouts under **Settings → HUD → Mixing design**.
+- **Choose the soundtrack.** Click the gold lyre to make playlists for different places, times and encounters. Enable **Music player** in the HUD editor for controls while you travel.
+
+### Playing on desktop or in a browser
+
+**Windows and Linux.** When you accept an update, the new updater can download up to four independent packages at once. Follow the prompt when you start the game.
+
+**Desktop browser.** If your testing round offers this build, you can keep the files in browser storage. To choose a local asset folder, open the game in its own tab in a supported browser such as Chrome or Edge before the first large download. You can revisit this choice under **Asset storage & shortcut** on the login screen. [Browser controls](https://github.com/rabbitlandsgame/rabbitlands-client/blob/86ecc8cd945b99d1994fcc305d0110e27c4224e1/docs/browser-controls.md)
+
+[First session](Player-Quickstart) · [Watchpost jobs](Tutorial-Quest-Lines) · [Report a problem](Reporting-Problems)
+
 ## October 19 to 24 2026
 
 These are implemented develop features. Use the announced matching build; this entry does not open a public server or replace a testing round's instructions.

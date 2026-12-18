@@ -1,6 +1,6 @@
 # Rabbit Lands Player and Client Wiki
 
-> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
+> **December 18, 2026** · [What’s changed since October 24](Gameplay-Updates) · [Where to begin](Player-Quickstart)
 
 <img src="https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/rabbitlands-logo.png" alt="Rabbit Lands logo" width="320">
 
@@ -11,15 +11,20 @@ Rabbit Lands (RL) is an independently developed fantasy MMORPG about exploration
 1. [Get the current build and connection instructions](Access-and-Installation).
 2. Follow [Your first session](Player-Quickstart).
 3. Keep [Controls](Controls) and [Interface and settings](Interface-and-Settings) nearby.
-4. After the Watchpost opening, ask **Nash, Wayfinder**, about the [quest lines](Tutorial-Quest-Lines).
+4. After helping Ilyon, ask **Nash** about the [four Watchpost seals](Tutorial-Quest-Lines) or open **Statistics → Training** to choose a skill.
 
 Coming from Eternal Lands? Read the [practical comparison](Coming-from-Eternal-Lands). For help, use Discord **gameplay-help**; public bugs belong in **bug-reports**, and restricted testing reports in **playtest-bugs**.
 
-## Current status
+## Back in Landfall?
 
-The gameplay guides were reviewed against client `b7810dc0` and the matching October 24 server develop snapshot. [Gameplay updates](Gameplay-Updates) identifies the additions, including gauntlet readiness and shared loot, nine mounts, Provoke and the new inventory designs.
+A goose has shut down the mill on Reedfall. The temple has a mystery you can solve without drawing a weapon. And beneath Suncoil, the rooms change every time you go back.
 
-Use the build and server announced for your round. [Public desktop downloads](https://github.com/rabbitlandsgame/rabbitlands-client/releases/latest) can lag develop; a download does not announce open server access. There is no confirmed launch date here.
+- [Find a story, a trade or a daily contract](Gameplay-Updates#where-to-start)
+- [Start The Long Hunt at Overall 10](Gameplay-Updates#the-long-hunt)
+- [Enter The Serpent Deep with 1–6 players](Gameplay-Updates#the-serpent-deep)
+- [Try the dressing room](Playable-Races#try-a-new-look)
+
+The [December roundup](Gameplay-Updates) covers the development build. Individual guides show when they were reviewed. For downloads and server access, follow your round’s announcement.
 
 ## Find a guide
 
@@ -28,7 +33,7 @@ Use the build and server announced for your round. [Public desktop downloads](ht
 | Fight or cast | [Combat](Combat), [techniques](Combat-Techniques), [magic](Magic), [spell families](Spell-Families), [recovery](Recovery-and-Supplies) |
 | Prepare supplies and equipment | [Inventory and storage](Inventory-and-Storage), [individual equipment](Individual-Equipment-and-Unique-Items), [crafting](Harvesting-and-Crafting), [trading](Trading-and-the-Exchange) |
 | Plan a group adventure | [Gauntlets](Gauntlets-and-Instances), [routes](Gauntlet-Routes), [parties and bots](Parties-and-Guilds), [party loot](Party-Loot-and-Exchange) |
-| Explore the world | [Mounts](Mounts-and-Travel), [Landfall and the isles](Landfall-and-the-Isles), [mainland lore](Regions), [races](Playable-Races), [bestiary](Bestiary), [creature stats](Creature-Stats) |
+| Explore the world | [Mounts](Mounts-and-Travel), [Landfall and the isles](Landfall-and-the-Isles), [mainland lore](Regions), [character appearance and races](Playable-Races), [bestiary](Bestiary), [creature stats](Creature-Stats) |
 | Learn and progress | [Quest lines](Tutorial-Quest-Lines), [practice adventures](Practice-Adventures), [progression and rankings](Character-Progression), [summoning](Summoning) |
 | Solve a problem | [Troubleshooting](Troubleshooting), [updates and recovery](Updates-and-Recovery), [reporting](Reporting-Problems), [FAQ](FAQ) |
 

@@ -1,18 +1,24 @@
 # Magic and Spellcasting
 
-> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
+> Spell supplies, potency, previews and tactics were updated for December 18, 2026. The example captures show the October client.
 
 Magic combines a learned family, a recipient variant, a power choice, and the resources needed for that cast. The spellbook contains **32 families and 89 variants**; use the [family directory](Spell-Families) to find healing, protection, attacks, control, travel, and utility.
 
 ## Learn and inspect
 
-Every character starts knowing **Heal, Fire Bolt, and Restore Ether**. Learn the other families by reading their tomes from Tome Keepers, including **Tessa on Landfall**. Research takes time. Knowing a family still leaves the Magic-level and nexus requirements of the selected variant in force.
+Every character starts knowing **Heal, Fire Bolt, and Restore Ether**. On Landfall, buy further spell tomes from **Ennis Calloway** at **Calloway’s Books**. Visit **Ilka Tarn** at **The True Note** for reagents and focuses. Research takes time. Knowing a family still leaves the Magic-level and nexus requirements of the selected variant in force.
 
-Open **Spells and Techniques / Ctrl+S**, select Magic, and choose a family and recipient. Read the description, required skill and nexus, selected power, ether, and materials. Its animated preview illustrates the effect; it does not spend resources or resolve a cast.
+Open **Spells & Techniques** with **Ctrl+S**, select **Magic**, then choose a family and recipient. Check the required skill, Nexus, power and cost. Choose **Preview** to watch the animation without spending anything. **Pause** and **Replay** let you check individual movements.
 
-![The current Magic tab showing Fire Burst and its selected-power quote](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-spellbook-rabbitlands-20261018.png)
+## Potency and supplies
 
-*October 18 native-client capture on a disposable local server with a prepared, boosted character. The Magic and Techniques tabs share the current window. The Fire Burst preview illustrates the effect without casting it.*
+Eligible spells no longer fizzle at random. Average potency reaches 100% at the recommended Magic level and 200% at twice that level. Selected power, attributes and the target’s defenses still affect the result. Check the unlock level and requirements before casting.
+
+**Casts now** counts casts you can afford with both your current ether and materials. **Supplies** counts the casts your materials would cover at the selected power. If the numbers differ, you may need more ether. Check **[Inventory → Pouch](Inventory-and-Storage#pouch-and-gold)** for your reagents.
+
+![The October Magic tab showing Fire Burst and its selected-power quote](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-spellbook-rabbitlands-20261018.png)
+
+*October 18 native-client capture on a disposable local server with a prepared, boosted character. The Magic and Techniques tabs share a window. The Fire Burst preview illustrates the effect without casting it.*
 
 ## Choose recipient and power
 
@@ -35,9 +41,15 @@ Hold **Left Shift** for the spell ring. Browse a class and family, right-click f
 
 Save a spell, recipient, and power in a quick slot and use **Alt+number** to prepare it. Its corner badges retain the recipient and power. Techniques can occupy those slots too; their costs are action points rather than ether.
 
-**Targeted spells always wait for your own target click.** A selected or faced creature is not automatically used. Burst and location spells wait for ground selection, while utility spells open their relevant selection workflow. **Escape cancels targeting.** Invalid targets and refused casts do not pay spell costs.
+**When casting manually, click your target to confirm.** A selected or faced creature is not automatically used. Burst and location spells wait for ground selection, while utility spells open their relevant selection workflow. **Escape cancels targeting.** Invalid targets and refused casts do not pay spell costs.
 
 Movement is suppressed while a ring is open. Left Shift also participates in running controls; change the binding in Controls if the shared gesture does not suit your setup.
+
+## Combat tactics
+
+Choose **Spells & Techniques → Tactics**. For your own character, put an emergency heal above a general attack. The first enabled rule that meets its conditions and can run takes priority. Save the plan and press **Start** to enable it for the current session and map. **Esc** pauses it. A saved plan starts paused after you reconnect.
+
+Party leaders can also edit gauntlet companions’ plans. **Companion item rules draw from the leader’s inventory.** Check potion and food rules before you start. [Tactics guide](https://github.com/rabbitlandsgame/rabbitlands-client/blob/86ecc8cd945b99d1994fcc305d0110e27c4224e1/docs/combat-tactics.md)
 
 ## Repeat an attack spell
 
@@ -59,7 +71,7 @@ Read positive and negative status icons above actors, together with effect messa
 
 *Ten seconds at normal gameplay speed: Power 1 Fire Bolt repeats against a deliberately chosen Dire Wolf, then an aimed Power 2 Fire Burst replaces it. Captured October 18 on a disposable local server; boosted character, prepared encounter, and increased creature health. The server resolves real targets, ether and reagent costs, damage, and repeat cancellation. This is a demonstration rather than beginner encounter balance.* [Play or download the full-size silent clip](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/magic-rabbitlands-20261018.mp4).
 
-Nash's [Learn and experiment dispatches](Tutorial-Quest-Lines) teach costs, scopes, statuses, focuses, concealment, and travel in the ordinary world. [The Borrowed Sky](The-Borrowed-Sky) remains a focused practice adventure with its own borrowed setup.
+Nash’s [Learn and experiment line](Tutorial-Quest-Lines) teaches costs and status effects. Optional practice covers scopes, focuses, concealment and travel. [The Borrowed Sky](The-Borrowed-Sky) remains a focused practice adventure with its own borrowed setup.
 
 ## Mounted casting
 
