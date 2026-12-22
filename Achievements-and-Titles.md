@@ -1,28 +1,32 @@
 # Achievements and Titles
 
-> **Documentation baseline:** October 15, 2026.
+> Updated December 21, 2026 · Achievement ledger and title commands
 
-Achievements recognize combat, trials, gathering, crafting, quests, exploration, mastery, and social activity. Browse the catalogue for an achievement's own description and progress; counters and completed names in older statistics views are related but do not replace that catalogue.
+Press **Ctrl+Y** or type `#achievements` to open the ledger. The count at the top shows how many achievements you’ve earned. Pick a category to narrow the list or search by achievement name, description or title.
 
 ## Read progress and unlocks
 
-The achievement view displays progress toward authored requirements and whether they are complete. Confirmed activities drive progress, so requesting an action that fails does not establish an achievement. Some goals are counts; others depend on skills or current character state.
+| Filter | What to look for |
+| --- | --- |
+| All | Browse the available goals. |
+| In progress | See unfinished goals, including those still at zero. |
+| Earned | Review completed achievements. |
+| Titles | Find achievements with a title reward. |
 
-An unlock is announced in the console. If it grants a title, the notification explains how to wear it. A title is a visible distinction, separate from the character's name and guild tag.
+Check the requirement and progress on each entry. For example, if the goal counts successful harvests, a failed attempt won’t move it forward. When you earn an achievement, look in chat for the unlock and any title it grants.
 
 ## Wear a title
 
-| Command | Purpose |
+Use the ledger’s title picker to wear an earned title. Choose **(none)** to take it off. Your choice is saved and appears beneath your character’s name.
+
+| Command | What it does |
 | --- | --- |
-| `#titles` | List earned titles and the current selection |
-| `#title <name>` | Wear an earned title; name matching is case-insensitive |
-| `#title none` | Remove the displayed title |
-| `#achievements` | Open or list the achievement catalogue, depending on client support |
+| `#title list` | See your earned titles and the current selection. `#title` and `#titles` also work. |
+| `#title <name>` | Wear an earned title. Replace `<name>` with the full title, including spaces. Capitalization doesn’t matter. |
+| `#title none` | Remove your title without losing it. |
 
-The current title is saved and can appear beneath your name for other supported clients. You cannot equip a title merely because it is visible in the catalogue.
-
-Exploration goals should be learned through [the world guide](Regions) and the in-game map. Historical region images are not route instructions. For long-term choices, see [Character progression](Character-Progression).
+Looking for a goal? Try [exploring the isles](Landfall-and-the-Isles) or plan your next skill with [Character progression](Character-Progression).
 
 ---
 
-[Wiki home](Home) · [Project identity](Project-Identity)
+[Wiki home](Home) · [Controls](Controls) · [Gameplay updates](Gameplay-Updates)

@@ -10,6 +10,7 @@
 
 **Play**
 
+- [Achievements and Titles](Achievements-and-Titles)
 - [Combat](Combat)
 - [Magic](Magic)
 - [Inventory and Storage](Inventory-and-Storage)
@@ -22,6 +23,7 @@
 **World**
 
 - [Landfall and the Isles](Landfall-and-the-Isles)
+- [Field Hunts](Invasions-and-Events#field-hunts)
 - [Creature Bestiary](Bestiary)
 - [Creature Stats and Difficulty](Creature-Stats)
 

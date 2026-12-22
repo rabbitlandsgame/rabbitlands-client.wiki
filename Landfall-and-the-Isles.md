@@ -1,21 +1,23 @@
 # Landfall and the Isles
 
-> Town services, boats and the Suncoil descent were updated for December 18, 2026. The underground directory dates to October 24.
+> Updated December 21, 2026 · Town services and field hunts. The underground directory dates to October 24.
 
 Start at the beacon and speak to **Nash** for [Help for the Watchpost](Player-Quickstart). Click a hanging shop sign to enter the shop. Hover over a service or check the **Tab** map to find the right door.
 
 | What you need | Who to find |
 | --- | --- |
 | Storage or the Exchange | **Ressa** for storage and **Maud Fennick** for the Exchange by the storehouse |
-| Cloth, thread and mixing tools | **Hanne Ashby** at Hanne’s Provisions |
+| Cloth, thread and mixing tools | **Hanne Ashby** at Hanne’s Provisions in Landfall Town (131, 254) |
 | Plants and herbs | **Bryony Larch** at Bryony’s Flowers |
 | Medicines and empty vials | **Nella Fenwick** at The Measured Drop |
 | Essences, reagents and focuses | **Ilka Tarn** at The True Note |
 | Tomes and books | **Ennis Calloway** at Calloway’s Books |
 | Equipment and mining tools | **Hild Ashlar** at Hild’s Forge |
 | Tailoring jobs and perk capes | **Wynn Vell** and **Mara Vell** at the weaver’s house |
-| Daily contracts and [The Long Hunt](Gameplay-Updates#the-long-hunt) | **Batu Ensh** at the watch house |
+| Daily contracts and [The Long Hunt](Gameplay-Updates#the-long-hunt) | **Batu Ensh** at the watch house. Look for the new flag. |
 | [Gauntlet routes](Gauntlet-Routes) | **Rellan** on Landfall |
+
+For an outdoor [field hunt](Invasions-and-Events#field-hunts), type `#hunts Landfall`. You can follow the trail to Goldenwing and the Russet King without picking up a contract at the watch house. Use `#mark` followed by a name to [remember a spot](Controls#personal-map-marks).
 
 ## Travel with the current map
 
@@ -26,6 +28,8 @@ The current Landfall cartography has **17 named regions**: Boarsend, Brambleshaw
 Choose a [mount](Mounts-and-Travel) for enabled outdoor routes. Supported transitions retain riding; collision still governs water, slopes and narrow passages. Mainland [Regions](Regions) introduces Nymara's setting; old geometry renders are [historical](Historical-Region-Gallery).
 
 ## Explore underground
+
+In the **Old Warren**, follow the lanterns and pools of daylight. The passages between them are darker, much like Lantern Mine.
 
 For [The Serpent Deep](Gameplay-Updates#the-serpent-deep), speak to **Warden Sethra** outside the temple beside the Serpent Catacombs on Suncoil. The warden opens a separate dungeon with a fresh layout each run.
 

@@ -1,5 +1,65 @@
 # Gameplay Updates
 
+## December 19 to 21, 2026
+
+**Four new field hunts are live.** On Landfall, track a rare pheasant named Goldenwing to draw out **the Russet King**, a red fox worth **35 Gold Coins** to each qualifying player. A healer can earn the same reward as a fighter.
+
+[Play in your browser](https://play.rabbitlandsgame.com/) · [Get the desktop client](https://github.com/rabbitlandsgame/rabbitlands-client/releases/latest) · [Installation help](Access-and-Installation)
+
+### Try a field hunt
+
+1. Type `#hunts Landfall` for the trail. Visit **Landfall** between **0:35 and 0:50 on the game clock**, or defeat the two pheasants in the clues before either returns.
+2. Type `#markpos 396 377 Fox hunt` on Landfall. Press **Tab** and click **Fox hunt** to walk to the rally point. Check `#event_status` to see which creature is up and how long you have.
+3. Defeat **Goldenwing** within **12 real minutes**. You then have **15 real minutes** to defeat the king. Damage and healing both count toward a reward. After a win, qualifying players receive gold in storage and a receipt by mail.
+
+Try `#hunts Twinbrook`, `#hunts Hornmere` or `#hunts Whitepeak` for the other trails. Only one world event can run at once. Use `#hunts` to see which islands are ready. [All four hunts, rewards and cooldowns](Invasions-and-Events#field-hunts)
+
+### Gather and mix where you stand
+
+- **Equip your tool.** Put a Pickaxe or Hatchet in your right hand before harvesting a resource that needs one. Keep it equipped through the swing. You can still use crafting tools from your backpack.
+- **Check the scenery.** Some shrubs yield Sunleaf, trees yield Resin and rocks yield Flint or Quartz. Hover to see what’s left. Each of these spots has three harvests shared by everyone. **Alt-click** to check the refill time.
+- **Save a quarter of the mixing time.** Pick two Sage at one spot, stay within two tiles and mix a Bandage with **Inventory** selected. The [on-site bonus](Harvesting-and-Crafting#mix-at-the-harvest-site) lasts up to three minutes and uses the ingredients you just gathered.
+- **Use Mixing → Potion for Bandages.** Combine two Sage and one Cloth Roll with a Mortar and Pestle. The old Tailoring recipe has been retired. For **The Second Alarm**, buy cloth from **Hanne Ashby** at **Hanne’s Provisions** in Landfall Town **(131, 254)**.
+
+### Fight and help your party
+
+- **Watch the approach.** Roaming aggressive creatures can spot you from about eight tiles away, outdoors as well as in dungeons. After a kill, melee and bow attacks can continue against another reachable attacker. Ordinary Amethyst Scorpions are smaller and passive.
+- **[Restore Ether](Magic#restore-ether-in-combat) works in combat.** You regain ether every second. Your attacks pause while you channel. You can still heal, enemies can still hit you, and an ally receiving ether can keep fighting.
+- **Target a teammate.** Choose a support spell’s **Target** version, then click a party portrait, name or bar. **Heal Target** also works through a visible nameplate. Click a fallen ally’s body or name box while you can still revive them.
+- **Set a support rule.** [Tactics](Magic#combat-tactics) can now pick the nearest teammate, the one engaged with the most creatures or the one your opponent is attacking.
+- **Watch your XP and Action Points.** The shared XP bonus at the end of a fight is smaller. Short harvesting and mixing jobs can now boost the next minute’s Action Point recovery. Power 1 bolts hit as before. Higher powers get a smaller damage increase, and [direct bursts](Magic#potency-and-supplies) deal less damage per target in a crowd.
+
+### Find your way and track progress
+
+| Try this | What happens |
+| --- | --- |
+| `#mark Sunleaf` | Save your spot. Look for the green beacon in the world and the named cross on **Tab**. Right-click the map to add or edit [private marks](Controls#personal-map-marks). |
+| `#marks` or `#unmark` | List marks on this map or remove the nearest one within two tiles. |
+| **Ctrl+Y** or `#achievements` | Open the [achievement ledger](Achievements-and-Titles), search by name, check progress and choose a title. |
+| `#title list` | See the titles you’ve earned and which one you’re wearing. |
+| `//` in chat | See the last player who messaged you before sending a private reply. **Enter** and **T** open chat. **Space** opens it on foot and toggles gallop while mounted. |
+| `#stats` | Check server uptime, population and available slots. |
+
+On the [minimap](Interface-and-Settings#read-the-minimap), you’re green, NPCs are blue and other players are white. Ordinary creatures are yellow. Tracked quest targets, invaders and instance creatures are red. Channel messages and server notices are easier to distinguish, and harvesting XP now rises from a consistent height.
+
+### Around the isles
+
+- Look for the flag over the watch house. Four [Watchpost jobs](Tutorial-Quest-Lines#optional-challenges) have optional challenges that change what people remember. In **A Clear Shot**, the marker follows the target rabbit. Contract crews follow you between outdoor posts, with clearer directions for reporting back.
+- In **The Serpent Deep**, the guardian holds its post and reinforcements pursue you as soon as they arrive. Rooms have rounder edges.
+- The wall no longer cuts across Landfall’s south bridge. The path meets the gate steps, grass stays on the west cliff and selection rings sit above the plaza. Shop highlights sit on their doors. Ringholm’s coastal cliff and arch have a clearer riding lane. Lanterns and shafts of daylight illuminate the darker **Old Warren** without hiding the fight.
+- Your selection ring appears when you deliberately target yourself. Sitting, standing and carrying gear have new poses. Bows keep their orientation on the run, and unarmed Humans use kicks and stomps against low targets. Two-handed swings are wider, and Orcs stand more naturally.
+- The final step of the camera zoom centers on your character’s head. Camera movement on slopes is steadier, and the compass and quest directions are easier to read.
+
+### New sights and sounds
+
+- **All platforms** have 158 new models for harvestable plants and rocks, settlements, NPCs and dungeons.
+- **Windows and browser** add 134 audio cues, including 80 sound effects, 18 ambient sounds and 36 music cues. Linux keeps its existing soundtrack.
+- **Browser** performance improvements include drawing grass in smaller groups and spreading out animation updates for idle bystanders.
+
+Reopen the [browser game](https://play.rabbitlandsgame.com/) or start your desktop updater to get the latest files. You can keep the files already saved in your browser.
+
+---
+
 ## October 25 to December 18, 2026
 
 Twelve people came home by the beacon. Thirteen signed the book. Ask **Ostrid Hollin** at Landfall’s temple about **The Smallest Signature**. You can solve the mystery without fighting or training a skill first.

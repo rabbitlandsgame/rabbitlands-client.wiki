@@ -1,8 +1,37 @@
 # Invasions World Events and Territory Raids
 
-> **Documentation baseline:** October 15, 2026.
+> Updated December 21, 2026 · Field hunts and world boss rewards
 
 Invasions bring creature encounters into the world. Special events combine timed phases with objectives, and territory raids add their own competitive rules. An event description is not an announcement that it is currently running.
+
+## Field hunts
+
+Type `#hunts` for sightings or `#hunts Landfall` for the local trail. You can join a hunt already in progress. Use `#event_status` to check the target, rally point, time left and reward. These outdoor hunts are separate from [Batu’s Long Hunt](Gameplay-Updates#the-long-hunt).
+
+| Island and rally point | Game clock | Pack to track | Rare creature | World boss | Gold Coins per player |
+| --- | --- | --- | --- | --- | ---: |
+| Landfall (396, 377) | 0:35–0:50 | 2 Pheasants | Goldenwing | The Russet King (Red Fox) | 35 |
+| Twinbrook (785, 230) | 2:05–2:20 | 2 Antler Stags | Lastleaf | Rootbreaker (Moss Boar) | 75 |
+| Hornmere (505, 640) | 3:35–3:50 | 3 Crag Ogres | Boulderhand | Granite Maw (Moss Stone Troll) | 125 |
+| Whitepeak (783, 550) | 5:05–5:20 | 4 Ice Snow Leopards | Rimepaw | The White Gale (Polar Bear) | 150 |
+
+### Find the rare creature
+
+**Watch the game clock** or **track the pack**. For either route, someone must be alive on the island. A rare creature can appear during the island’s 15-minute window. Outside the window, players can bring it out by defeating all the creatures in the local clues before any of them return. Only those specific residents count. Check `#hunts` if you’re unsure which ones to follow.
+
+Only one world event can run at a time. Each island has a **90-minute cooldown in real time**, starting when its rare creature appears. The cooldown also applies if the hunt runs out of time.
+
+On Landfall, try `#markpos 396 377 Fox hunt`. Open **Tab** and click **Fox hunt** to walk to the rally point. [How private marks work](Controls#personal-map-marks)
+
+### Beat the clock and earn your share
+
+1. Defeat the rare creature within **12 real minutes** of its appearance.
+2. That brings out the world boss and starts a fresh **15 real minutes**. If either timer runs out, the encounter ends without a payout.
+3. On victory, every qualifying player receives the full amount shown above in **storage**, plus a letter confirming payment. You don’t need the last hit.
+
+**Fighters** qualify by dealing at least 1% of the combined encounter health, rounded down with a minimum of one point. **Healers** can qualify by restoring that much health, up to a requirement of ten points. Heal other players who dealt damage to the rare creature or boss in the last 30 seconds. Only health actually restored counts. The group’s total healing credit cannot exceed the damage dealt to the encounter.
+
+To heal through a crowd, choose [Heal Target](Magic#target-a-teammate) and click the fighter’s name or party bar.
 
 ## Join an invasion carefully
 

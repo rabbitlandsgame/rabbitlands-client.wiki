@@ -18,7 +18,7 @@ Check the round's hostname, port, certificate error and required build. If no pu
 
 ## Controls or windows appear stuck
 
-Press Escape to release text entry, close the map or modal window, and check [Controls](Controls). Recenter with Space. Inspect UI scale and window preferences. For a missing listing, clear Exchange filters and refresh before assuming data was lost.
+Press Escape to release text entry, close the map or modal window, and check [Controls](Controls). On foot, **Space** opens chat. Use the arrow keys to adjust the camera. Inspect UI scale and window preferences. For a missing listing, clear Exchange filters and refresh before assuming data was lost.
 
 ## Locate logs
 

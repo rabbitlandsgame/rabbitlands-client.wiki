@@ -1,6 +1,6 @@
 # Magic and Spellcasting
 
-> Spell supplies, potency, previews and tactics were updated for December 18, 2026. The example captures show the October client.
+> Updated December 21, 2026 · Party targeting, Restore Ether and tactics. The example captures show the October client.
 
 Magic combines a learned family, a recipient variant, a power choice, and the resources needed for that cast. The spellbook contains **32 families and 89 variants**; use the [family directory](Spell-Families) to find healing, protection, attacks, control, travel, and utility.
 
@@ -13,6 +13,8 @@ Open **Spells & Techniques** with **Ctrl+S**, select **Magic**, then choose a fa
 ## Potency and supplies
 
 Eligible spells no longer fizzle at random. Average potency reaches 100% at the recommended Magic level and 200% at twice that level. Selected power, attributes and the target’s defenses still affect the result. Check the unlock level and requirements before casting.
+
+A Power 1 bolt against one target keeps its full damage. Higher powers still hit harder, but each step above Power 1 takes three percentage points off the damage you’d get from straight multiplication. A direct Burst also loses 5% per additional target, up to 30%. For example, a Power 1 Fire Burst hitting three creatures deals 90% of its rolled damage to each before individual defenses.
 
 **Casts now** counts casts you can afford with both your current ether and materials. **Supplies** counts the casts your materials would cover at the selected power. If the numbers differ, you may need more ether. Check **[Inventory → Pouch](Inventory-and-Storage#pouch-and-gold)** for your reagents.
 
@@ -45,11 +47,27 @@ Save a spell, recipient, and power in a quick slot and use **Alt+number** to pre
 
 Movement is suppressed while a ring is open. Left Shift also participates in running controls; change the binding in Controls if the shared gesture does not suit your setup.
 
+## Target a teammate
+
+Choose a friendly spell’s **Target** version, then click your teammate’s **portrait, name or bars in the party panel**. They still need to be on your map, in range and eligible for the spell. Press **Escape** to cancel.
+
+With **Heal Target**, you can also click the player’s visible name box in the world. If an ally has just fallen, click their name box or anywhere along their prone body while they can still be revived. Once their death is final, Heal Target can no longer bring them back.
+
+## Restore Ether in combat
+
+You can cast **Restore Ether** during a fight. It costs materials, uses no ether and restores a share every second. Higher power increases both the amount and the duration. The total recovery is spread over the channel, so a small cast may give more on some seconds than others.
+
+**The caster’s attacks pause.** If you restore a teammate’s ether, they can keep fighting. You can still heal and take damage. Getting hit won’t interrupt the channel. Even if the recipient fills their bar early, the channel keeps running. When it ends, your attacks can resume if you still have a valid target.
+
+For recovery between fights, you can also pack [Focus Wraps](Recovery-and-Supplies).
+
 ## Combat tactics
 
 Choose **Spells & Techniques → Tactics**. For your own character, put an emergency heal above a general attack. The first enabled rule that meets its conditions and can run takes priority. Save the plan and press **Start** to enable it for the current session and map. **Esc** pauses it. A saved plan starts paused after you reconnect.
 
-Party leaders can also edit gauntlet companions’ plans. **Companion item rules draw from the leader’s inventory.** Check potion and food rules before you start. [Tactics guide](https://github.com/rabbitlandsgame/rabbitlands-client/blob/86ecc8cd945b99d1994fcc305d0110e27c4224e1/docs/combat-tactics.md)
+For support, pick the **nearest teammate**, the teammate with the **most creatures engaged**, or **my opponent’s target**. These choices exclude you. The second needs a teammate fighting at least one creature. For example, a heal rule can favor a party member surrounded by enemies.
+
+Party leaders can also edit gauntlet companions’ plans. **Companion item rules draw from the leader’s inventory.** Check potion and food rules before you start. [Tactics guide](https://github.com/rabbitlandsgame/rabbitlands-client/blob/e340fe42b66e9995d87fbc5604b68f7f29e7cb88/docs/combat-tactics.md)
 
 ## Repeat an attack spell
 
@@ -62,8 +80,6 @@ The status line identifies a repeating spell. **Escape**, walking, attacking, st
 ## Practise useful outcomes
 
 Start with a useful Self Heal while health is missing, then practise Fire Bolt against an appropriate creature using a deliberate target click. Confirm the recipient and actual result before moving on to Burst or party support.
-
-**Restore Ether is a channel.** It costs materials and time, occupies its channel, and ends on combat or health loss. It is not an instant combat refill or a free experience loop. [Focus Wraps](Recovery-and-Supplies) offer another form of recovery outside combat.
 
 Read positive and negative status icons above actors, together with effect messages and resource changes. A visible animation or buff icon alone does not establish damage, healing, or complete protection.
 

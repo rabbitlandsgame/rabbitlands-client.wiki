@@ -24,7 +24,7 @@ Calling takes **1.5 seconds** and can complete while moving. Read a blocked-call
 
 All nine mounts cruise at **1.5 times ordinary running speed** and move fast at **twice running speed**. With the normal five-metre-per-second run, that is **7.5 and 10 metres per second**. The on-foot walk/run switch does not change mounted pace.
 
-Fast movement spends an **eight-second** endurance pool; ordinary pace or rest restores it over **eight seconds**. Watch remaining fast time beneath your resource bars. Space recenters the camera when on foot.
+Fast movement spends an **eight-second** endurance pool. Ordinary pace or rest restores it over **eight seconds**. Watch remaining fast time beneath your resource bars. **Space** toggles gallop while mounted and opens chat on foot.
 
 ## Maps and combat
 

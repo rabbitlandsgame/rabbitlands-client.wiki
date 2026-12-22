@@ -1,6 +1,6 @@
 # Watchpost Tutorial Quest Lines
 
-> These instructions cover the December 18, 2026 development build. Use the client and server announced for your testing round.
+> Updated December 21, 2026 · Optional Watchpost challenges and quest directions
 
 Finish [Help for the Watchpost](Player-Quickstart) and talk to **Nash** at the beacon. You need **eight dispatches** to unlock **The Watch Between Lights**. Do the two jobs in each row from left to right. You can switch rows whenever you like and earn all four seals solo.
 
@@ -14,6 +14,17 @@ Finish [Help for the Watchpost](Player-Quickstart) and talk to **Nash** at the b
 | Learn and experiment | A Little Fire | The Wrong Kind of Wound |
 
 For **A Remedy That Lasts**, gather two Sage, three Hearthroot and one Bramble in any order. Mix Life Essence under **Alchemy**, then switch to **Potion**. You can make both bottles together. Take one to Ostrid and keep the other for Nash.
+
+## Optional challenges
+
+Watch the quest guide for an extra challenge during these jobs. Completing it changes the end of the conversation and what your journal remembers. You can still finish the job and earn the usual pay if you skip the challenge.
+
+| Job | How to complete the challenge |
+| --- | --- |
+| Hold the Herb Road | Have Raw Meat in your pack before you defeat the second rabbit. |
+| A Remedy That Lasts | Brew both potions before giving the first to Ostrid. |
+| Light for the Late Patrol | Make all three torches before lighting the beacon. |
+| A Little Fire | Cast Fire Bolt, then [Restore Ether](Magic#restore-ether-in-combat). You can do this while fighting. |
 
 ## Pick a skill
 
@@ -35,6 +46,8 @@ Nash can offer the same jobs. A skill job can pay some of its XP as you work. In
 
 ## Tracking and issued supplies
 
+- **A Clear Shot** marks the rabbit itself. Follow the marker if the target moves.
+- **The Second Alarm** needs a [Bandage](Recovery-and-Supplies). Buy the Cloth Roll from **Hanne Ashby** at **Hanne’s Provisions**, **Landfall Town (131, 254)**. Choose **Mixing → Potion** and use two Sage and one Cloth Roll with a Mortar and Pestle.
 - **Track** restores a guide. **Hide** leaves it active. **Untrack** frees the guide while keeping your progress. You can pick up accepted jobs again in **Quests**.
 - **Open recipe** selects the method and amount still needed. Check the ingredients before choosing **Mix now**. For field mixes the watch supplies five attempts, up to three sets at a time in your pack. Check with **Ressa** for spares and overflow. Reconnecting won’t refill them. **Hanne Ashby** sells replacement supplies.
 - On ordinary dispatches, you spend your own supplies and keep action XP and goods except for requested deliveries. [Practice adventures](Practice-Adventures) use borrowed equipment and separate progress.

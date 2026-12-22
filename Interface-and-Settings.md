@@ -1,6 +1,6 @@
 # Interface and Settings
 
-> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
+> Updated December 21, 2026 · Private replies, status and minimap colors
 
 Open Settings with **Ctrl+O** or Options. Ordinary preferences apply immediately. Layout editors use Save/Done & save to retain a preview and Cancel to discard it.
 
@@ -28,9 +28,25 @@ Normal connections use verified TLS with no player encryption switch. Renderer c
 
 Conversation and System feeds can be separate, moved and resized independently, or combined in Chat settings. **To:** shows where your message will go. Reading the full session log does not retarget a draft. Party/Guild destinations and private recipients should be checked before sending.
 
-T opens typing; Escape releases it. The full log offers category and conversation filters and retains session history beyond the recent HUD buffer. Select text to copy; URLs opens session links. Disconnect messages remain in the console.
+Press **T** or **Enter** to type. **Space** also opens chat on foot. **Escape** releases typing focus. To reply privately, type `//`. The last player who sent you a private message appears in the draft. Check the name before sending. Another incoming message won’t change that draft’s recipient.
+
+Channel messages separate the sender and channel from the message body. Server colors distinguish starting and stopping a harvest, bonuses and equipment losses. Open the full log with the backtick or tilde key to filter conversations, copy text or find links under **URLs**. Disconnect messages remain in the console.
+
+Type `#stats` for server uptime, player counts and free slots. Open the [achievement ledger](Achievements-and-Titles) with **Ctrl+Y** to see your own progress.
 
 Positive and negative overhead icons identify effects, including Provoke's focus lock. Read them with combat feedback. The full map stays on Tab; minimap destination markers and detailed regional images help follow routes.
+
+## Read the minimap
+
+| Dot | Who it shows |
+| --- | --- |
+| Green | You |
+| Blue | NPCs |
+| White | Other players |
+| Yellow | Ordinary creatures |
+| Red | Tracked quest targets, invaders and instance creatures |
+
+Red identifies a special encounter. A yellow creature can still [attack on sight](Combat#targets-and-focus). The full **Tab** map has a separate legend. Use it to add and follow [your own marks](Controls#personal-map-marks).
 
 ## Adjust for your screen
 

@@ -1,6 +1,6 @@
 # Combat
 
-> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
+> Updated December 21, 2026 · Creature pursuit, follow-up attacks and combat recovery
 
 Combat combines targeting, distance, equipment, resources, and a decision about when to retreat. Movement, hits, damage, costs, and rewards are resolved by the server; an attack animation alone does not establish a successful hit.
 
@@ -13,6 +13,10 @@ Read health changes and combat feedback while you fight. A stronger-looking effe
 ![Combat from above: sword and shield versus Dire Wolf](https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/combat-overhead-sword-rabbitlands-20261015.gif)
 
 *Rabbit Lands development capture. Sword and shield versus Dire Wolf, normal-speed overhead capture. Prepared local encounter and boosted test character, October 15, 2026.*
+
+**Check the approach.** Aggressive creatures can notice you while roaming, usually within eight tiles, outdoors and in dungeons. Ranged creatures can notice you at a different distance. This is when pursuit starts. Their striking distance stays the same.
+
+If several creatures attack, a melee fighter or archer can continue against another reachable attacker after a kill. Watch your target before you move on. The shared XP bonus at the end of combat is smaller, so check the gains from the whole fight.
 
 ## Fight at range
 
@@ -30,6 +34,8 @@ Use [Combat techniques](Combat-Techniques) for active melee, shield, support, an
 
 Positive and negative status icons appear above players and creatures. A stun interrupts actions, while a root stops movement without stopping attacks. Read the actual effect and remaining resources. Targeted [magic](Magic) now waits for a deliberate click, with optional repeat casting for hostile Target spells.
 
+Use [Restore Ether](Magic#restore-ether-in-combat) when you can afford a pause in attacking. If a teammate is in trouble, [Heal Target](Magic#target-a-teammate) works from their party panel or name box. You can still heal while restoring ether.
+
 ## Retreat and recover
 
 The invasion adventure teaches clicking reachable ground to attempt a flee, reaching refuge, and using a potion when health is missing. A retreat can fail under the ordinary combat rules. Read the result before treating the character as safe. Recover supplies and reassess before re-engaging. [Bandages and Focus Wraps](Recovery-and-Supplies) restore resources outside combat; combat interrupts them. Inspect [equipment condition](Individual-Equipment-and-Unique-Items) and repair before it reaches zero.
@@ -41,6 +47,8 @@ After a defeat, follow the server's recovery instructions and your quest's curre
 The GIFs use prepared encounters and boosted characters on a disposable local server. They demonstrate normal combat resolution and presentation, not beginner difficulty or natural spawns. [Gameplay examples](Gameplay-Gallery) also includes shoulder and side views arranged for filming; those views do not establish additional player camera modes.
 
 ## Targets and focus
+
+On the [minimap](Interface-and-Settings#read-the-minimap), yellow means an ordinary creature. It can still be aggressive. Ordinary Amethyst Scorpions are smaller and passive. A giant boss encounter is a different fight. Use **Look** to check the creature’s actual strength.
 
 Each combatant has one ordinary outgoing target and one ordinary attack clock, even when several opponents are engaged. Explicit spells, techniques and item effects keep their own rules. Switching your target does not cancel a creature's incoming retaliation.
 

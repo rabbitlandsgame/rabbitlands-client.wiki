@@ -1,17 +1,19 @@
 # Recovery and Supplies
 
-> **Development gameplay:** October 18, 2026.
+> Updated December 21, 2026 · Potion recipes and Restore Ether
 
 Prepare food, healing, ether supplies, ammunition, and spell materials before leaving town. Choose supplies for the action you intend: field recovery between fights has different rules from a potion or spell used during combat.
 
 ## Bandage and Focus Wrap
 
-| Item | Restores | Alchemy ingredients | Tool |
+Open **Mixing → Potion**. Both recipes are available at Potion level 0. The Sage recipe below is the only Bandage recipe. For **The Second Alarm**, buy Cloth Rolls from **Hanne Ashby** at **Hanne’s Provisions** in **Landfall Town (131, 254)**.
+
+| Item | Restores | Potion ingredients | Tool |
 | --- | --- | --- | --- |
 | Bandage | 10 health over five ticks | 1 Cloth Roll and 2 Sage | Mortar and Pestle |
-| Focus Wrap | 10 mana over five ticks | 1 Cloth Roll and 2 Lavender | Mortar and Pestle |
+| Focus Wrap | 10 ether over five ticks | 1 Cloth Roll and 2 Lavender | Mortar and Pestle |
 
-Each tick is two seconds apart. Each remedy has its own 15-second cooldown, separate from food and potion cooldowns. The tailoring Bandage recipe also remains available; choose the recipe that matches your supplies and skill.
+Each remedy restores two points every two seconds and has its own 15-second cooldown, separate from food and potions. You can [mix faster where you picked the herbs](Harvesting-and-Crafting#mix-at-the-harvest-site).
 
 Use these remedies **out of combat while the relevant resource is missing**. Combat or a full resource rejects use without consuming the item. Reusing the same remedy does not stack another recovery effect. Combat, death, and logout end recovery already in progress.
 
@@ -19,7 +21,7 @@ Use these remedies **out of combat while the relevant resource is missing**. Com
 
 Use the current item names when shopping or searching recipes: **Potion of Minor Healing**, **Potion of Mana**, and **Poison Antidote** replace several older remedy names. Read each item's effect and cooldown rather than treating an old quest name as a second independent potion.
 
-[Heal](Magic) needs missing health to provide a useful result and has its spell costs. **Restore Ether** is a channel that spends reagents and time; combat or health loss interrupts it. It is not an instant refill during a fight.
+Use [Heal](Magic) when health is missing. You can channel [Restore Ether in combat](Magic#restore-ether-in-combat). It restores ether once a second while your attacks pause. Being hit won’t break the channel.
 
 ## Replenish and sell surplus
 

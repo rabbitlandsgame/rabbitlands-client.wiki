@@ -1,6 +1,6 @@
 # Creature Stats and Difficulty Guide
 
-> **Development snapshot:** 2026-10-24. These are the current authored stats; availability depends on your testing round and build.
+> The tables and images show the October 24, 2026 build. As of December 21, ordinary Amethyst Scorpions are smaller and passive. The giant form still appears in boss encounters. Use **Look** in game for current strength and check [how creatures engage](Combat#targets-and-focus).
 
 Compare all **246 creature definitions**: **236 regular species** and **10 named bosses**, using 236 current creature models.
 

@@ -1,18 +1,21 @@
 # Access and Installation
 
-> **Reviewed develop:** November 7, 2026. Use the matching client and server announced for your testing round.
+> Updated December 21, 2026 · Playing in the browser and updating the desktop client
 
-Use the build supplied for your testing round. A downloadable client and a reachable server must be announced together; owning the Rabbit Lands domain does not mean public play is open.
+- **Browser** — Open [Play Rabbit Lands](https://play.rabbitlandsgame.com/). If prompted, choose where to store game files and select **Prepare game**. After an update, reopen the page and let it finish checking your files. Keep your saved files so the game can reuse what’s already there.
+- **Windows and Linux** — Download the [latest desktop release](https://github.com/rabbitlandsgame/rabbitlands-client/releases/latest) or start the updater from your existing installation. If the updater reports a signature error, see the reinstall steps below.
+
+Use the account and connection instructions for your testing round. [See what changed in the game](Gameplay-Updates).
 
 You can also [build and run the public client from source](Build-from-Source). The guide has separate [Windows instructions](Build-from-Source#windows) and [Linux instructions](Build-from-Source#linux), including optional standalone packages. You still need access to a compatible game server.
 
 ## Obtain a build
 
-Official Windows and Linux player builds are distributed through [Rabbit Lands client Releases](https://github.com/rabbitlandsgame/rabbitlands-client/releases). **Use only the release marked Latest**, the current release; the list also shows other releases, whose setup may not accept an existing folder. Open the current release and expand **Assets**. Its release notes identify the supported downloads and the client commit. Use the server settings announced for your testing round. The automatically generated **Source code** archives are for developers; players should use the platform downloads below. If no player release is available yet, use the [source-build guide](Build-from-Source) or wait for the testing announcement.
+On the [Releases page](https://github.com/rabbitlandsgame/rabbitlands-client/releases), choose the release marked **Latest** and expand **Assets**. The release notes identify the supported downloads and client version. Choose the player package for your platform below. The **Source code** archives are for developers.
 
 Check the project's Discord announcements for server access. If testing is restricted, request the appropriate tester role and use that round's release and connection instructions. Player packages do not require a separate Python installation or Godot editor.
 
-Installations from before the signing key change do not update themselves, so every player reinstalls once using the steps below. An old installation's updater stops with "The release signature could not be verified." and changes nothing.
+**Seeing “The release signature could not be verified”?** Installations from before the signing key change need a one-time reinstall using the current release. The old updater leaves your files in place.
 
 ### Windows x86_64
 
@@ -52,11 +55,11 @@ Platform JSON manifests and checksum-named package parts support the automatic u
 
 ## Launch and connect
 
-Start **RabbitLands.bat**, **RabbitLands.sh**, or the installer shortcut. Use the server address announced for your testing round. The client defaults to verified TLS at `game.rabbitlandsgame.com:2001`; public availability still requires deployment verification. Local development remains available separately.
+Start the desktop client from the shortcut or updater for your platform. It defaults to `game.rabbitlandsgame.com:2001` with verified TLS. When playing in the [browser](https://play.rabbitlandsgame.com/), use the connection provided on the game page.
 
 The client verifies the server's certificate and hostname. A website address is not a substitute for the game's connection settings. Unencrypted loopback development requires the explicit option documented in the [source-build guide](Build-from-Source).
 
-Create your character through the native client screen, then follow [Your first session](Player-Quickstart). If the server requires a different build, follow the update prompt rather than trying to bypass compatibility checks.
+Create or select your character, then follow [Your first session](Player-Quickstart). If you see a version prompt, update your desktop client or reopen the browser game.
 
 ## If launch fails
 

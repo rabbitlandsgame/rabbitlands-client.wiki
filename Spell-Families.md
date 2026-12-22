@@ -1,6 +1,6 @@
 # Spell Families
 
-> **Development gameplay:** October 18, 2026. Use a matching client and server build.
+> Updated December 21, 2026 · Restore Ether. Other catalogue entries date to October 18.
 
 The spellbook contains **32 families and 89 variants**. This directory shows their authored recipient choices and the lowest Magic level in each family. A higher recipient variant or power can require more. Knowing the family does not bypass Magic, nexus, range, materials, or target eligibility. Read the selected variant and its live quote in the spellbook.
 
@@ -39,7 +39,7 @@ The three families known from the start are **Heal, Fire Bolt, and Restore Ether
 | Weaken Heat | Reduce heat resistance temporarily. | Target, Burst | 26 | Tome of Weaken Heat |
 | Weaken Cold | Reduce cold resistance temporarily. | Target, Burst | 26 | Tome of Weaken Cold |
 | Weaken Radiation | Reduce radiation resistance temporarily. | Target, Burst | 30 | Tome of Weaken Radiation |
-| Restore Ether | Restore ether every five seconds while out of combat; fighting or being hurt ends it. | Self, Target, Allies | 0 | Known from the start |
+| [Restore Ether](Magic#restore-ether-in-combat) | Restore ether every second, even in combat. The caster pauses attacks while channeling. | Self, Target, Allies | 0 | Known from the start |
 
 ## Choose a variant and power
 

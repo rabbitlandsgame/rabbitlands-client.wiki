@@ -1,12 +1,16 @@
 # Parties Guilds and Communication
 
-> **Reviewed develop:** October 24, 2026. Use the matching client and server announced for your testing round.
+> Updated December 21, 2026 · Private replies and party spell targeting
 
 Use a party for a shared expedition and a guild for a continuing community. Check the **To:** destination before sending chat; Party and Guild address those groups. Read session history without changing the destination of an unfinished message.
+
+Type `//` at the start of a chat message to reply to the last player who sent you a private message. Their name appears before you send. You can edit it, and a new incoming message won’t redirect the draft.
 
 ## Parties and readiness
 
 The compact roster shows health and ether, leader crown and online status. Move, resize, collapse or close it; its menu switches bars to numbers and resets size. Invitations remain available even if the roster is hidden.
+
+To support someone in a crowd, choose a spell’s **Target** version and click their **portrait, name or bars** in the party panel. [Heal Target](Magic#target-a-teammate) also works on the name box in the world, including when an ally has fallen and can still be revived. When you [restore a teammate’s ether](Magic#restore-ether-in-combat), your attacks pause and theirs can continue.
 
 Ordinary parties have an **eight-member** limit. Current gauntlet routes admit **one to six participants**, including bots. The leader selects route and difficulty, every human explicitly chooses Ready, then the leader chooses Start. Admission is not restricted by an eight-tile keeper radius or same-map gathering. Roster changes reset consent, leadership changes cancel selection and offline members block departure. See [gauntlet preparation](Gauntlets-and-Instances#prepare-and-start).
 

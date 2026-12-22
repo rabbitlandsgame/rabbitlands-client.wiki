@@ -1,6 +1,6 @@
 # Your First Session
 
-> These instructions cover the December 18, 2026 development build. Use the client and server announced for your testing round.
+> Updated December 21, 2026 · Your first Bandage and the gathering bonus
 
 Start on **Landfall**. Your first job is to make a Bandage for **Gate Warden Ilyon**. You can finish it without fighting.
 
@@ -16,7 +16,7 @@ Click a destination or use **WASD** to move relative to the camera. Press **Tab*
 
 1. **Collect the field kit.** Talk to **Nash** by the beacon. On the plaza you can also open **Quests → Walk to Nash**. Take the kit and equip your starting weapon.
 2. **Pick two Sage.** Follow the guide toward Ilyon’s gate. Click a plant labeled **Pick Sage** in the meadow. Once you have two, choose **Stop gathering** or walk away.
-3. **Make a Bandage.** Choose **Open recipe** on the quest card or open **Mixing → Potion**. Use two Sage, one Cloth Roll and your Mortar and Pestle. Check the quantity, then choose **Mix now**. If the mix fails, check what you kept. The guide tells you how much Sage to replace. Nash has more cloth.
+3. **Make a Bandage.** Choose **Open recipe** on the quest card or open **Mixing → Potion**. Use two Sage, one Cloth Roll and your Mortar and Pestle. For a [faster mix](Harvesting-and-Crafting#mix-at-the-harvest-site), pick both Sage at the same spot and stay within two tiles. Check the quantity, then choose **Mix now**. If the mix fails, check what you kept. The guide tells you how much Sage to replace. Nash has more cloth.
 4. **Help Ilyon.** Give the Bandage to the gate warden. Choose **I’ll ask Nash about the herb road** to mark the beacon for your next job. You can also leave and come back later.
 
 **Lost the trail?** Choose **View map** on the quest card and click the gold label to walk there. Use **Walk to** to approach a nearby contact or **Talk to** when you’re close. If you skipped the opening, ask Nash to resume. If your character already has the older six-step version, follow the steps in your journal.

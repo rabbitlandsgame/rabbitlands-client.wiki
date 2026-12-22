@@ -1,6 +1,6 @@
 # Rabbit Lands Player and Client Wiki
 
-> **December 18, 2026** · [What’s changed since October 24](Gameplay-Updates) · [Where to begin](Player-Quickstart)
+> **December 21, 2026** · [What’s new in Rabbit Lands](Gameplay-Updates) · [Where to begin](Player-Quickstart)
 
 <img src="https://raw.githubusercontent.com/wiki/rabbitlandsgame/rabbitlands-client/media/rabbitlands-logo.png" alt="Rabbit Lands logo" width="320">
 
@@ -17,6 +17,10 @@ Coming from Eternal Lands? Read the [practical comparison](Coming-from-Eternal-L
 
 ## Back in Landfall?
 
+**Want to hunt the Russet King?** Type `#hunts Landfall` to find Goldenwing’s trail. Save the rally point with `#markpos 396 377 Fox hunt` on Landfall, then click the mark on **Tab**. [See all four field hunts and rewards](Invasions-and-Events#field-hunts)
+
+Prefer to gather? [Find Sunleaf and mix on site](Harvesting-and-Crafting#harvest-tools-and-scenery). Press **Ctrl+Y** to check [achievements and titles](Achievements-and-Titles).
+
 A goose has shut down the mill on Reedfall. The temple has a mystery you can solve without drawing a weapon. And beneath Suncoil, the rooms change every time you go back.
 
 - [Find a story, a trade or a daily contract](Gameplay-Updates#where-to-start)
@@ -24,7 +28,7 @@ A goose has shut down the mill on Reedfall. The temple has a mystery you can sol
 - [Enter The Serpent Deep with 1–6 players](Gameplay-Updates#the-serpent-deep)
 - [Try the dressing room](Playable-Races#try-a-new-look)
 
-The [December roundup](Gameplay-Updates) covers the development build. Individual guides show when they were reviewed. For downloads and server access, follow your round’s announcement.
+[Play in your browser](https://play.rabbitlandsgame.com/) · [Get the desktop client](Access-and-Installation) · [Save personal map marks](Controls#personal-map-marks)
 
 ## Find a guide
 
